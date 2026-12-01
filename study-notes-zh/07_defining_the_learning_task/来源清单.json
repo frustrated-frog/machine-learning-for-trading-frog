@@ -1,0 +1,46 @@
+{
+  "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "sources": [
+    {
+      "path": "07_defining_the_learning_task/README.md",
+      "sha256": "d9050b9cddfdbe37a093c218adbc866c049bb1ae37d99447b4955daaeb8db074"
+    },
+    {
+      "path": "07_defining_the_learning_task/01_data_quality_diagnostics.ipynb",
+      "sha256": "6958c8f81dcf51686d893d1417cfebd1a2ed130728951f0ea9f6897489bd9476"
+    },
+    {
+      "path": "07_defining_the_learning_task/02_preprocessing_pipeline.ipynb",
+      "sha256": "1ef67a476f2fa52e37d525387bb19396a809ba2e52d407b542a050c02b9ebbf9"
+    },
+    {
+      "path": "07_defining_the_learning_task/03_label_methods.ipynb",
+      "sha256": "c90cc845defd8f8f51015a96be461a51288c4ff53603c6e3496297251bc3a443"
+    },
+    {
+      "path": "07_defining_the_learning_task/04_maximum_favorable_adverse_excursion.ipynb",
+      "sha256": "384ab4b949c97e84cf79a7c325440585c1ac861ee7c42b1a4cfd8848f841cf5f"
+    },
+    {
+      "path": "07_defining_the_learning_task/05_signal_evaluation.ipynb",
+      "sha256": "38a3b8fe32ed348c69b3b3ac687e8a317badbf82daedd36ec9b2c57f18e11d3b"
+    },
+    {
+      "path": "07_defining_the_learning_task/06_ic_inference.ipynb",
+      "sha256": "766f543cbc521edac3d053501ea8226c20631a2c65fae7cc5790172a84a1ba70"
+    },
+    {
+      "path": "07_defining_the_learning_task/07_multiple_testing.ipynb",
+      "sha256": "cfb97c1d764fa594ee278b86e3bbd56b47855ba5cd13ed4d824124cf83a56caf"
+    },
+    {
+      "path": "07_defining_the_learning_task/08_causal_sanity_checks.ipynb",
+      "sha256": "55500914ffc09b868aa489a3449a09d2e3d9a9b9467a0f5299231e2f84f29c33"
+    },
+    {
+      "path": "07_defining_the_learning_task/10_ml4t_library_ecosystem.ipynb",
+      "sha256": "d54a54f668d064c98e4e6396e58db164e89faa0ed2b05dde95b84a704c646bc6"
+    }
+  ],
+  "notebook_outputs_read": false
+}
