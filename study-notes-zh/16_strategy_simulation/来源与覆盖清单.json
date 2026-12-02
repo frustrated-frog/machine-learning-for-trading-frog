@@ -1,0 +1,835 @@
+{
+  "chapter": "16_strategy_simulation",
+  "date": "2026-12-01",
+  "mode": "static-only; no notebook execution or data download",
+  "workspace_commit": "c842543381feadec9455550168eb8c296756848c",
+  "english_baseline": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "sources": [
+    {
+      "path": "16_strategy_simulation/README.md",
+      "sha256": "eba4fb218f3057a5c30d2d83dbf6c7a108bc325ad28233a23c39186dffd8521c",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/01_backtest_first_principles.ipynb",
+      "sha256": "9ad771fca302f5feb54fb2c28ca5902a9696c6befd8f97e5adc9db150dfc7335",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 23,
+        "code": 30
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/02_futures_backtesting.ipynb",
+      "sha256": "3cb401354ff4a0bb3c763b46032ad20bf20ab028d3a61059a4d4a2eb8255c090",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 29,
+        "code": 42
+      },
+      "png_outputs": 4
+    },
+    {
+      "path": "16_strategy_simulation/03_single_asset_vectorbt.ipynb",
+      "sha256": "ccbc57911c6798375b4afe07648dbf641593f58017d4dd57df7f71de283e3adc",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 24,
+        "code": 33
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/04_single_asset_ml4t_backtest.ipynb",
+      "sha256": "bc8d3caca8ba9489c446cbb404c81f8344093545b41e069a4472b566b9739310",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 26,
+        "code": 31
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/05_stateful_strategies.ipynb",
+      "sha256": "fdeca57cf5289826fb3f11d195d9209697863e536a6d9ef28597ec5e55bc98e3",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 40,
+        "code": 42
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "16_strategy_simulation/06_framework_parity.ipynb",
+      "sha256": "74b1f22e4b3fff087b45be3c5b199bfd2d2950e0aa644f63c822d41fb7aa5686",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 18,
+        "code": 19
+      },
+      "png_outputs": 2
+    },
+    {
+      "path": "16_strategy_simulation/07_engine_divergence_anatomy.ipynb",
+      "sha256": "ce16f2b16fc06cbfd2055acbd0701f462d51c151bece1cc18de353982faa3cf7",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 24,
+        "code": 28
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/08_signal_method_comparison.ipynb",
+      "sha256": "71354e137b795a60090b2a12b5ae581065cdb66b9b30044087b84b72b5dbfadd",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 29,
+        "code": 29
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/09_performance_reporting.ipynb",
+      "sha256": "3be7510075792dd9eb2b2722f3499f8189d1c2d38be60425778524a6e98703b1",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 26,
+        "code": 33
+      },
+      "png_outputs": 6
+    },
+    {
+      "path": "16_strategy_simulation/10_regime_backtest_analysis.ipynb",
+      "sha256": "47ade7f9a1a10aebe0d74522bd314e9e5a519b2f68e46fa4d649ab253dc499b0",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 19,
+        "code": 25
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "16_strategy_simulation/11_sharpe_ratio_inference.ipynb",
+      "sha256": "31861f0ee54b8527b447046858c66b235e334d4de82a12bb7b85d0fca6ba58cf",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 29,
+        "code": 43
+      },
+      "png_outputs": 2
+    },
+    {
+      "path": "16_strategy_simulation/12_dsr_validation.ipynb",
+      "sha256": "e40dd07660c8f3e68d705e897884772dbc52d3c9168e334c3c7c64791c269b76",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 29,
+        "code": 39
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "16_strategy_simulation/13_ras_protocol.ipynb",
+      "sha256": "b4b34d828a9ddf2e33af82a2f70bd2ec84ebbe824e609d288de6d257fca5bd58",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 21,
+        "code": 21
+      },
+      "png_outputs": 2
+    },
+    {
+      "path": "16_strategy_simulation/14_cost_sensitivity.ipynb",
+      "sha256": "49f1730bd569464e9a21498cefe8350827a99aad396b0f341ff08bb88076feac",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 13,
+        "code": 9
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "16_strategy_simulation/15_lean_engine_parity.ipynb",
+      "sha256": "3f2e103efb6c4da5f57368b2b85cbcf051cd956f5215b32d920e015e42ec8223",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 8,
+        "code": 8
+      },
+      "png_outputs": 0
+    },
+    {
+      "path": "16_strategy_simulation/16_case_study_lean_parity.ipynb",
+      "sha256": "e94cec59520d1205965a8829c73cf68b358b96488aabce4bed7ccedd088876fa",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 11,
+        "code": 9
+      },
+      "png_outputs": 1
+    },
+    {
+      "path": "16_strategy_simulation/17_backtrader_zipline_engine_parity.ipynb",
+      "sha256": "fdbba201ed05c63b434643481e635c3dc43523a2b2069d4feb5e36ee798fb732",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 10,
+        "code": 7
+      },
+      "png_outputs": 0
+    },
+    {
+      "path": "16_strategy_simulation/18_vectorbt_engine_parity.ipynb",
+      "sha256": "2bb6ae24d7e472364f265f6e3f48c39ce85f71bb00c369620c777ee666658160",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 10,
+        "code": 7
+      },
+      "png_outputs": 0
+    },
+    {
+      "path": "16_strategy_simulation/01_backtest_first_principles.py",
+      "sha256": "34c841c80fb759dd3866581b9629800f8d9bb0222b17d3a8ba5895cc391fce3a",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/02_futures_backtesting.py",
+      "sha256": "dc1a5830772b90b1565944a3e24ed25e1f17ac1ff746b9c6d044acf4c30d1acb",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/03_single_asset_vectorbt.py",
+      "sha256": "f655a161c63d64b273aabf4ea968846c307386084b4229b2f3c87667e8625ddf",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/04_single_asset_ml4t_backtest.py",
+      "sha256": "d4b67fd08ae9a8873557f4b3343db404ea91ee0b9c8e89cb6aabe1bb8fe60085",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/05_stateful_strategies.py",
+      "sha256": "6589d524ea46bc5ed5fba98987c47a09d42cee1d6228af74e1445e813285e463",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/06_framework_parity.py",
+      "sha256": "3c2e93c943ef59f590cf2e9f7bf3c696b1436afa03705d193a173d862988a31a",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/07_engine_divergence_anatomy.py",
+      "sha256": "2e1f5312b16b7488a1536389e3a1a965be50a8ad65f341cbddaf393db36951de",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/08_signal_method_comparison.py",
+      "sha256": "39f40f7d47e740cdaf46ef0c826e5602a12ab7092b9ce292a7a2534fd2e3be8a",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/09_performance_reporting.py",
+      "sha256": "3fd5a972691afc46c38c1da46a58abef8d87768352f2ecab854b6659af7dc5a5",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/10_regime_backtest_analysis.py",
+      "sha256": "948c55956a1f8a5661b2a44a29cb4e48cc604aa55b8c35ff77f5101b68db2099",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/11_sharpe_ratio_inference.py",
+      "sha256": "843c27c900052576dc25e6752ee143949b8facbfbf57a51d400055105a45d868",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/12_dsr_validation.py",
+      "sha256": "5dde8112a0d4cfa6995658c84e29d39b399561d12e6e9e5e03c3034769449761",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/13_ras_protocol.py",
+      "sha256": "469fab539fcd486d6276cd5782867b290375ce44b5f7855f34ae341d05e2962b",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/14_cost_sensitivity.py",
+      "sha256": "daf49c372dfdecf34bd4769d8dce06237c1c5caed764c7c7cc5687d6f41e21e9",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/15_lean_engine_parity.py",
+      "sha256": "1d70b0d06f01714f2285ac542b849f8810881ebf845d226c8c46a64ee35389bd",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/16_case_study_lean_parity.py",
+      "sha256": "889973595bf699dbf87d2eab9873285ba1a9f1f54247ae65ecd5787464782ca3",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/17_backtrader_zipline_engine_parity.py",
+      "sha256": "31b300994844c598cebeb30948e08c74d6706e69075b1295838ffb389124eab0",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/18_vectorbt_engine_parity.py",
+      "sha256": "3195166ec90f5a0de8ce787098a36d15c467b31b3c8b0fe829fd81880d047786",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/_etf_baseline.py",
+      "sha256": "8cf667e32250b171cbbcb32bd747dfef5efc8e03518080b58c1577c2250604cf",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/validation/__init__.py",
+      "sha256": "29b234413c0a063fb93a11050b4ba4557a23c50774b2f8f8564225933a281bcf",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/validation/_library_validation.py",
+      "sha256": "a111fe0573f74da67cdab2b0bf8d8fd65c87dd3b2848b91c2020fbe4e0eb33e7",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/validation/result.py",
+      "sha256": "0cf624427686c48bb56cdfb1cb2665fcdaec3211e3ce49b17dd972ac47d378b6",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/validation/weights.py",
+      "sha256": "8026b85c1149945b28862fdc1c6ebcdf67b5ff48df324a0d692f709be50fcfcb",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "16_strategy_simulation/resources/framework_parity_audit.json",
+      "sha256": "b378f7f092a50c45455294a40bf020df5e3411976d1931c0c7b1c5cce6d22d8c",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "data/macro/loader.py",
+      "sha256": "ce65acbc273712f3fcb028aa0732612959d4fa8dfa8106c36b5bef8356515651",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "data/macro/download.py",
+      "sha256": "da6606fdc25cb4e197e5f0e4ce806550fe7a7011df091eeb92e9456eb4cf9a6c",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "data/futures/market/futures_specs.yaml",
+      "sha256": "9d617ea4864d61565d0f5dcf2aedc76c3f8de845f0dc203a5d3168503032bbd9",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    }
+  ]
+}

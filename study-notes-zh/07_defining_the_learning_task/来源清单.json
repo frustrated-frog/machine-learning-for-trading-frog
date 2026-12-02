@@ -42,5 +42,29 @@
       "sha256": "d54a54f668d064c98e4e6396e58db164e89faa0ed2b05dde95b84a704c646bc6"
     }
   ],
-  "notebook_outputs_read": false
+  "notebook_outputs_read": true,
+  "second_revision": {
+    "date": "2026-12-01",
+    "source_commit": "c842543381feadec9455550168eb8c296756848c",
+    "english_baseline": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+    "scope": "仅第01个Notebook对应学习资料；全部原始Notebook与源码只读",
+    "execution": "未运行Notebook或实验",
+    "evidence_read": [
+      "原Notebook markdown/code source",
+      "全部已保存stream/text/plain输出",
+      "分布与期货表text/html",
+      "cell37已保存image/png及相关执行元数据",
+      "相关data加载器与说明"
+    ],
+    "notebook_sha256": "de57d87a56c0af07b19650f8d47ecd04b8dcebcc1f130728f1c6cf5852872f97",
+    "figure": {
+      "path": "study-notes-zh/07_defining_the_learning_task/assets/01-us-equities-coverage-saved.png",
+      "sha256": "0e8fd039ab5faa8994ab78a4b18a99a505f4083e47f35d48110d255e69946f60",
+      "source_cell": 37,
+      "source_cell_id": "fb3ac857",
+      "origin": "仓库保存输出直接提取，未重绘"
+    },
+    "preserved_first_revision_sources": true,
+    "source_note": "顶层sources的SHA256仍对应第一轮英文基线，不表示当前中文Notebook的哈希。正式文献及查阅范围见02的参考来源。"
+  }
 }

@@ -1,0 +1,48 @@
+## cell 7 id 679fe92d output 0 stream
+Loaded latent-factor results for 5 of 9 case studies.
+
+
+## cell 10 id 0ee5b102 output 0 text/plain
+<Figure size 583.3x340 with 1 Axes>
+
+## cell 12 id 1675461b output 0 stream
+Highest-IC latent estimator per case study (primary label, validation):
+  ETFs           CAE   IC=+0.0889 [+0.0386, +0.1393]
+  CME Futures    SDF   IC=+0.0328 [+0.0046, +0.0609]
+  US Equities    IPCA  IC=+0.0184 [+0.0145, +0.0223]
+  US Firms       SDF   IC=+0.0159 [-0.0060, +0.0377]
+  SP500 Eq+Opt   SAE   IC=+0.0112 [-0.0144, +0.0367]
+
+
+## cell 13 id 8f5b6a6e output 0 text/plain
+<Figure size 583.3x340 with 1 Axes>
+
+## cell 16 id 1893a4e5 output 0 stream
+US Firms estimators by mean daily IC (best checkpoint each):
+  SDF   IC=+0.0159 [-0.0060, +0.0377]
+  SAE   IC=-0.0007 [-0.0128, +0.0114]
+  CAE   IC=-0.0183 [-0.0496, +0.0129]
+  IPCA  IC=-0.0297 [-0.0569, -0.0024]
+
+
+## cell 17 id 797131e0 output 0 text/plain
+<Figure size 583.3x340 with 1 Axes>
+
+## cell 28 id 06fa14a6 output 0 stream
+Latent minus supervised, paired on common dates and entities:
+  ETFs           CAE   vs GBM            delta=+0.0343 [+0.0079, +0.0607] dates=1995, rows=188,473
+  SP500 Eq+Opt   SAE   vs TabM           delta=+0.0014 [-0.0292, +0.0320] dates=497, rows=194,813
+  CME Futures    SDF   vs Deep learning  delta=-0.0102 [-0.0468, +0.0264] dates=1285, rows=38,262
+  US Equities    IPCA  vs GBM            delta=-0.0127 [-0.0177, -0.0077] dates=4031, rows=7,170,323
+  US Firms       SDF   vs GBM            delta=-0.0677 [-0.0995, -0.0360] dates=110, rows=252,008
+
+
+## cell 30 id 5201ec0f output 0 text/plain
+<Figure size 583.3x550 with 2 Axes>
+
+## cell 37 id 9cc3450e output 0 stream
+Neural estimator agreement on US Firms: 3 pairs, mean monthly rank correlation +0.26 to +0.41
+
+
+## cell 38 id 3190588d output 0 text/plain
+<Figure size 583.3x340 with 2 Axes>

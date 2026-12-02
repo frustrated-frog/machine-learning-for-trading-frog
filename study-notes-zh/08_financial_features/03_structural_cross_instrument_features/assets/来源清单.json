@@ -1,0 +1,303 @@
+{
+  "source": "08_financial_features/03_structural_cross_instrument_features.ipynb",
+  "english_baseline_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "reviewed_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "source_sha256": "34b1c3411cbf447c282ed4113324983e01d495594fbbfe4e543496fc86b03829",
+  "verification": "Static only. No notebook execution, data loading, training, dataset download, or source modification. PNG decoded byte-for-byte from saved outputs and individually viewed.",
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "c4299359"
+    },
+    {
+      "index": 4,
+      "id": "db4c43b3"
+    },
+    {
+      "index": 5,
+      "id": "87e74b8c"
+    },
+    {
+      "index": 7,
+      "id": "e6b89c11"
+    },
+    {
+      "index": 9,
+      "id": "2451f6bd"
+    },
+    {
+      "index": 11,
+      "id": "14b1c11c"
+    },
+    {
+      "index": 13,
+      "id": "265a0dd0"
+    },
+    {
+      "index": 15,
+      "id": "e7e77070"
+    },
+    {
+      "index": 16,
+      "id": "f62aaa5f"
+    },
+    {
+      "index": 19,
+      "id": "dfaec83e"
+    },
+    {
+      "index": 22,
+      "id": "de95b71a"
+    },
+    {
+      "index": 23,
+      "id": "54d57e70"
+    },
+    {
+      "index": 25,
+      "id": "135fb5d8"
+    },
+    {
+      "index": 27,
+      "id": "c4ccf070"
+    },
+    {
+      "index": 29,
+      "id": "7c29a231"
+    },
+    {
+      "index": 30,
+      "id": "a69f13ab"
+    },
+    {
+      "index": 31,
+      "id": "c011bdcf"
+    },
+    {
+      "index": 33,
+      "id": "6ad881b6"
+    },
+    {
+      "index": 34,
+      "id": "4eed76f5"
+    },
+    {
+      "index": 36,
+      "id": "4e6aa51d"
+    },
+    {
+      "index": 37,
+      "id": "78bd7c39"
+    },
+    {
+      "index": 38,
+      "id": "a793821a"
+    },
+    {
+      "index": 39,
+      "id": "c5b94a6e"
+    },
+    {
+      "index": 41,
+      "id": "36cb6f0c"
+    },
+    {
+      "index": 43,
+      "id": "6db6620a"
+    },
+    {
+      "index": 45,
+      "id": "4dee1a80"
+    },
+    {
+      "index": 47,
+      "id": "2e3acdb2"
+    },
+    {
+      "index": 49,
+      "id": "f5ef7010"
+    },
+    {
+      "index": 52,
+      "id": "e4a80f14"
+    },
+    {
+      "index": 53,
+      "id": "bcb75b4e"
+    }
+  ],
+  "code_cells": [
+    {
+      "index": 1,
+      "id": "7ae0490f",
+      "saved_output_count": 0
+    },
+    {
+      "index": 2,
+      "id": "69a6bd97",
+      "saved_output_count": 0
+    },
+    {
+      "index": 3,
+      "id": "7be35f40",
+      "saved_output_count": 0
+    },
+    {
+      "index": 6,
+      "id": "b86de881",
+      "saved_output_count": 1
+    },
+    {
+      "index": 8,
+      "id": "e09b7efe",
+      "saved_output_count": 1
+    },
+    {
+      "index": 10,
+      "id": "6e63da2b",
+      "saved_output_count": 2
+    },
+    {
+      "index": 12,
+      "id": "07579ec9",
+      "saved_output_count": 1
+    },
+    {
+      "index": 14,
+      "id": "ee045b9e",
+      "saved_output_count": 1
+    },
+    {
+      "index": 17,
+      "id": "f3b45755",
+      "saved_output_count": 1
+    },
+    {
+      "index": 18,
+      "id": "9c73d758",
+      "saved_output_count": 0
+    },
+    {
+      "index": 20,
+      "id": "3fa2268c",
+      "saved_output_count": 1
+    },
+    {
+      "index": 21,
+      "id": "1f5a2233",
+      "saved_output_count": 0
+    },
+    {
+      "index": 24,
+      "id": "0d04d366",
+      "saved_output_count": 1
+    },
+    {
+      "index": 26,
+      "id": "6dd5e6cc",
+      "saved_output_count": 2
+    },
+    {
+      "index": 28,
+      "id": "2846d0e4",
+      "saved_output_count": 2
+    },
+    {
+      "index": 32,
+      "id": "0aea7d7a",
+      "saved_output_count": 1
+    },
+    {
+      "index": 35,
+      "id": "e74d18e9",
+      "saved_output_count": 2
+    },
+    {
+      "index": 40,
+      "id": "5dc92b56",
+      "saved_output_count": 1
+    },
+    {
+      "index": 42,
+      "id": "f1805025",
+      "saved_output_count": 2
+    },
+    {
+      "index": 44,
+      "id": "9fdaf02b",
+      "saved_output_count": 2
+    },
+    {
+      "index": 46,
+      "id": "d1559d43",
+      "saved_output_count": 2
+    },
+    {
+      "index": 48,
+      "id": "bca64ee6",
+      "saved_output_count": 1
+    },
+    {
+      "index": 50,
+      "id": "3217d3b0",
+      "saved_output_count": 0
+    },
+    {
+      "index": 51,
+      "id": "89b7a5a7",
+      "saved_output_count": 1
+    }
+  ],
+  "images": [
+    {
+      "file": "cell-12-output-0.png",
+      "sha256": "11e2080fe4118e1316974764aad704daf64ad99145f4762fb432edbd13732c08"
+    },
+    {
+      "file": "cell-20-output-0.png",
+      "sha256": "453eae745fb9f66b96fb222bd155b2d87413c19eaaa0e5eee653dd898bbdac13"
+    },
+    {
+      "file": "cell-51-output-0.png",
+      "sha256": "f42f640f53d4fcfd6d5f24edb4cb612f124dc8317801df66474baf6d78687d92"
+    }
+  ],
+  "static_dependencies": [
+    "data/futures/loader.py",
+    "data/equities/loader.py",
+    "utils/style.py"
+  ],
+  "external_sources": [
+    {
+      "title": "CME股指期货公允价值",
+      "url": "https://www.cmegroup.com/trading/equity-index/fairvalue.html",
+      "accessed": "2026-12-01",
+      "scope": "融资、股息和期限的定价解释；非所有商品或国债合约完整定价。"
+    },
+    {
+      "title": "Carry作者接受稿",
+      "url": "https://research-api.cbs.dk/ws/portalfiles/portal/57294842/lasse_heje_pedersen_et_al_carry_acceptedmanuscript.pdf",
+      "accessed": "2026-12-01",
+      "scope": "跨资产carry经济与实证研究；不认证本Notebook30天代理绩效。"
+    },
+    {
+      "title": "BIS覆盖利率平价与基差",
+      "url": "https://www.bis.org/publications/qr-201609/covered-interest-parity-lost-understanding-cross-currency-basis",
+      "accessed": "2026-12-01",
+      "scope": "FX无套利关系与资金约束；不是未套保收益保证。"
+    },
+    {
+      "title": "Cboe VIX方法",
+      "url": "https://cdn.cboe.com/resources/vix/VIX_Methodology.pdf",
+      "accessed": "2026-12-01",
+      "scope": "跨行权价方差与波动率构造；非单股ATM IV实现。"
+    },
+    {
+      "title": "CME国债期货",
+      "url": "https://www.cmegroup.com/content/dam/cmegroup/education/files/understanding-treasury-futures.pdf",
+      "accessed": "2026-12-01",
+      "scope": "交割篮子、转换因子、CTD与融资基差；非本Notebook实测。"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "markdown_cells": 26,
+  "code_cells": 31,
+  "original_png": 5,
+  "theory_characters": 7140,
+  "checks": [
+    "all markdown cells and stable IDs",
+    "all code cells and stable IDs",
+    "all source display formulas unchanged in translation",
+    "all local links resolve",
+    "all PNG sha256 unchanged",
+    "source bytes equal both commits"
+  ],
+  "execution": "static only; no notebook, loader, model or backtest executed"
+}

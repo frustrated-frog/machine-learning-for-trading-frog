@@ -1,0 +1,18 @@
+{
+  "markdown_cells": 29,
+  "code_cells": 36,
+  "formula_fragments_exact": 13,
+  "pngs": 3,
+  "all_local_links_exist": true,
+  "source_unchanged": true,
+  "execution": "static_only",
+  "readonly_source_hashes": {
+    "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/07_stochastic_discount_factor.ipynb": "3b546dad5021df5167c0512223c6d1deffbe7d6c0f1bc4f290ddb5cab664f81e",
+    "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/07_stochastic_discount_factor.py": "e4e62f02a0f789e47ef3bc0ac13022bf04f8f65bf0e9674ba586f5b4e4bea412"
+  },
+  "png_viewed_individually": true,
+  "theory_characters": 10488,
+  "saved_text_archive_complete": true,
+  "source_commits_identical": true,
+  "theory_review_corrections": "2026-12-01：严格递增/递减方向、条件均值截距、零覆盖clamp分母及重复公式已核对"
+}

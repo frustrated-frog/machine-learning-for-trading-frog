@@ -1,0 +1,596 @@
+{
+  "notebook": "07_defining_the_learning_task/08_causal_sanity_checks.ipynb",
+  "translation_base_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "reviewed_commit": "c842543381feadec9455550168eb8c296756848c",
+  "source_sha256": {
+    "base": "55500914ffc09b868aa489a3449a09d2e3d9a9b9467a0f5299231e2f84f29c33",
+    "reviewed": "0dec3b714a19d1b95b05ea9597fa0a036e67f69bcbcf38d8547af22a6a999c9f"
+  },
+  "created_date": "2026-12-01",
+  "method": "Static Git source and saved output reading only; no notebook execution, training, dependency installation or dataset download. Theory examples are derivations or hypothetical examples, not new experiments.",
+  "markdown_cells_translated": [
+    {
+      "index_zero_based": 0,
+      "id": "f742c8d2",
+      "source_sha256": "e7fee1e3f44a3e6a213722a95cef416f3ccff7a84db10e2d22e4909194ab5e70"
+    },
+    {
+      "index_zero_based": 4,
+      "id": "1037ac9d",
+      "source_sha256": "1ebd6eb99bb4daeec7d30d4f1cde29fa39a80b4233d045eedf65edafc204b665"
+    },
+    {
+      "index_zero_based": 5,
+      "id": "95840511",
+      "source_sha256": "ce7751459e936a6254fc0f1f0f3d63b39ea6f7a100e57ccf232c802e8f643c86"
+    },
+    {
+      "index_zero_based": 9,
+      "id": "57197111",
+      "source_sha256": "39755620ff0dec7b6512e3957bd7473b395bc03548f630fcad461fcd024b031f"
+    },
+    {
+      "index_zero_based": 13,
+      "id": "17dde608",
+      "source_sha256": "9d77bd0f5fe193624c6525ff40bbf0d34a9bd5290c38da8e5fc28490a8ab00d5"
+    },
+    {
+      "index_zero_based": 14,
+      "id": "3e3e0a03",
+      "source_sha256": "54bf6f20832c6b422600c6fb25147b7c40fb42eebcde19ebe9e0571ff8c1f1d7"
+    },
+    {
+      "index_zero_based": 16,
+      "id": "bdd1da4e",
+      "source_sha256": "bd66764458e10dae082d179a44f4ea3e1594fb12c07e8c3c9a79250ad3d6bfbf"
+    },
+    {
+      "index_zero_based": 19,
+      "id": "a2345fe4",
+      "source_sha256": "cf8813fcbdbb2bad967515ab1c7a6419ac2feb8b0348635e3fbdcb802ec316d5"
+    },
+    {
+      "index_zero_based": 23,
+      "id": "1c57f1c3",
+      "source_sha256": "69586f20619d958a7d4b57d330e699f29651d2425cdd63ced806dfd21e8d25bb"
+    },
+    {
+      "index_zero_based": 24,
+      "id": "1cbd5c13",
+      "source_sha256": "23573187d6f5fcc01e3d8dbce49afae6b6d6617b647036c3990d764b06bf63c8"
+    },
+    {
+      "index_zero_based": 26,
+      "id": "8fecd7d2",
+      "source_sha256": "a7c59d448b7d0f5de6c026fda252ba03bcf227ce2a211f91f4da36c32f58f182"
+    },
+    {
+      "index_zero_based": 27,
+      "id": "d2c68e22",
+      "source_sha256": "e488c333b5435f2114e6d5bde8d5e5616512816719e4a0fde42767802722c139"
+    },
+    {
+      "index_zero_based": 29,
+      "id": "95806502",
+      "source_sha256": "4522493b3200ffc75b223837518b9dc18cec0edc35d9eee59fc285bebf98dee6"
+    },
+    {
+      "index_zero_based": 30,
+      "id": "8cb324bc",
+      "source_sha256": "4273d4bd43838cd1ca0ae2a6e2ba0e57adaea081e80d347035315395864e4fdc"
+    },
+    {
+      "index_zero_based": 31,
+      "id": "7d6552c7",
+      "source_sha256": "2fce8cfff216dffd855b38886da02b6ed84b60e525e3cfe1b83211751a3ef1af"
+    },
+    {
+      "index_zero_based": 33,
+      "id": "d672c80c",
+      "source_sha256": "99aa134226db8f9fc5c232d43c188d000a99e4e9b32a2dd7c69762bc72238643"
+    },
+    {
+      "index_zero_based": 34,
+      "id": "20d76cc7",
+      "source_sha256": "0463a32f7a53e7eb734e8532f03fa401782b39bb15f98e5bdd013acf155f99de"
+    },
+    {
+      "index_zero_based": 36,
+      "id": "27962b31",
+      "source_sha256": "8fe303d2894521991099a4d58aad035f5e07363f28fcc91b8cae0005317a1976"
+    },
+    {
+      "index_zero_based": 38,
+      "id": "ac947953",
+      "source_sha256": "63bc3fc2f4c8db5b7c5cd0f0173575d8c196c0ba63dc6e68d2ad0477787c1b21"
+    },
+    {
+      "index_zero_based": 39,
+      "id": "204b916b",
+      "source_sha256": "9cddd501ae41d54241826a72dc05533b0873b466d3c300667a7041801d3b4516"
+    },
+    {
+      "index_zero_based": 41,
+      "id": "3c399055",
+      "source_sha256": "541155ff274e69c629e73510040e7d98739b3e7a825c0776787a50c566e6bcd6"
+    },
+    {
+      "index_zero_based": 42,
+      "id": "1e87ff07",
+      "source_sha256": "1efc60a60d3fc769aa6f9f6b55a54a3b2a4cf1ce5e49bb7b2523bc56ee9c457c"
+    },
+    {
+      "index_zero_based": 45,
+      "id": "2d775b00",
+      "source_sha256": "4580d43b17bd04d10a0b0e14bad32ae4ad59cce25d1a7d116113ed117e47442e"
+    },
+    {
+      "index_zero_based": 46,
+      "id": "af2eed17",
+      "source_sha256": "1575d669e9b2279670b3680eace1cda02ba1fb1dc4bf48be5c54e7ab6b2ab8e1"
+    },
+    {
+      "index_zero_based": 48,
+      "id": "4631e50e",
+      "source_sha256": "dc08e654f5f0c0eef0603cf7a6729fcc8b850c9033c31f8a589e2d0a449bc1b5"
+    },
+    {
+      "index_zero_based": 49,
+      "id": "1e157600",
+      "source_sha256": "2b9b2f5d8735f99979e55216f1f71715fa01b97f75757799bd926256b44231ed"
+    },
+    {
+      "index_zero_based": 50,
+      "id": "b3720c1b",
+      "source_sha256": "2a3b89e3dd9ad5f9c9a17883a9a3491cbc4963e0f646b50265cb379fc82e8ffe"
+    },
+    {
+      "index_zero_based": 53,
+      "id": "fd53d036",
+      "source_sha256": "f46aa4ffac72ae01c842afbd30e94e1cd11d4b44c46ff11326b01a6b321687f9"
+    },
+    {
+      "index_zero_based": 54,
+      "id": "e6b38e1d",
+      "source_sha256": "bec079d18b05c27c0c084b224c80f91c667015114817195a9cdd10c46abfc959"
+    },
+    {
+      "index_zero_based": 56,
+      "id": "15529b56",
+      "source_sha256": "73d88836576675267038ef64b737f413117e8c72b96e696bedf6f83661ee0068"
+    },
+    {
+      "index_zero_based": 57,
+      "id": "b1a8da15",
+      "source_sha256": "17a5ba6d5511208ae72b06e355de66f0c86ba5b048d8eb7397533ed9d6bfc66c"
+    },
+    {
+      "index_zero_based": 59,
+      "id": "0a15353b",
+      "source_sha256": "b2b78582ec50bd1bff50160f061e93f2d3b3db37344e7488c991aefa183aef81"
+    },
+    {
+      "index_zero_based": 60,
+      "id": "7079380d",
+      "source_sha256": "97ca408a05c1dd478395135b355706d6d94a76776a511be217d0aafd2f9c3048"
+    },
+    {
+      "index_zero_based": 63,
+      "id": "af088e50",
+      "source_sha256": "4c98928ff04f7e6b5b12720fc5bd239f1c195a772bffc4fe7e2cbbd96a7f7a12"
+    },
+    {
+      "index_zero_based": 64,
+      "id": "b53728e8",
+      "source_sha256": "62e35e4a059ac814c2d6351aae15d1fbaf3d636a4e02257d2f04f0687768337e"
+    },
+    {
+      "index_zero_based": 65,
+      "id": "3466d650",
+      "source_sha256": "74b8406958e7972b69b4165b33c741182bbc3d67c9911865fbb88aa391f465c1"
+    }
+  ],
+  "code_cells_navigated": [
+    {
+      "index_zero_based": 1,
+      "id": "fa0fd29b",
+      "source_sha256": "17150b0c5cd11f3036bacef811a4081bd78dd27cbf069e0be303b66a2b7115d3"
+    },
+    {
+      "index_zero_based": 2,
+      "id": "ab7ee84f",
+      "source_sha256": "5b1b5f0001989101844b3d2a8c8e5be4a037884b092ce3134768e555afab7382"
+    },
+    {
+      "index_zero_based": 3,
+      "id": "40f76ba7",
+      "source_sha256": "f9ba832eab43629f60b204c75265a0b694817b00eeba8a57c173460e7a00a12e"
+    },
+    {
+      "index_zero_based": 6,
+      "id": "5052493e",
+      "source_sha256": "72880f9cf3b7f1b585c25bf63ae8f524e9e9360b4402c9706a123510a0c55faf"
+    },
+    {
+      "index_zero_based": 7,
+      "id": "ced8397f",
+      "source_sha256": "20daa3fa6c1bb14ea9b0b47227d02287cd9ecedad2c77bcf941e17efa905f469"
+    },
+    {
+      "index_zero_based": 8,
+      "id": "5a06a328",
+      "source_sha256": "284eaf18209891069b725f7c14280fbe834f1e0daa16b2fedb8621962399c581"
+    },
+    {
+      "index_zero_based": 10,
+      "id": "01f63a33",
+      "source_sha256": "532cc813af7ad1b501b64f178003a9625785bb2ffc151bd593a1cdcc9c67a4c3"
+    },
+    {
+      "index_zero_based": 11,
+      "id": "f8365144",
+      "source_sha256": "dcbd4b3eb88a7e4ba789a90bec1bdd6f454628e8fe8ddc2a59cacc6d544cd13f"
+    },
+    {
+      "index_zero_based": 12,
+      "id": "0cbaaea9",
+      "source_sha256": "0ccc581ce30db28ed5b94211f1f2e6ab5e16d67f4db77382f5c8664fc50e3d42"
+    },
+    {
+      "index_zero_based": 15,
+      "id": "2f018c80",
+      "source_sha256": "0527252a9e48d8fe6beddceb6e98a685f916d36302b396d0d3d71a77808af6fa"
+    },
+    {
+      "index_zero_based": 17,
+      "id": "314d2afb",
+      "source_sha256": "e3edcc4137a0328e0f1f65593fe689a444dac0271a555920e54792a0fae01ce6"
+    },
+    {
+      "index_zero_based": 18,
+      "id": "3a422fca",
+      "source_sha256": "e667bcb504f31dddda5ae2b29d9ca2800cc02a7eeb7297f3a2e16997d344df62"
+    },
+    {
+      "index_zero_based": 20,
+      "id": "754c4cc9",
+      "source_sha256": "41b9c4639a291b64f00a8ba1f9ddcaaef78f95dbda7540cc76c9d3f582875eee"
+    },
+    {
+      "index_zero_based": 21,
+      "id": "29e26413",
+      "source_sha256": "05fcfe4a78fa24326191e1d123f9700eb66c6fea4d7c2e0aad349353002b6550"
+    },
+    {
+      "index_zero_based": 22,
+      "id": "6d132c13",
+      "source_sha256": "d5593c99738c9ca54d9919cee35b24e3c7d77842c45e63e43a1383a5f76a17a8"
+    },
+    {
+      "index_zero_based": 25,
+      "id": "097b6df7",
+      "source_sha256": "5bb4b1beb43a8f0ccfd0232cbb943468e9abae67bbdf3c05e3660bd9c0fb9e9e"
+    },
+    {
+      "index_zero_based": 28,
+      "id": "d770d92c",
+      "source_sha256": "afb33d94c86bc699a08c7781a5f2ee27c210c1b389c00e6ef12447e90bf45e89"
+    },
+    {
+      "index_zero_based": 32,
+      "id": "33e9f5d5",
+      "source_sha256": "8dce8475bd60b34b7ce66ec1a673f0120a9124f91eb475bb091a709c3bb01e3b"
+    },
+    {
+      "index_zero_based": 35,
+      "id": "a8f3bb45",
+      "source_sha256": "5e87cc3d56a85590d309bc314294fc60cd7966b493d08f60fe44f6d57d4ab195"
+    },
+    {
+      "index_zero_based": 37,
+      "id": "2dae7cd5",
+      "source_sha256": "dc294752bff2c10adcd9ee068b8ef802b82e81aa6d6db8ad9f354518c9192449"
+    },
+    {
+      "index_zero_based": 40,
+      "id": "19a33e07",
+      "source_sha256": "839ab03f6a5ff84836700eff576c6fb8cb18d009fe58d5a9ec5ca17c6c80e599"
+    },
+    {
+      "index_zero_based": 43,
+      "id": "09237999",
+      "source_sha256": "353fb9bc540ec642979380236f6202ac9a1a7bdea445efb08a9e7e0aab2e5fd7"
+    },
+    {
+      "index_zero_based": 44,
+      "id": "640258d0",
+      "source_sha256": "04cddc6137729cf60275a7b69fef767d5b2b034b2fb780f34eb632b63738434e"
+    },
+    {
+      "index_zero_based": 47,
+      "id": "1ce3e3fc",
+      "source_sha256": "5325ff4b5caa5c5fe77165836ceb1ef6aec86c7bc4705b2a5331fa1a6218bc07"
+    },
+    {
+      "index_zero_based": 51,
+      "id": "ac8ca3d9",
+      "source_sha256": "c49fc9ccb636c26ae36ca0add2512b59ff7f9f2c7188d77cee0a19f78c40b114"
+    },
+    {
+      "index_zero_based": 52,
+      "id": "c2cebb87",
+      "source_sha256": "c3ca7090f500209fbf4994e1e11082951502c2750efec2dfc5379000db7b8f7f"
+    },
+    {
+      "index_zero_based": 55,
+      "id": "dcdbc7ae",
+      "source_sha256": "6bccb1b49c28b470d6422de5437519de878af146d850eac691e5068e79bda093"
+    },
+    {
+      "index_zero_based": 58,
+      "id": "a8a89f5c",
+      "source_sha256": "a355241b41a450198ae54e315c91bd9be47ef81e68ecf70efb8c0d6750aa0ded"
+    },
+    {
+      "index_zero_based": 61,
+      "id": "817d37fd",
+      "source_sha256": "fc34f8445d755576f5b3febd28e18d5bf069363276e0a995e4a3c8150388607f"
+    },
+    {
+      "index_zero_based": 62,
+      "id": "0c5ee0b0",
+      "source_sha256": "daabe8502013811a62c9821c1d61f4a8e084053a4c5227dba2163d83eb84f61f"
+    }
+  ],
+  "markdown_source_changed_between_commits": [
+    0,
+    4,
+    5,
+    9,
+    13,
+    14,
+    16,
+    19,
+    23,
+    24,
+    26,
+    27,
+    29,
+    30,
+    31,
+    33,
+    34,
+    36,
+    38,
+    39,
+    41,
+    42,
+    45,
+    46,
+    48,
+    49,
+    50,
+    53,
+    54,
+    56,
+    57,
+    59,
+    60,
+    63,
+    64,
+    65
+  ],
+  "outputs": [
+    {
+      "cell": 6,
+      "id": "5052493e",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "3f5694638d9392cc32f0bfdf9a09c316224e2da74ce013918df875b4ce9c6a9b"
+    },
+    {
+      "cell": 7,
+      "id": "ced8397f",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "750e6f937f4a880304f68ac7b063d33b6e59c8300108718c511ff5bb0ca53283"
+    },
+    {
+      "cell": 12,
+      "id": "0cbaaea9",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "591ebcf67939460279621d88943a3f9acc4b1c09ff55060023db5ed1b2462187"
+    },
+    {
+      "cell": 20,
+      "id": "754c4cc9",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "2137a5c8d528280dd5bc1331562d52ba2c97d675434631e229582ae92b7f7a36"
+    },
+    {
+      "cell": 22,
+      "id": "6d132c13",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "png_path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/assets/cell-22-6d132c13-output-0.png",
+      "png_sha256": "75dbb74a715d070c74c491b8b42a19368d50955d8ae39ec56f1c49063d580bdf",
+      "inspection": "decoded original saved PNG and visually inspected; not newly generated"
+    },
+    {
+      "cell": 25,
+      "id": "097b6df7",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ],
+      "saved_text_sha256": "eb4bac7f26dee41034cf3f347370083c067f2d092348dcbfd04c7613e6a6ac2e"
+    },
+    {
+      "cell": 32,
+      "id": "33e9f5d5",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "fe7335ace09e22643667af21d6b656626a535a4df2cafa547ec7688eb7c9ddb0"
+    },
+    {
+      "cell": 43,
+      "id": "09237999",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "c35f36c79ce243c1c1ad030cb81e9f7ce388da60b2b8648166f33f12d09f0fc5"
+    },
+    {
+      "cell": 43,
+      "id": "09237999",
+      "output_index": 1,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "4bfd13934675fb3e25704957eb88c4a5f6e8392f1935ad2d41164bc9c16a82a9"
+    },
+    {
+      "cell": 44,
+      "id": "640258d0",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "png_path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/assets/cell-44-640258d0-output-0.png",
+      "png_sha256": "60d1e6b3f990e95c5f205832e9adb5c503a0e95ddee90f228b1927d18b7b5fea",
+      "inspection": "decoded original saved PNG and visually inspected; not newly generated"
+    },
+    {
+      "cell": 47,
+      "id": "1ce3e3fc",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "9282d5855e29da9707cd2b8422192c1d175df6c52f25b0590e2e6e793fa87584"
+    },
+    {
+      "cell": 47,
+      "id": "1ce3e3fc",
+      "output_index": 1,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "ce4ca07eb5827a4f1dcec96daf7632689f863c0d503037c0c73be07294f53cf2"
+    },
+    {
+      "cell": 51,
+      "id": "ac8ca3d9",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "f545ed0dc92a78f938c2703a64451f808ad423102c0aedf8d4bd9beef06ca664"
+    },
+    {
+      "cell": 51,
+      "id": "ac8ca3d9",
+      "output_index": 1,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "96d9faa2c3177bf53e32f63485c19bb60b91a3c675d3f54ee950f7b275926633"
+    },
+    {
+      "cell": 52,
+      "id": "c2cebb87",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "png_path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/assets/cell-52-c2cebb87-output-0.png",
+      "png_sha256": "b34287efd363b4b6bd1882262c4506ef9443709ab68bda555e824dd1d4e7a671",
+      "inspection": "decoded original saved PNG and visually inspected; not newly generated"
+    },
+    {
+      "cell": 55,
+      "id": "dcdbc7ae",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "1c94ff2ab68a5787d16dd923fe9ada1ef67828063d424e344041afe90c4229e5"
+    },
+    {
+      "cell": 55,
+      "id": "dcdbc7ae",
+      "output_index": 1,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "9f56f1eee94a7b8137a9a1c8a4f84619ad0e3fd1898813593ae6e29a369c5e3a"
+    },
+    {
+      "cell": 58,
+      "id": "a8a89f5c",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "31b815969097a8b26d4742d5af8a9fb2bf0dbc982d782d54723f5b23b974faca"
+    },
+    {
+      "cell": 61,
+      "id": "817d37fd",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "85e68d7ea7c1bee3cdb685c801aa757cbd6a3a94a828af88f7a99ab54ad9f0fd"
+    },
+    {
+      "cell": 61,
+      "id": "817d37fd",
+      "output_index": 1,
+      "output_type": "display_data",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ],
+      "saved_text_sha256": "9fcb90ab77ca38bc85eee5cf89da7191ccbdb38642d477e8024baff43d83d05b"
+    },
+    {
+      "cell": 62,
+      "id": "0c5ee0b0",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": [],
+      "saved_text_sha256": "ac8549607a70845323c4ecad6b6edad2a50c6903c76f0f0fd17661c4ccb712ba"
+    }
+  ],
+  "external_primary_sources": [
+    {
+      "title": "Pearl, The Seven Tools of Causal Inference with Reflections on Machine Learning, author preprint 2018",
+      "url": "https://ftp.cs.ucla.edu/pub/stat_ser/r481.pdf",
+      "scope": "观测/干预/反事实与DAG语言；不为当前ETF诊断提供识别保证",
+      "access_date": "2026-12-01"
+    },
+    {
+      "title": "Phipson & Smyth, Permutation P-values Should Never Be Zero, author preprint arXiv 1603.05766",
+      "url": "https://arxiv.org/abs/1603.05766",
+      "scope": "随机置换p的离散计算；加1不修复错误交换性",
+      "access_date": "2026-12-01"
+    },
+    {
+      "title": "Daniel & Moskowitz, Momentum Crashes, NBER working paper 20439 (2014); published JFE 2016",
+      "url": "https://www.nber.org/papers/w20439",
+      "scope": "恐慌/高波动/市场反弹的动量崩盘；高VIX IC较低不等于直接复现策略崩盘",
+      "access_date": "2026-12-01"
+    }
+  ],
+  "limitations": [
+    "External imported ml4t library implementation not executed or comprehensively audited at pinned package version.",
+    "Existing saved outputs do not establish execution order or prove agreement with currently displayed source.",
+    "All saved numerical results are explicitly not locally revalidated."
+  ]
+}

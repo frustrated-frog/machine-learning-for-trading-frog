@@ -1,0 +1,310 @@
+{
+  "notebook": "07_defining_the_learning_task/04_maximum_favorable_adverse_excursion.ipynb",
+  "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "reviewed_commit": "c842543381feadec9455550168eb8c296756848c",
+  "review_date": "2026-12-01",
+  "mode": "static-only; no notebook execution, training, install or dataset download",
+  "saved_outputs_identical_between_commits": true,
+  "cells": [
+    {
+      "index": 0,
+      "id": "77ddd681",
+      "type": "markdown"
+    },
+    {
+      "index": 1,
+      "id": "7df92a98",
+      "type": "code"
+    },
+    {
+      "index": 2,
+      "id": "7406b3bc",
+      "type": "code"
+    },
+    {
+      "index": 3,
+      "id": "4299e922",
+      "type": "code"
+    },
+    {
+      "index": 4,
+      "id": "98a2950e",
+      "type": "markdown"
+    },
+    {
+      "index": 5,
+      "id": "c3b4d00a",
+      "type": "code"
+    },
+    {
+      "index": 6,
+      "id": "6bd0c7d8",
+      "type": "markdown"
+    },
+    {
+      "index": 7,
+      "id": "ebe8f839",
+      "type": "code"
+    },
+    {
+      "index": 8,
+      "id": "7f6cefe4",
+      "type": "code"
+    },
+    {
+      "index": 9,
+      "id": "15fc8b59",
+      "type": "markdown"
+    },
+    {
+      "index": 10,
+      "id": "f7e10543",
+      "type": "markdown"
+    },
+    {
+      "index": 11,
+      "id": "70cb8700",
+      "type": "code"
+    },
+    {
+      "index": 12,
+      "id": "cf0d9a72",
+      "type": "markdown"
+    },
+    {
+      "index": 13,
+      "id": "b11f77a6",
+      "type": "code"
+    },
+    {
+      "index": 14,
+      "id": "71baf331",
+      "type": "markdown"
+    },
+    {
+      "index": 15,
+      "id": "744e8374",
+      "type": "code"
+    },
+    {
+      "index": 16,
+      "id": "868bac9c",
+      "type": "markdown"
+    },
+    {
+      "index": 17,
+      "id": "95891b5e",
+      "type": "markdown"
+    },
+    {
+      "index": 18,
+      "id": "a3e506ef",
+      "type": "code"
+    },
+    {
+      "index": 19,
+      "id": "b5efd331",
+      "type": "markdown"
+    },
+    {
+      "index": 20,
+      "id": "ace8f061",
+      "type": "markdown"
+    },
+    {
+      "index": 21,
+      "id": "1bebc221",
+      "type": "code"
+    },
+    {
+      "index": 22,
+      "id": "31e2ed38",
+      "type": "markdown"
+    },
+    {
+      "index": 23,
+      "id": "05e7220b",
+      "type": "code"
+    },
+    {
+      "index": 24,
+      "id": "2fd4231a",
+      "type": "markdown"
+    },
+    {
+      "index": 25,
+      "id": "717d1c27",
+      "type": "code"
+    },
+    {
+      "index": 26,
+      "id": "84a57ae2",
+      "type": "markdown"
+    },
+    {
+      "index": 27,
+      "id": "1507e130",
+      "type": "markdown"
+    },
+    {
+      "index": 28,
+      "id": "4ffd3549",
+      "type": "code"
+    },
+    {
+      "index": 29,
+      "id": "a3dd3d15",
+      "type": "markdown"
+    },
+    {
+      "index": 30,
+      "id": "af09371c",
+      "type": "code"
+    },
+    {
+      "index": 31,
+      "id": "fad991a5",
+      "type": "code"
+    },
+    {
+      "index": 32,
+      "id": "843f0b41",
+      "type": "markdown"
+    },
+    {
+      "index": 33,
+      "id": "fed8411c",
+      "type": "markdown"
+    },
+    {
+      "index": 34,
+      "id": "fdb2ae2b",
+      "type": "code"
+    },
+    {
+      "index": 35,
+      "id": "03b92e33",
+      "type": "markdown"
+    },
+    {
+      "index": 36,
+      "id": "8d0e0868",
+      "type": "markdown"
+    },
+    {
+      "index": 37,
+      "id": "5b23d0e7",
+      "type": "code"
+    },
+    {
+      "index": 38,
+      "id": "f0a84cd6",
+      "type": "markdown"
+    },
+    {
+      "index": 39,
+      "id": "23e35d01",
+      "type": "code"
+    },
+    {
+      "index": 40,
+      "id": "ab4ad0c7",
+      "type": "markdown"
+    },
+    {
+      "index": 41,
+      "id": "208bcfd2",
+      "type": "markdown"
+    },
+    {
+      "index": 42,
+      "id": "522991a8",
+      "type": "markdown"
+    },
+    {
+      "index": 43,
+      "id": "4314d3c1",
+      "type": "code"
+    },
+    {
+      "index": 44,
+      "id": "fea14356",
+      "type": "code"
+    },
+    {
+      "index": 45,
+      "id": "8488aca1",
+      "type": "code"
+    },
+    {
+      "index": 46,
+      "id": "d440284b",
+      "type": "markdown"
+    },
+    {
+      "index": 47,
+      "id": "230ead3b",
+      "type": "code"
+    },
+    {
+      "index": 48,
+      "id": "8fd79a43",
+      "type": "markdown"
+    },
+    {
+      "index": 49,
+      "id": "1e2a66f7",
+      "type": "code"
+    },
+    {
+      "index": 50,
+      "id": "2dc4c7b8",
+      "type": "markdown"
+    }
+  ],
+  "external_sources": [
+    {
+      "title": "CME订单类型",
+      "url": "https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types",
+      "accessed": "2026-12-01",
+      "boundary": "止损触发与成交订单的机制边界"
+    },
+    {
+      "title": "Fidelity ATR",
+      "url": "https://www.fidelity.com/learning-center/trading-investing/technical-analysis/technical-indicator-guide/atr",
+      "accessed": "2026-12-01",
+      "boundary": "ATR定义与递推；非最优障碍依据"
+    },
+    {
+      "title": "Polars shift",
+      "url": "https://docs.pola.rs/api/python/stable/reference/expressions/api/polars.Expr.shift.html",
+      "accessed": "2026-12-01",
+      "boundary": "行移位语义，版本默认值需另核"
+    },
+    {
+      "title": "Polars EMA",
+      "url": "https://docs.pola.rs/api/python/stable/reference/expressions/api/polars.Expr.ewm_mean.html",
+      "accessed": "2026-12-01",
+      "boundary": "adjust=False递推形式"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/cell-18-output-0.png",
+      "sha256": "30203f89ad22af4946ca49c6cdbada77769911fdc186c63ced43bf49113a0688"
+    },
+    {
+      "path": "assets/cell-25-output-0.png",
+      "sha256": "21f91f8352e3e1b7615eba5d3316610e7dabcccc4a785d4b03bdba87692442fe"
+    },
+    {
+      "path": "assets/cell-31-output-0.png",
+      "sha256": "259c8cd6e385e6ac8bda47c546dddc8a7532f4c079429127688b3b354a494431"
+    },
+    {
+      "path": "assets/保存文本输出.md",
+      "sha256": "5502d57c02ab6e5f2d3e42c9265615494b7c285dd122a1ecb8a6d8916f6e7c34"
+    }
+  ],
+  "static_code_comparison": "All code-cell ASTs equal between commits after stripping standalone string expressions/docstrings; no code was executed."
+}

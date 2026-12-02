@@ -1,0 +1,99 @@
+{
+  "source": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/05_rp_pca.ipynb",
+  "date": "2026-12-01",
+  "sha256": "b426d68f84b847f663bbb6dc16cdc24957b81685f05cb6d19a822f65074388b4",
+  "commits": {
+    "c842543381feadec9455550168eb8c296756848c": {
+      "sha256": "b426d68f84b847f663bbb6dc16cdc24957b81685f05cb6d19a822f65074388b4",
+      "identical": true
+    },
+    "fe70d7e1357061d5192389e20cb095ed89dc75e0": {
+      "sha256": "b426d68f84b847f663bbb6dc16cdc24957b81685f05cb6d19a822f65074388b4",
+      "identical": true
+    }
+  },
+  "cell_count": 33,
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "fa9680f2"
+    },
+    {
+      "index": 1,
+      "id": "649a250c"
+    },
+    {
+      "index": 4,
+      "id": "f6fb05ed"
+    },
+    {
+      "index": 6,
+      "id": "79ca9ea0"
+    },
+    {
+      "index": 9,
+      "id": "48d152a4"
+    },
+    {
+      "index": 11,
+      "id": "00f3b84d"
+    },
+    {
+      "index": 13,
+      "id": "a121ecf0"
+    },
+    {
+      "index": 17,
+      "id": "7f539188"
+    },
+    {
+      "index": 19,
+      "id": "db071ca6"
+    },
+    {
+      "index": 25,
+      "id": "6772af12"
+    },
+    {
+      "index": 30,
+      "id": "27ce626c"
+    },
+    {
+      "index": 32,
+      "id": "08d1432b"
+    }
+  ],
+  "pngs": [
+    {
+      "cell_index": 18,
+      "cell_id": "ba793a96",
+      "output_index": 0,
+      "file": "cell-18-ba793a96-0.png",
+      "sha256": "0b656d20b801de604c5da9344db2364a2ab15bdd13c9102a84bb84c3d26a5800"
+    },
+    {
+      "cell_index": 18,
+      "cell_id": "ba793a96",
+      "output_index": 2,
+      "file": "cell-18-ba793a96-2.png",
+      "sha256": "e8eb0c5714070a40aa2677f3743cc12e44f859d5a420d4751ffdd181e95e242e"
+    },
+    {
+      "cell_index": 31,
+      "cell_id": "39f6f53d",
+      "output_index": 0,
+      "file": "cell-31-39f6f53d-0.png",
+      "sha256": "7403563899392f7f3d8143c0db4bfaee82b11af2059cda588f29eeb94eb43077"
+    }
+  ],
+  "read_only_helper_sha256": {
+    "utils/style.py": "065b320d2a7a223214ea9f35c3b0e6b01ef4d4bc9cded4031de8cf8028f50653",
+    "utils/reproducibility.py": "827b90194325eaa1876d6ea6e032cd4cd8c45a997feaec65803d127ad2775148",
+    "data/__init__.py": "d50cd618befb3e8a4f753bc4189079de67af9bd195af8afccb11c2bb16097aa8",
+    "data/etfs/loader.py": "c8c3b78a2c6e46aa4f12c4ba5183d74a3dc49b0839317984ee9a4af239a9a21c",
+    "utils/data_quality.py": "0a5804ad566f166123c821ef04601e6b7da10b6894d564949aba5842e9e13c45"
+  },
+  "python_sidecar_sha256": "005a4f19c754151ae66936d53a10e3ee5a189d1d64b2f643e8806496d66f365d",
+  "png_visual_inspection": "所有PNG逐张通过view_image查看；原样保存，未裁改。",
+  "scope": "仅静态解析与阅读；未加载数据集、未导入目标模块、未运行Notebook或训练回测。"
+}

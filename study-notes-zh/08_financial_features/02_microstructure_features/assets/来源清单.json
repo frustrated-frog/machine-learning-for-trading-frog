@@ -1,0 +1,324 @@
+{
+  "source_notebook": "08_financial_features/02_microstructure_features.ipynb",
+  "source_script": "08_financial_features/02_microstructure_features.py",
+  "english_baseline_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "verification": "Notebook两commit逐字节一致；本轮静态阅读，不运行/加载数据/训练/安装/下载数据集",
+  "notebook_sha256": "bd9737e6e8723551ca9a8c7c2655bb1eeaa5a81ce22e84cb5371bf75db0c82f5",
+  "code_cells": [
+    {
+      "index": 1,
+      "id": "2e9c69d3"
+    },
+    {
+      "index": 2,
+      "id": "a9045a96"
+    },
+    {
+      "index": 3,
+      "id": "83243b8c"
+    },
+    {
+      "index": 6,
+      "id": "9228ce0b"
+    },
+    {
+      "index": 7,
+      "id": "a2b0c9ce"
+    },
+    {
+      "index": 10,
+      "id": "441e0eb1"
+    },
+    {
+      "index": 12,
+      "id": "d6c9708f"
+    },
+    {
+      "index": 15,
+      "id": "efab4b68"
+    },
+    {
+      "index": 17,
+      "id": "c8ae4188"
+    },
+    {
+      "index": 19,
+      "id": "001c09d0"
+    },
+    {
+      "index": 22,
+      "id": "4d160460"
+    },
+    {
+      "index": 24,
+      "id": "b2e84794"
+    },
+    {
+      "index": 27,
+      "id": "b92f8005"
+    },
+    {
+      "index": 29,
+      "id": "7c842170"
+    },
+    {
+      "index": 30,
+      "id": "a81439b3"
+    },
+    {
+      "index": 33,
+      "id": "e01ad811"
+    }
+  ],
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "a378ebd3"
+    },
+    {
+      "index": 4,
+      "id": "9c3d81ce"
+    },
+    {
+      "index": 5,
+      "id": "7471a708"
+    },
+    {
+      "index": 8,
+      "id": "a11bc54c"
+    },
+    {
+      "index": 9,
+      "id": "a02b5c62"
+    },
+    {
+      "index": 11,
+      "id": "85f262ff"
+    },
+    {
+      "index": 13,
+      "id": "45002fde"
+    },
+    {
+      "index": 14,
+      "id": "95e31268"
+    },
+    {
+      "index": 16,
+      "id": "743b5370"
+    },
+    {
+      "index": 18,
+      "id": "1c884813"
+    },
+    {
+      "index": 20,
+      "id": "7c270e11"
+    },
+    {
+      "index": 21,
+      "id": "8ce4b755"
+    },
+    {
+      "index": 23,
+      "id": "bfb5e6cb"
+    },
+    {
+      "index": 25,
+      "id": "31a565a4"
+    },
+    {
+      "index": 26,
+      "id": "541e3bb7"
+    },
+    {
+      "index": 28,
+      "id": "d14fcaa1"
+    },
+    {
+      "index": 31,
+      "id": "32b8f5f3"
+    },
+    {
+      "index": 32,
+      "id": "19360998"
+    },
+    {
+      "index": 34,
+      "id": "b66d2b12"
+    },
+    {
+      "index": 35,
+      "id": "8be869c6"
+    }
+  ],
+  "outputs": [
+    {
+      "cell_index": 6,
+      "cell_id": "9228ce0b",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 7,
+      "cell_id": "a2b0c9ce",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 10,
+      "cell_id": "441e0eb1",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 12,
+      "cell_id": "d6c9708f",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 12,
+      "cell_id": "d6c9708f",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 15,
+      "cell_id": "efab4b68",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/02_microstructure_features/assets/cell-015-output-00.png",
+      "sha256": "655fb0455bf79e2368975581fc8c9ed79ffb9752985b4335a8d2e9ef7ea45282",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 17,
+      "cell_id": "c8ae4188",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/02_microstructure_features/assets/cell-017-output-00.png",
+      "sha256": "2bcc366eb8b87ca8cacbc9987ba07cfc1ee6459646b3c4e659d57e152eb050e7",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 17,
+      "cell_id": "c8ae4188",
+      "output_index": 1,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 19,
+      "cell_id": "001c09d0",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 22,
+      "cell_id": "4d160460",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/02_microstructure_features/assets/cell-022-output-00.png",
+      "sha256": "87a964a9a18a20aff24705c6510f9eddf5a881f3b3c4ea651b7b8be2cc76d2c7",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 24,
+      "cell_id": "b2e84794",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 27,
+      "cell_id": "b92f8005",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 30,
+      "cell_id": "a81439b3",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/02_microstructure_features/assets/cell-030-output-00.png",
+      "sha256": "3ea09bd49705a4a6033108aa1bc4e99e5f7d5b9feb635229d86c0f8aa598a3b6",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 33,
+      "cell_id": "e01ad811",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    }
+  ],
+  "static_local_dependencies": [
+    "08_financial_features/README.md",
+    "data/equities/loader.py",
+    "utils/style.py"
+  ],
+  "external_package_limit": "ml4t.engineer源码未在仓库/已找到本地路径定位，未安装导入；库内部细节不冒称已验证",
+  "external_sources": [
+    {
+      "title": "Kyle (1985)",
+      "url": "https://personal.utdallas.edu/~nina.baranchuk/Fin7310/papers/Kyle1985.pdf",
+      "access_date": "2026-12-01",
+      "scope": "原论文模型结构和单期均衡；不等同本Notebook ratio"
+    },
+    {
+      "title": "Roll (1984)",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6261.1984.tb03897.x/full",
+      "access_date": "2026-12-01",
+      "scope": "原论文成交价负协方差推导与假设；不验证五分钟bar真实价差"
+    },
+    {
+      "title": "Amihud (2002)",
+      "url": "https://www.cis.upenn.edu/~mkearns/finread/amihud.pdf",
+      "access_date": "2026-12-01",
+      "scope": "原论文日频不流动性定义；不将日频定价结论移植为单日五分钟表现"
+    },
+    {
+      "title": "Cont, Kukanov & Stoikov (2011预印本，2014期刊版)",
+      "url": "https://arxiv.org/pdf/1011.6402",
+      "access_date": "2026-12-01",
+      "scope": "原论文盘口事件OFI定义；与本Notebook成交量比率区分"
+    },
+    {
+      "title": "Nasdaq TotalView-ITCH 5.0",
+      "url": "https://www.nasdaqtrader.com/content/technicalsupport/specifications/dataproducts/NQTVITCHspecification.pdf",
+      "access_date": "2026-12-01",
+      "scope": "官方消息类型、价格编码与P方向字段；不验证本地解析数据"
+    },
+    {
+      "title": "VPIN提出者说明",
+      "url": "https://www.quantresearch.org/VPIN.pdf",
+      "access_date": "2026-12-01",
+      "scope": "仅定义和体积同步思想；不采纳预警效果为本次实验成果"
+    }
+  ]
+}

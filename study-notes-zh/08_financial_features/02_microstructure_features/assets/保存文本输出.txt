@@ -1,0 +1,83 @@
+## cell 6 id 9228ce0b output 0 stream
+ITCH data available: 15,114 trade messages loaded
+
+
+## cell 7 id a2b0c9ce output 0 stream
+Loaded 88,572 trades across 3 stocks
+spanning 1 trading day(s): 2020-01-30 09:30:00.002266 to 2020-01-30 15:59:59.999044
+
+
+## cell 10 id 441e0eb1 output 0 stream
+Aggregated to 234 bars
+Columns: ['stock', 'timestamp', 'open', 'high', 'low', 'close', 'volume', 'trade_count', 'buy_volume', 'sell_volume', 'returns', 'dollar_volume', 'ofi']
+
+AAPL: 77 bars
+
+
+## cell 12 id d6c9708f output 0 stream
+Trade-based features computed:
+
+
+## cell 12 id d6c9708f output 1 text/plain
+shape: (10, 6)
+┌─────────────────────┬─────────┬─────────────┬──────────┬─────────────┬───────────┐
+│ timestamp           ┆ close   ┆ kyle_lambda ┆ amihud   ┆ roll_spread ┆ ofi       │
+│ ---                 ┆ ---     ┆ ---         ┆ ---      ┆ ---         ┆ ---       │
+│ datetime[ns]        ┆ f64     ┆ f64         ┆ f64      ┆ f64         ┆ f64       │
+╞═════════════════════╪═════════╪═════════════╪══════════╪═════════════╪═══════════╡
+│ 2020-01-30 15:10:00 ┆ 321.08  ┆ 0.001004    ┆ 0.000565 ┆ 0.316581    ┆ -0.082348 │
+│ 2020-01-30 15:15:00 ┆ 321.71  ┆ 0.001066    ┆ 0.000565 ┆ 0.235676    ┆ 0.421245  │
+│ 2020-01-30 15:20:00 ┆ 322.23  ┆ 0.001143    ┆ 0.000586 ┆ 0.064782    ┆ 0.447878  │
+│ 2020-01-30 15:25:00 ┆ 321.77  ┆ 0.001174    ┆ 0.000557 ┆ 0.207022    ┆ -0.131579 │
+│ 2020-01-30 15:30:00 ┆ 322.05  ┆ 0.001106    ┆ 0.000494 ┆ 0.214769    ┆ 0.068913  │
+│ 2020-01-30 15:35:00 ┆ 322.355 ┆ 0.00113     ┆ 0.000487 ┆ 0.197683    ┆ 0.054177  │
+│ 2020-01-30 15:40:00 ┆ 322.72  ┆ 0.001154    ┆ 0.000492 ┆ 0.174818    ┆ 0.023755  │
+│ 2020-01-30 15:45:00 ┆ 323.085 ┆ 0.001169    ┆ 0.000484 ┆ 0.156797    ┆ 0.162584  │
+│ 2020-01-30 15:50:00 ┆ 323.38  ┆ 0.001077    ┆ 0.000409 ┆ 0.222852    ┆ 0.046178  │
+│ 2020-01-30 15:55:00 ┆ 323.89  ┆ 0.001039    ┆ 0.000375 ┆ 0.246483    ┆ -0.066738 │
+└─────────────────────┴─────────┴─────────────┴──────────┴─────────────┴───────────┘
+
+## cell 17 id c8ae4188 output 1 stream
+Kyle lambda vs Amihud, over 39 bars of one session:
+  Pearson  -0.260
+  Spearman -0.348
+
+
+## cell 19 id 001c09d0 output 0 stream
+with every volume multiplied by 10, the median ratio to the original:
+  Kyle lambda 1.000
+  Amihud      0.100
+
+
+## cell 24 id b2e84794 output 0 stream
+OFI predictive content (n=38 bars):
+  same-bar OFI vs same-bar return    +0.5220   95% interval (+0.243, +0.721), excludes zero
+  OFI vs next-bar return             +0.2133   95% interval (-0.114, +0.499), includes zero
+
+
+## cell 27 id b92f8005 output 0 stream
+For LOB state reconstruction, see Chapter 3 notebooks.
+This notebook focuses on trade-based features (flow only).
+
+
+## cell 33 id e01ad811 output 0 stream
+Liquidity Summary by Stock:
+shape: (3, 7)
+┌───────┬─────────────┬───────────────┬─────────────────┬─────────────────┬───────────────┬────────┐
+│ stock ┆ kyle_median ┆ amihud_median ┆ abs_return_medi ┆ dollar_volume_m ┆ return_per_mm ┆ n_bars │
+│ ---   ┆ ---         ┆ ---           ┆ an              ┆ edian           ┆ ---           ┆ ---    │
+│ str   ┆ f64         ┆ f64           ┆ ---             ┆ ---             ┆ f64           ┆ u32    │
+│       ┆             ┆               ┆ f64             ┆ f64             ┆               ┆        │
+╞═══════╪═════════════╪═══════════════╪═════════════════╪═════════════════╪═══════════════╪════════╡
+│ AAPL  ┆ 0.001167    ┆ 0.000561      ┆ 0.000889        ┆ 2.1115e6        ┆ 0.000416      ┆ 40     │
+│ MSFT  ┆ 0.001604    ┆ 0.000415      ┆ 0.00093         ┆ 2.3281e6        ┆ 0.000351      ┆ 58     │
+│ TSLA  ┆ 0.003053    ┆ 0.000172      ┆ 0.001841        ┆ 1.0977e7        ┆ 0.00014       ┆ 58     │
+└───────┴─────────────┴───────────────┴─────────────────┴─────────────────┴───────────────┴────────┘
+
+orderings, smallest value first:
+  Kyle lambda                          AAPL < MSFT < TSLA
+  Amihud                               TSLA < MSFT < AAPL
+  median |return| per bar              AAPL < MSFT < TSLA
+  median dollar volume per bar         AAPL < MSFT < TSLA
+  median |return| per million dollars  TSLA < MSFT < AAPL
+

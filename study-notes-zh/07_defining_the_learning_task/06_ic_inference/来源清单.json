@@ -1,0 +1,214 @@
+{
+  "notebook": "07_defining_the_learning_task/06_ic_inference.ipynb",
+  "english_source_git": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "english_ipynb_sha256": "766f543cbc521edac3d053501ea8226c20631a2c65fae7cc5790172a84a1ba70",
+  "review_date": "2026-12-01",
+  "validation": "纯静态；未运行Notebook、训练、安装、下载数据；保存输出未在本地重新验证",
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "e3332634"
+    },
+    {
+      "index": 4,
+      "id": "439fa841"
+    },
+    {
+      "index": 6,
+      "id": "f6e22fce"
+    },
+    {
+      "index": 8,
+      "id": "06b16ee6"
+    },
+    {
+      "index": 9,
+      "id": "f3a1c46d"
+    },
+    {
+      "index": 11,
+      "id": "3b39af7f"
+    },
+    {
+      "index": 12,
+      "id": "d3704203"
+    },
+    {
+      "index": 14,
+      "id": "45736947"
+    },
+    {
+      "index": 16,
+      "id": "43c00d3a"
+    },
+    {
+      "index": 19,
+      "id": "8b18dd2b"
+    },
+    {
+      "index": 22,
+      "id": "1c53d4d9"
+    },
+    {
+      "index": 23,
+      "id": "fe6e68ee"
+    },
+    {
+      "index": 26,
+      "id": "bc177d95"
+    },
+    {
+      "index": 29,
+      "id": "5c7909be"
+    },
+    {
+      "index": 30,
+      "id": "797b0119"
+    },
+    {
+      "index": 32,
+      "id": "283bf104"
+    }
+  ],
+  "code_cells": [
+    {
+      "index": 1,
+      "id": "63343f53"
+    },
+    {
+      "index": 2,
+      "id": "cf61a243"
+    },
+    {
+      "index": 3,
+      "id": "bd361ef1"
+    },
+    {
+      "index": 5,
+      "id": "4740a5e0"
+    },
+    {
+      "index": 7,
+      "id": "1fbccf8f"
+    },
+    {
+      "index": 10,
+      "id": "8fdba482"
+    },
+    {
+      "index": 13,
+      "id": "3634cf39"
+    },
+    {
+      "index": 15,
+      "id": "1c3aa1ef"
+    },
+    {
+      "index": 17,
+      "id": "eb47dfa7"
+    },
+    {
+      "index": 18,
+      "id": "e2518be2"
+    },
+    {
+      "index": 20,
+      "id": "d90d8f21"
+    },
+    {
+      "index": 21,
+      "id": "01916d3d"
+    },
+    {
+      "index": 24,
+      "id": "81395468"
+    },
+    {
+      "index": 25,
+      "id": "3fa0b34b"
+    },
+    {
+      "index": 27,
+      "id": "a75a31fa"
+    },
+    {
+      "index": 28,
+      "id": "b0ca0891"
+    },
+    {
+      "index": 31,
+      "id": "9f2bfcd4"
+    }
+  ],
+  "images": [
+    {
+      "file": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/07_defining_the_learning_task/06_ic_inference/assets/cell-21-01916d3d-0.png",
+      "sha256": "f3740dbbfb7fc783d338915ca4e2946475565651623d8426cb3e4e10562ab830",
+      "source": "fe70d7e Notebook保存的image/png，base64静态解码，已view_image观察"
+    },
+    {
+      "file": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/07_defining_the_learning_task/06_ic_inference/assets/cell-7-1fbccf8f-0.png",
+      "sha256": "930dd90b5a81b7d798eaa2c919bab762ba9fb19f76bb8b51de0c490a57758a80",
+      "source": "fe70d7e Notebook保存的image/png，base64静态解码，已view_image观察"
+    }
+  ],
+  "external_sources": [
+    {
+      "id": "newey_west",
+      "url": "https://users.ssc.wisc.edu/~behansen/718/NeweyWest1987.pdf",
+      "title": "Newey and West (1987), Econometrica 55(3), 703–708；原始论文大学镜像",
+      "applicability": "长期协方差、Bartlett权重、半正定与渐近性质；不证明本地带宽充分",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "newey_west_working",
+      "url": "https://www.nber.org/system/files/working_papers/t0055/t0055.pdf",
+      "title": "NBER Technical Working Paper 55, April 1986",
+      "applicability": "同研究工作论文版；区分1986工作论文与1987期刊版",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "politis_romano",
+      "url": "https://users.ssc.wisc.edu/~behansen/718/Politis%20Romano.pdf",
+      "title": "Politis and Romano (1994), The Stationary Bootstrap，原始论文大学镜像",
+      "applicability": "弱依赖平稳序列重抽的理论；不保证任意非平稳金融过程覆盖率",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "arch",
+      "url": "https://bashtage.github.io/arch/bootstrap/generated/arch.bootstrap.StationaryBootstrap.html",
+      "title": "arch官方StationaryBootstrap文档",
+      "applicability": "参数期望块长、seed与返回结构；网页当前版本不等同本地安装版",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "hac",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.sandwich_covariance.cov_hac.html",
+      "title": "statsmodels官方HAC文档",
+      "applicability": "自动带宽规则和Bartlett默认核；不据此断言ml4t依赖实现完全相同",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "ljungbox",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.diagnostic.acorr_ljungbox.html",
+      "title": "statsmodels官方Ljung–Box文档",
+      "applicability": "联合白噪声检验与自由度；本Notebook未打印具体Q/p",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    },
+    {
+      "id": "power",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.power.TTestPower.solve_power.html",
+      "title": "statsmodels官方功效规划文档",
+      "applicability": "区分effect size/alpha/power；本篇长期方差样本公式为独立推导",
+      "accessed": "2026-12-01",
+      "method": "web search/open，原论文与官方文档"
+    }
+  ]
+}

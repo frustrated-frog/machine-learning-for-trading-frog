@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-01",
+  "mode": "static documentation audit only",
+  "totals": {
+    "notebooks": 18,
+    "markdown_cells": 389,
+    "code_cells": 455,
+    "saved_png": 56,
+    "notes": 72
+  },
+  "initial_regular_files_verified_unchanged": 249,
+  "notebooks": [
+    {
+      "notebook": "01_backtest_first_principles",
+      "markdown": 23,
+      "code": 30,
+      "png": 5
+    },
+    {
+      "notebook": "02_futures_backtesting",
+      "markdown": 29,
+      "code": 42,
+      "png": 4
+    },
+    {
+      "notebook": "03_single_asset_vectorbt",
+      "markdown": 24,
+      "code": 33,
+      "png": 5
+    },
+    {
+      "notebook": "04_single_asset_ml4t_backtest",
+      "markdown": 26,
+      "code": 31,
+      "png": 5
+    },
+    {
+      "notebook": "05_stateful_strategies",
+      "markdown": 40,
+      "code": 42,
+      "png": 3
+    },
+    {
+      "notebook": "06_framework_parity",
+      "markdown": 18,
+      "code": 19,
+      "png": 2
+    },
+    {
+      "notebook": "07_engine_divergence_anatomy",
+      "markdown": 24,
+      "code": 28,
+      "png": 5
+    },
+    {
+      "notebook": "08_signal_method_comparison",
+      "markdown": 29,
+      "code": 29,
+      "png": 5
+    },
+    {
+      "notebook": "09_performance_reporting",
+      "markdown": 26,
+      "code": 33,
+      "png": 6
+    },
+    {
+      "notebook": "10_regime_backtest_analysis",
+      "markdown": 19,
+      "code": 25,
+      "png": 3
+    },
+    {
+      "notebook": "11_sharpe_ratio_inference",
+      "markdown": 29,
+      "code": 43,
+      "png": 2
+    },
+    {
+      "notebook": "12_dsr_validation",
+      "markdown": 29,
+      "code": 39,
+      "png": 5
+    },
+    {
+      "notebook": "13_ras_protocol",
+      "markdown": 21,
+      "code": 21,
+      "png": 2
+    },
+    {
+      "notebook": "14_cost_sensitivity",
+      "markdown": 13,
+      "code": 9,
+      "png": 3
+    },
+    {
+      "notebook": "15_lean_engine_parity",
+      "markdown": 8,
+      "code": 8,
+      "png": 0
+    },
+    {
+      "notebook": "16_case_study_lean_parity",
+      "markdown": 11,
+      "code": 9,
+      "png": 1
+    },
+    {
+      "notebook": "17_backtrader_zipline_engine_parity",
+      "markdown": 10,
+      "code": 7,
+      "png": 0
+    },
+    {
+      "notebook": "18_vectorbt_engine_parity",
+      "markdown": 10,
+      "code": 7,
+      "png": 0
+    }
+  ],
+  "errors": [],
+  "source_execution": "none; no dataset/loader/model/backtest execution",
+  "png_verification": "saved output image/png bytes match extracted assets; visual review by assigned readers",
+  "math_verification": "all display formula bodies preserved ignoring whitespace in complete translation; independent derivations reviewed separately"
+}

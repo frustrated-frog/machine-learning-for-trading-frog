@@ -1,0 +1,22 @@
+{
+  "source": "08_financial_features/06_robustness_sensitivity.ipynb",
+  "source_sha256": "fd8740ded4dd9c1c1570f65763ab5ae3291cd3e3c87a915f357add66e37d6463",
+  "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "mode": "静态阅读；所有保存实验未在本地重新验证",
+  "markdown_cells": 19,
+  "code_cells": 26,
+  "related_static_sources": [
+    {
+      "path": "case_studies/etfs/config/setup.yaml",
+      "sha256": "4a6b1dc1396de8476d62c8015b247b2caa4dfcf78fc6b944ab01222f4428a37e"
+    }
+  ],
+  "primary_references": [
+    "https://users.ssc.wisc.edu/~behansen/718/White2000.pdf",
+    "https://users.ssc.wisc.edu/~behansen/718/RomanoWolf2005.pdf"
+  ],
+  "reference_scope": "仅使用已浏览公开说明/摘要及论文明确支持的方法定位；未取得的付费全文不冒称已读；独立数学推导列明假设",
+  "png_manifest": "assets/图片来源.json"
+}

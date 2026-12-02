@@ -1,0 +1,37 @@
+[
+  {
+    "cell": 22,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/07_engine_divergence_anatomy/assets/cell-022-output-00.png",
+    "sha256": "36be50e639e81d235d35a884b93987d758bf0c604fc94e26116401da4a7ba78f",
+    "bytes": 65239
+  },
+  {
+    "cell": 29,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/07_engine_divergence_anatomy/assets/cell-029-output-00.png",
+    "sha256": "f07af22a458e285941961d88b9c1739d5664c6fca82ec045d6511b689252c18a",
+    "bytes": 31526
+  },
+  {
+    "cell": 35,
+    "output": 1,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/07_engine_divergence_anatomy/assets/cell-035-output-01.png",
+    "sha256": "a933adbd4b5485b0d04e1e18253e91d72b613246cede260fd58e9510bfc62001",
+    "bytes": 75661
+  },
+  {
+    "cell": 40,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/07_engine_divergence_anatomy/assets/cell-040-output-00.png",
+    "sha256": "ee9170501950cca8cf6d07033e22ebf802cc475c1cdea9afc3711976b5ac892b",
+    "bytes": 32970
+  },
+  {
+    "cell": 49,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/07_engine_divergence_anatomy/assets/cell-049-output-00.png",
+    "sha256": "96387fa3d89bd93c8e35aa4896191e8bc1514e438b3fa5264e0de757886784c4",
+    "bytes": 75706
+  }
+]

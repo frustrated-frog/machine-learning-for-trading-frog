@@ -1,0 +1,26 @@
+{
+  "source": "08_financial_features/case_study_feature_summary.ipynb",
+  "source_sha256": "547cc382803891118644a1f88a1b65b63b08961fe9eace6eb15820d501c94e80",
+  "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "mode": "静态阅读；所有保存实验未在本地重新验证",
+  "markdown_cells": 9,
+  "code_cells": 11,
+  "related_static_sources": [
+    {
+      "path": "case_studies/utils/analytics.py",
+      "sha256": "bc3f744510b149bee677daea7190b8adec682698a05eb0654afc88bcd977b084"
+    },
+    {
+      "path": "case_studies/utils/paired_metrics.py",
+      "sha256": "dfc49f53aa9bbf3b55a5ecc94676e1152daac4355b33f4110702d1b92b5c6795"
+    }
+  ],
+  "primary_references": [
+    "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/analysis-active-portfolio-management",
+    "https://www.degruyterbrill.com/document/doi/10.1515/9781400829408-021/html"
+  ],
+  "reference_scope": "仅使用已浏览公开说明/摘要及论文明确支持的方法定位；未取得的付费全文不冒称已读；独立数学推导列明假设",
+  "png_manifest": "assets/图片来源.json"
+}

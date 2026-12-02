@@ -1,0 +1,266 @@
+{
+  "source": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/08_supervised_autoencoder.ipynb",
+  "head": "c842543381feadec9455550168eb8c296756848c",
+  "baseline": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "date": "2026-12-01",
+  "sha256": "8d6312786dd740ab495db025f42093a7e59d847ee85db94d2a112b0beaf3702c",
+  "baseline_sha256": "8d6312786dd740ab495db025f42093a7e59d847ee85db94d2a112b0beaf3702c",
+  "byte_identical": true,
+  "images": [
+    {
+      "cell": 39,
+      "id": "6b8e1af9",
+      "output": 0,
+      "file": "cell-039-output-00.png",
+      "sha256": "99d07951efe0bb6266888150f01a662a7d75b11993c2eca767a5f28b97a4ded9"
+    },
+    {
+      "cell": 40,
+      "id": "851bdc8c",
+      "output": 0,
+      "file": "cell-040-output-00.png",
+      "sha256": "486a9fe5b44f3957b78bfb90e0b05b65a1c359291058bac16846d69cba9129a5"
+    },
+    {
+      "cell": 42,
+      "id": "ee96b0b6",
+      "output": 1,
+      "file": "cell-042-output-01.png",
+      "sha256": "774c5908d37bf87e862b7df993e3e845c846a7210a189d6166a4e4e5f658e2b3"
+    }
+  ],
+  "text_output_blocks": 14,
+  "cells": [
+    {
+      "index": 0,
+      "id": "30a5257c",
+      "type": "markdown"
+    },
+    {
+      "index": 1,
+      "id": "9bf1f225",
+      "type": "markdown"
+    },
+    {
+      "index": 2,
+      "id": "79610e59",
+      "type": "code"
+    },
+    {
+      "index": 3,
+      "id": "e5d25c14",
+      "type": "code"
+    },
+    {
+      "index": 4,
+      "id": "06a39eb5",
+      "type": "code"
+    },
+    {
+      "index": 5,
+      "id": "9689d8f9",
+      "type": "markdown"
+    },
+    {
+      "index": 6,
+      "id": "f02fa9f0",
+      "type": "code"
+    },
+    {
+      "index": 7,
+      "id": "05d4c518",
+      "type": "markdown"
+    },
+    {
+      "index": 8,
+      "id": "ae8c6c9c",
+      "type": "code"
+    },
+    {
+      "index": 9,
+      "id": "111c5060",
+      "type": "markdown"
+    },
+    {
+      "index": 10,
+      "id": "d69bd3eb",
+      "type": "code"
+    },
+    {
+      "index": 11,
+      "id": "c418ddd0",
+      "type": "markdown"
+    },
+    {
+      "index": 12,
+      "id": "b58ed204",
+      "type": "code"
+    },
+    {
+      "index": 13,
+      "id": "d8d9ebd4",
+      "type": "code"
+    },
+    {
+      "index": 14,
+      "id": "71c93a36",
+      "type": "markdown"
+    },
+    {
+      "index": 15,
+      "id": "cdd3fee3",
+      "type": "code"
+    },
+    {
+      "index": 16,
+      "id": "a42255f6",
+      "type": "code"
+    },
+    {
+      "index": 17,
+      "id": "f608afb9",
+      "type": "markdown"
+    },
+    {
+      "index": 18,
+      "id": "279e7962",
+      "type": "code"
+    },
+    {
+      "index": 19,
+      "id": "669fd7b0",
+      "type": "code"
+    },
+    {
+      "index": 20,
+      "id": "ceb69e70",
+      "type": "markdown"
+    },
+    {
+      "index": 21,
+      "id": "4caf595a",
+      "type": "code"
+    },
+    {
+      "index": 22,
+      "id": "6e3204d2",
+      "type": "markdown"
+    },
+    {
+      "index": 23,
+      "id": "c5f692c0",
+      "type": "code"
+    },
+    {
+      "index": 24,
+      "id": "f16c702f",
+      "type": "markdown"
+    },
+    {
+      "index": 25,
+      "id": "edb56255",
+      "type": "code"
+    },
+    {
+      "index": 26,
+      "id": "3a90ac2e",
+      "type": "markdown"
+    },
+    {
+      "index": 27,
+      "id": "779477f6",
+      "type": "code"
+    },
+    {
+      "index": 28,
+      "id": "e8d4e3fc",
+      "type": "code"
+    },
+    {
+      "index": 29,
+      "id": "3cd3802f",
+      "type": "code"
+    },
+    {
+      "index": 30,
+      "id": "bdd7ff7b",
+      "type": "markdown"
+    },
+    {
+      "index": 31,
+      "id": "e1dd316c",
+      "type": "code"
+    },
+    {
+      "index": 32,
+      "id": "385b4d44",
+      "type": "code"
+    },
+    {
+      "index": 33,
+      "id": "a3861e3d",
+      "type": "markdown"
+    },
+    {
+      "index": 34,
+      "id": "e54d9be3",
+      "type": "code"
+    },
+    {
+      "index": 35,
+      "id": "06f3b44e",
+      "type": "markdown"
+    },
+    {
+      "index": 36,
+      "id": "fa2db4bb",
+      "type": "code"
+    },
+    {
+      "index": 37,
+      "id": "ca762605",
+      "type": "code"
+    },
+    {
+      "index": 38,
+      "id": "c470482a",
+      "type": "markdown"
+    },
+    {
+      "index": 39,
+      "id": "6b8e1af9",
+      "type": "code"
+    },
+    {
+      "index": 40,
+      "id": "851bdc8c",
+      "type": "code"
+    },
+    {
+      "index": 41,
+      "id": "bfc297e9",
+      "type": "markdown"
+    },
+    {
+      "index": 42,
+      "id": "ee96b0b6",
+      "type": "code"
+    },
+    {
+      "index": 43,
+      "id": "03cfa9c8",
+      "type": "markdown"
+    }
+  ],
+  "paired_py": {
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/08_supervised_autoencoder.py",
+    "sha256": "5606173e5caeff01a311098e3d9fb7ac23ca1280361b2c5ab1427089b3efa925",
+    "baseline_sha256": "5606173e5caeff01a311098e3d9fb7ac23ca1280361b2c5ab1427089b3efa925",
+    "byte_identical": true
+  },
+  "chapter_readme": {
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/README.md",
+    "sha256": "2360dbbf8c5af78fef1db5b30c9b879234f12cbaebcdf36cc02f901e12612bf2"
+  },
+  "paired_code_ast_identical": true
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "cell": 12,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/04_single_asset_ml4t_backtest/assets/cell-012-output-00.png",
+    "sha256": "9943b2eb952d26ed0eac71a34b4f781f4ccd1e9b5dedb9f6d1919db888d565cd",
+    "bytes": 90644
+  },
+  {
+    "cell": 38,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/04_single_asset_ml4t_backtest/assets/cell-038-output-00.png",
+    "sha256": "aa1ab984fe035e35e3a8a5f6bf9f952f3acd8bc9995bfb0526da76ba25e6ec4b",
+    "bytes": 40284
+  },
+  {
+    "cell": 39,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/04_single_asset_ml4t_backtest/assets/cell-039-output-00.png",
+    "sha256": "3d4c87f0f10cbb824aee1affc621c23303d504bd727ee53732066889b6e669bd",
+    "bytes": 35533
+  },
+  {
+    "cell": 46,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/04_single_asset_ml4t_backtest/assets/cell-046-output-00.png",
+    "sha256": "eb19c3bdfc0fc081c1d0c045c98b6653412c44888bb393bee220f716c67d91bc",
+    "bytes": 62698
+  },
+  {
+    "cell": 50,
+    "output": 0,
+    "path": "/Users/machengqian/code/machine-learning-for-trading-frog/study-notes-zh/16_strategy_simulation/04_single_asset_ml4t_backtest/assets/cell-050-output-00.png",
+    "sha256": "09d874a0640a0ca8bdfa5b09c428786d132a83637e4812ec49b1a59b6e9501b4",
+    "bytes": 36527
+  }
+]

@@ -1,0 +1,4 @@
+> 原始文件：[14_latent_factors/09_case_study_insights.ipynb](/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/09_case_study_insights.ipynb)。
+> 当前核读提交 `c842543381feadec9455550168eb8c296756848c`；英文基线提交 `fe70d7e1357061d5192389e20cb095ed89dc75e0`。两提交与当前工作区原本 SHA-256 一致，证据见 assets/静态证据清单.json。
+> 整理日期：2026-12-01。纯静态阅读，未安装、加载数据集、运行 Notebook、训练或回测；全部保存结果**未在本地重新验证**。cell index 从0开始，id 为原始单元格标识。
+

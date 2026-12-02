@@ -1,0 +1,800 @@
+{
+  "source_notebook": "08_financial_features/01_price_volume_features.ipynb",
+  "source_script": "08_financial_features/01_price_volume_features.py",
+  "english_baseline_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "verification": "Notebook两commit逐字节一致；本轮静态阅读，不运行/加载数据/训练/安装/下载数据集",
+  "notebook_sha256": "bc7c88b8a292683f97616d8cf87d4f85286140cc3427b6690e3bc79a5eda40c9",
+  "code_cells": [
+    {
+      "index": 1,
+      "id": "8dc5a63b"
+    },
+    {
+      "index": 2,
+      "id": "25872d64"
+    },
+    {
+      "index": 4,
+      "id": "79dd331a"
+    },
+    {
+      "index": 6,
+      "id": "10814429"
+    },
+    {
+      "index": 8,
+      "id": "416cd934"
+    },
+    {
+      "index": 11,
+      "id": "f02a26e8"
+    },
+    {
+      "index": 14,
+      "id": "7147082a"
+    },
+    {
+      "index": 16,
+      "id": "91a96b0b"
+    },
+    {
+      "index": 19,
+      "id": "cf783d88"
+    },
+    {
+      "index": 22,
+      "id": "95d33279"
+    },
+    {
+      "index": 23,
+      "id": "e78eb5d6"
+    },
+    {
+      "index": 24,
+      "id": "5ba58038"
+    },
+    {
+      "index": 27,
+      "id": "305fdd54"
+    },
+    {
+      "index": 29,
+      "id": "424fe9f2"
+    },
+    {
+      "index": 31,
+      "id": "bc7ecf87"
+    },
+    {
+      "index": 35,
+      "id": "1864862b"
+    },
+    {
+      "index": 38,
+      "id": "682bf9ea"
+    },
+    {
+      "index": 39,
+      "id": "c0d7314a"
+    },
+    {
+      "index": 40,
+      "id": "6891a009"
+    },
+    {
+      "index": 41,
+      "id": "9867676f"
+    },
+    {
+      "index": 43,
+      "id": "962b43d7"
+    },
+    {
+      "index": 45,
+      "id": "65d704aa"
+    },
+    {
+      "index": 47,
+      "id": "ef00b0e3"
+    },
+    {
+      "index": 49,
+      "id": "3b0748d7"
+    },
+    {
+      "index": 52,
+      "id": "ff474211"
+    },
+    {
+      "index": 54,
+      "id": "0e06ca4b"
+    },
+    {
+      "index": 56,
+      "id": "fff89cfc"
+    },
+    {
+      "index": 60,
+      "id": "9b1180d5"
+    },
+    {
+      "index": 62,
+      "id": "0e6f66b3"
+    },
+    {
+      "index": 63,
+      "id": "23932f53"
+    },
+    {
+      "index": 65,
+      "id": "fb66fd44"
+    },
+    {
+      "index": 68,
+      "id": "372ef4f1"
+    },
+    {
+      "index": 72,
+      "id": "3923efc7"
+    },
+    {
+      "index": 74,
+      "id": "1e43dc66"
+    },
+    {
+      "index": 77,
+      "id": "02f26dca"
+    },
+    {
+      "index": 80,
+      "id": "dc57adc7"
+    },
+    {
+      "index": 83,
+      "id": "44868863"
+    }
+  ],
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "0aa84e84"
+    },
+    {
+      "index": 3,
+      "id": "782e07dc"
+    },
+    {
+      "index": 5,
+      "id": "d70c9fb3"
+    },
+    {
+      "index": 7,
+      "id": "4cb5f685"
+    },
+    {
+      "index": 9,
+      "id": "4518f899"
+    },
+    {
+      "index": 10,
+      "id": "b29f5585"
+    },
+    {
+      "index": 12,
+      "id": "5f940f55"
+    },
+    {
+      "index": 13,
+      "id": "68104630"
+    },
+    {
+      "index": 15,
+      "id": "30a1252f"
+    },
+    {
+      "index": 17,
+      "id": "58ef75c4"
+    },
+    {
+      "index": 18,
+      "id": "b1450cba"
+    },
+    {
+      "index": 20,
+      "id": "805df098"
+    },
+    {
+      "index": 21,
+      "id": "0c2bd4a7"
+    },
+    {
+      "index": 25,
+      "id": "14b1d856"
+    },
+    {
+      "index": 26,
+      "id": "e1f6bcaa"
+    },
+    {
+      "index": 28,
+      "id": "d915ddc7"
+    },
+    {
+      "index": 30,
+      "id": "21a25abe"
+    },
+    {
+      "index": 32,
+      "id": "68bfe8b8"
+    },
+    {
+      "index": 33,
+      "id": "88e835db"
+    },
+    {
+      "index": 34,
+      "id": "acaf2369"
+    },
+    {
+      "index": 36,
+      "id": "b38d589e"
+    },
+    {
+      "index": 37,
+      "id": "e9dd3c6e"
+    },
+    {
+      "index": 42,
+      "id": "d942eb4d"
+    },
+    {
+      "index": 44,
+      "id": "6a6fc425"
+    },
+    {
+      "index": 46,
+      "id": "54a5ccbf"
+    },
+    {
+      "index": 48,
+      "id": "81bdb24a"
+    },
+    {
+      "index": 50,
+      "id": "365bc004"
+    },
+    {
+      "index": 51,
+      "id": "6a19c425"
+    },
+    {
+      "index": 53,
+      "id": "ab9c37b1"
+    },
+    {
+      "index": 55,
+      "id": "dc16ca4b"
+    },
+    {
+      "index": 57,
+      "id": "6b2a184e"
+    },
+    {
+      "index": 58,
+      "id": "8923f277"
+    },
+    {
+      "index": 59,
+      "id": "a94851fa"
+    },
+    {
+      "index": 61,
+      "id": "a8145414"
+    },
+    {
+      "index": 64,
+      "id": "643dd2aa"
+    },
+    {
+      "index": 66,
+      "id": "177afdb7"
+    },
+    {
+      "index": 67,
+      "id": "dcfc8750"
+    },
+    {
+      "index": 69,
+      "id": "5f1bbde0"
+    },
+    {
+      "index": 70,
+      "id": "2db47ee1"
+    },
+    {
+      "index": 71,
+      "id": "dbdc8a3d"
+    },
+    {
+      "index": 73,
+      "id": "d52b9265"
+    },
+    {
+      "index": 75,
+      "id": "85f948fa"
+    },
+    {
+      "index": 76,
+      "id": "89ed5956"
+    },
+    {
+      "index": 78,
+      "id": "aa404db1"
+    },
+    {
+      "index": 79,
+      "id": "35248d70"
+    },
+    {
+      "index": 81,
+      "id": "ef1eab95"
+    },
+    {
+      "index": 82,
+      "id": "419696f9"
+    },
+    {
+      "index": 84,
+      "id": "e339f2e6"
+    },
+    {
+      "index": 85,
+      "id": "1cc092db"
+    },
+    {
+      "index": 86,
+      "id": "7b6225ac"
+    },
+    {
+      "index": 87,
+      "id": "b8e03b27"
+    }
+  ],
+  "outputs": [
+    {
+      "cell_index": 4,
+      "cell_id": "79dd331a",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 6,
+      "cell_id": "10814429",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 8,
+      "cell_id": "416cd934",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 8,
+      "cell_id": "416cd934",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 11,
+      "cell_id": "f02a26e8",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 14,
+      "cell_id": "7147082a",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 14,
+      "cell_id": "7147082a",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 16,
+      "cell_id": "91a96b0b",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 19,
+      "cell_id": "cf783d88",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 19,
+      "cell_id": "cf783d88",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 23,
+      "cell_id": "e78eb5d6",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/01_price_volume_features/assets/cell-023-output-00.png",
+      "sha256": "e5390b922cf16896e581f8746a528a5ba3bdccbca55fcb5debec0c2da65508fb",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 24,
+      "cell_id": "5ba58038",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 27,
+      "cell_id": "305fdd54",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 27,
+      "cell_id": "305fdd54",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 29,
+      "cell_id": "424fe9f2",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 29,
+      "cell_id": "424fe9f2",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 31,
+      "cell_id": "bc7ecf87",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 31,
+      "cell_id": "bc7ecf87",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 35,
+      "cell_id": "1864862b",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 35,
+      "cell_id": "1864862b",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 38,
+      "cell_id": "682bf9ea",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 43,
+      "cell_id": "962b43d7",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/01_price_volume_features/assets/cell-043-output-00.png",
+      "sha256": "8984563bf09076ee281ac12714f25f9f4f0b5abc8c1ad2666c71fec7c4b9163c",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 45,
+      "cell_id": "65d704aa",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 47,
+      "cell_id": "ef00b0e3",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png",
+        "text/plain"
+      ],
+      "file": "study-notes-zh/08_financial_features/01_price_volume_features/assets/cell-047-output-00.png",
+      "sha256": "543961113a5d414138adf63839839295908838320ac3e70159a932ab761df840",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 49,
+      "cell_id": "3b0748d7",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 52,
+      "cell_id": "ff474211",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 52,
+      "cell_id": "ff474211",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 54,
+      "cell_id": "0e06ca4b",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 54,
+      "cell_id": "0e06ca4b",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 56,
+      "cell_id": "fff89cfc",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 56,
+      "cell_id": "fff89cfc",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 60,
+      "cell_id": "9b1180d5",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 60,
+      "cell_id": "9b1180d5",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 63,
+      "cell_id": "23932f53",
+      "output_index": 0,
+      "output_type": "display_data",
+      "mime_types": [
+        "image/png"
+      ],
+      "file": "study-notes-zh/08_financial_features/01_price_volume_features/assets/cell-063-output-00.png",
+      "sha256": "fcb961d8cb73386c1b4baaa943b4c77ab14061f74c06fcbccbfc2757beb4dccd",
+      "inspection": "2026-12-01逐张view_image；仅静态base64解码，未重绘"
+    },
+    {
+      "cell_index": 65,
+      "cell_id": "fb66fd44",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 68,
+      "cell_id": "372ef4f1",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 68,
+      "cell_id": "372ef4f1",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 72,
+      "cell_id": "3923efc7",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 72,
+      "cell_id": "3923efc7",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 74,
+      "cell_id": "1e43dc66",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 74,
+      "cell_id": "1e43dc66",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 77,
+      "cell_id": "02f26dca",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 77,
+      "cell_id": "02f26dca",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 80,
+      "cell_id": "dc57adc7",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 80,
+      "cell_id": "dc57adc7",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    },
+    {
+      "cell_index": 83,
+      "cell_id": "44868863",
+      "output_index": 0,
+      "output_type": "stream",
+      "mime_types": []
+    },
+    {
+      "cell_index": 83,
+      "cell_id": "44868863",
+      "output_index": 1,
+      "output_type": "execute_result",
+      "mime_types": [
+        "text/html",
+        "text/plain"
+      ]
+    }
+  ],
+  "static_local_dependencies": [
+    "08_financial_features/README.md",
+    "data/etfs/loader.py",
+    "utils/style.py"
+  ],
+  "external_package_limit": "ml4t.engineer源码未在仓库/已找到本地路径定位，未安装导入；库内部细节不冒称已验证",
+  "external_sources": [
+    {
+      "title": "Jegadeesh & Titman (1993)",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1540-6261.1993.tb04702.x",
+      "access_date": "2026-12-01",
+      "scope": "检索核对作者原论文书目；仅作中期动量研究背景，不验证21日ETF特征"
+    },
+    {
+      "title": "Parkinson (1980)",
+      "url": "https://doi.org/10.1086/296071",
+      "access_date": "2026-12-01",
+      "scope": "打开原论文入口，网页仅可核对书目；公式由Notebook与补充理论解释，不声称取得完整正文"
+    },
+    {
+      "title": "Garman & Klass (1980)",
+      "url": "https://www.jstor.org/stable/2352358",
+      "access_date": "2026-12-01",
+      "scope": "原文README书目链接，未取得完整正文；公式核自Notebook，不独立认证效率数字"
+    },
+    {
+      "title": "Yang & Zhang (2000)",
+      "url": "https://doi.org/10.1086/209650",
+      "access_date": "2026-12-01",
+      "scope": "打开论文入口核对书目信息，未获得完整正文；不独立背书8.4倍效率"
+    }
+  ]
+}

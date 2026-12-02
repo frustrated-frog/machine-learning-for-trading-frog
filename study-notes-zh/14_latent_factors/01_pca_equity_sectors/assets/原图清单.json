@@ -1,0 +1,37 @@
+[
+  {
+    "cell": 8,
+    "id": "ad6755fd",
+    "output": 0,
+    "path": "cell-8-ad6755fd-0.png",
+    "sha256": "3a6b766a715d627edfc27c54f37e64bbb9b2b3f7501e62e526d25d7c78afb2bf"
+  },
+  {
+    "cell": 14,
+    "id": "083f0165",
+    "output": 0,
+    "path": "cell-14-083f0165-0.png",
+    "sha256": "dc69f9b8e941b7e30e7bdf20e269795af6159ec3d42ee5aaf094c7db9691f319"
+  },
+  {
+    "cell": 30,
+    "id": "ae286cb2",
+    "output": 0,
+    "path": "cell-30-ae286cb2-0.png",
+    "sha256": "9b2ae9d81ec0c4c4be6af707c10d1a444328795ed75eea90d276df1c42a8b3a7"
+  },
+  {
+    "cell": 35,
+    "id": "503b42bc",
+    "output": 0,
+    "path": "cell-35-503b42bc-0.png",
+    "sha256": "7215ff876160a4b8d26d4bbb89172975ddc954ba7d06966c2765e841b4f7ab43"
+  },
+  {
+    "cell": 48,
+    "id": "f1fddfa3",
+    "output": 0,
+    "path": "cell-48-f1fddfa3-0.png",
+    "sha256": "93f0ef6445ab33c912e824676cae11895e5700b7b8570e203f8b44c392220a8a"
+  }
+]

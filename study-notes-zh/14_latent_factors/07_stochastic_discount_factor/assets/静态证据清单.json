@@ -1,0 +1,34 @@
+{
+  "source": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/07_stochastic_discount_factor.ipynb",
+  "hashes": {
+    "c842543381feadec9455550168eb8c296756848c": "3b546dad5021df5167c0512223c6d1deffbe7d6c0f1bc4f290ddb5cab664f81e",
+    "fe70d7e1357061d5192389e20cb095ed89dc75e0": "3b546dad5021df5167c0512223c6d1deffbe7d6c0f1bc4f290ddb5cab664f81e",
+    "workspace": "3b546dad5021df5167c0512223c6d1deffbe7d6c0f1bc4f290ddb5cab664f81e"
+  },
+  "pngs": [
+    {
+      "cell": 44,
+      "id": "fb449969",
+      "output": 0,
+      "file": "cell-044-output-00.png",
+      "sha256": "9a8f379d05a7f233e9670e9a6d6c3b3a855ef45ceeccfbaf6c1c79b6c8ac84fc",
+      "bytes": 59921
+    },
+    {
+      "cell": 61,
+      "id": "a12c56c0",
+      "output": 0,
+      "file": "cell-061-output-00.png",
+      "sha256": "ebdc8613dfdf2f0b3ac30409bc969e3bde612c97ab96fb4c433f7eda4242afa9",
+      "bytes": 31432
+    },
+    {
+      "cell": 62,
+      "id": "6f643ae2",
+      "output": 0,
+      "file": "cell-062-output-00.png",
+      "sha256": "85279c3759300c9dc46b046922593c96d6b11aa7b3a2efc24deb9c6f54692afd",
+      "bytes": 37586
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+## cell 4 id b78de06e output 0 stream
+Device=cuda, stocks=200, rounds=3, conditional epochs=2048
+
+
+## cell 6 id cd2ef858 output 0 stream
+Raw equities=(11343920, 14), macro=(9497, 26), boundaries=2010-11-22/2014-07-03
+
+
+## cell 8 id 8982d1ad output 0 stream
+Training-defined universe: 200 stocks
+
+
+## cell 18 id a8136873 output 0 stream
+Training excess-return clip: [-0.1687, 0.1894]
+
+
+## cell 25 id 8bc844b2 output 0 stream
+train: observations=503,311, dates=2678, symbols=200
+valid: observations=181,167, dates=907, symbols=200
+test: observations=174,575, dates=938, symbols=199
+
+
+## cell 37 id 80ee8fdc output 0 stream
+warmup    1: train=2.142e-07, valid=5.848e-07, valid SR=0.058
+warmup   16: train=2.075e-07, valid=5.760e-07, valid SR=0.055
+
+
+## cell 37 id 80ee8fdc output 1 stream
+warmup   32: train=1.999e-07, valid=5.697e-07, valid SR=0.054
+warmup   48: train=1.921e-07, valid=5.616e-07, valid SR=0.050
+
+
+## cell 37 id 80ee8fdc output 2 stream
+warmup   64: train=1.878e-07, valid=5.570e-07, valid SR=0.047
+warmup   80: train=1.853e-07, valid=5.563e-07, valid SR=0.046
+
+
+## cell 37 id 80ee8fdc output 3 stream
+warmup   96: train=1.820e-07, valid=5.506e-07, valid SR=0.046
+warmup  112: train=1.799e-07, valid=5.514e-07, valid SR=0.045
+
+
+## cell 37 id 80ee8fdc output 4 stream
+warmup  128: train=1.795e-07, valid=5.548e-07, valid SR=0.045
+warmup  144: train=1.770e-07, valid=5.522e-07, valid SR=0.047
+
+
+## cell 37 id 80ee8fdc output 5 stream
+warmup  160: train=1.756e-07, valid=5.487e-07, valid SR=0.047
+warmup  176: train=1.738e-07, valid=5.485e-07, valid SR=0.046
+
+
+## cell 37 id 80ee8fdc output 6 stream
+warmup  192: train=1.726e-07, valid=5.471e-07, valid SR=0.046
+warmup  208: train=1.766e-07, valid=5.473e-07, valid SR=0.047
+
+
+## cell 37 id 80ee8fdc output 7 stream
+warmup  224: train=1.723e-07, valid=5.462e-07, valid SR=0.045
+warmup  240: train=1.704e-07, valid=5.448e-07, valid SR=0.044
+
+
+## cell 37 id 80ee8fdc output 8 stream
+warmup  256: train=1.729e-07, valid=5.461e-07, valid SR=0.043
+warmup  272: train=1.723e-07, valid=5.448e-07, valid SR=0.045
+
+
+## cell 37 id 80ee8fdc output 9 stream
+warmup  288: train=1.723e-07, valid=5.445e-07, valid SR=0.043
+warmup  304: train=1.687e-07, valid=5.435e-07, valid SR=0.043
+
+
+## cell 37 id 80ee8fdc output 10 stream
+warmup  320: train=1.685e-07, valid=5.415e-07, valid SR=0.042
+warmup  336: train=1.699e-07, valid=5.439e-07, valid SR=0.043
+
+
+## cell 37 id 80ee8fdc output 11 stream
+warmup  352: train=1.668e-07, valid=5.405e-07, valid SR=0.042
+warmup  368: train=1.670e-07, valid=5.406e-07, valid SR=0.041
+
+
+## cell 37 id 80ee8fdc output 12 stream
+warmup  384: train=1.657e-07, valid=5.396e-07, valid SR=0.042
+warmup  400: train=1.650e-07, valid=5.390e-07, valid SR=0.041
+
+
+## cell 37 id 80ee8fdc output 13 stream
+warmup  416: train=1.667e-07, valid=5.405e-07, valid SR=0.042
+warmup  432: train=1.660e-07, valid=5.407e-07, valid SR=0.041
+
+
+## cell 37 id 80ee8fdc output 14 stream
+warmup  448: train=1.634e-07, valid=5.387e-07, valid SR=0.040
+warmup  464: train=1.663e-07, valid=5.466e-07, valid SR=0.039
+
+
+## cell 37 id 80ee8fdc output 15 stream
+warmup  480: train=1.644e-07, valid=5.388e-07, valid SR=0.042
+warmup  496: train=1.610e-07, valid=5.382e-07, valid SR=0.040
+
+
+## cell 37 id 80ee8fdc output 16 stream
+warmup  512: train=1.628e-07, valid=5.451e-07, valid SR=0.038
+
+
+## cell 42 id ead8709e output 0 stream
+round 1: epochs=336, best validation SR=0.049
+
+
+## cell 42 id ead8709e output 1 stream
+round 2: epochs=784, best validation SR=0.053
+
+
+## cell 42 id ead8709e output 2 stream
+round 3: epochs=320, best validation SR=0.053
+Selected SDF checkpoint: round=2, epoch=464, validation daily Sharpe=0.053, elapsed=27.5s
+
+
+## cell 44 id fb449969 output 0 text/plain
+<Figure size 583.3x500 with 2 Axes>
+
+## cell 47 id c3ce5e2e output 0 stream
+train: daily Sharpe=0.081, annualized=1.28
+valid: daily Sharpe=0.053, annualized=0.84
+test: daily Sharpe=-0.000, annualized=-0.01
+
+
+## cell 49 id ed69dcbc output 0 stream
+Test pricing errors: 199 assets, decile means -13.0 to 11.8 bp; the largest tenth by absolute error carries 30.0% of the total
+
+
+## cell 56 id f62e2944 output 0 stream
+Selected beta checkpoint: epoch=400, validation MSE=3.897337e-04
+
+
+## cell 59 id b989271d output 0 stream
+Test beta IC=-0.0028 [-0.0121, 0.0064], HAC p=0.548, dates=938
+
+
+## cell 61 id a12c56c0 output 0 text/plain
+<Figure size 583.3x500 with 2 Axes>
+
+## cell 62 id 6f643ae2 output 0 text/plain
+<Figure size 583.3x500 with 2 Axes>

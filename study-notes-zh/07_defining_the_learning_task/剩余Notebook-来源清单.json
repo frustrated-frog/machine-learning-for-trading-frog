@@ -1,0 +1,1910 @@
+{
+  "date": "2026-12-01",
+  "mode": "仅静态阅读；未执行Notebook/加载器/训练/数据下载",
+  "note": "原Notebook既有中文化保留；原文翻译追溯英文基准，保存输出与之静态对照。",
+  "notebooks": [
+    {
+      "source": "07_defining_the_learning_task/03_label_methods.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "b4deeb6ade071aebd753908e28df42b62f91c35ec98ef1c74cf2f25d867cc4a4",
+      "english_sha256": "c90cc845defd8f8f51015a96be461a51288c4ff53603c6e3496297251bc3a443",
+      "cell_count": 82,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "fdbfc55c"
+        },
+        {
+          "index": 1,
+          "id": "82ce2f2a"
+        },
+        {
+          "index": 5,
+          "id": "0ca7eeba"
+        },
+        {
+          "index": 7,
+          "id": "c7b1910c"
+        },
+        {
+          "index": 9,
+          "id": "bd464d6b"
+        },
+        {
+          "index": 11,
+          "id": "b74e845b"
+        },
+        {
+          "index": 13,
+          "id": "15da7cef"
+        },
+        {
+          "index": 17,
+          "id": "06b655a2"
+        },
+        {
+          "index": 18,
+          "id": "f195fbdf"
+        },
+        {
+          "index": 21,
+          "id": "cf996596"
+        },
+        {
+          "index": 23,
+          "id": "998cfcae"
+        },
+        {
+          "index": 24,
+          "id": "9405c9ca"
+        },
+        {
+          "index": 26,
+          "id": "82ac9fdd"
+        },
+        {
+          "index": 28,
+          "id": "8d15cf90"
+        },
+        {
+          "index": 32,
+          "id": "c176beb4"
+        },
+        {
+          "index": 33,
+          "id": "1ba11673"
+        },
+        {
+          "index": 35,
+          "id": "d93cee39"
+        },
+        {
+          "index": 37,
+          "id": "f17fbba6"
+        },
+        {
+          "index": 40,
+          "id": "9233d6bd"
+        },
+        {
+          "index": 42,
+          "id": "7fb2ddc3"
+        },
+        {
+          "index": 46,
+          "id": "34f729d5"
+        },
+        {
+          "index": 48,
+          "id": "ad60e356"
+        },
+        {
+          "index": 49,
+          "id": "c700869a"
+        },
+        {
+          "index": 52,
+          "id": "d6288077"
+        },
+        {
+          "index": 54,
+          "id": "c5f4d14d"
+        },
+        {
+          "index": 55,
+          "id": "4aa70e09"
+        },
+        {
+          "index": 56,
+          "id": "5deddc3b"
+        },
+        {
+          "index": 58,
+          "id": "a45c4048"
+        },
+        {
+          "index": 60,
+          "id": "31c0a6b8"
+        },
+        {
+          "index": 62,
+          "id": "4eb2ba26"
+        },
+        {
+          "index": 66,
+          "id": "23d02877"
+        },
+        {
+          "index": 67,
+          "id": "519d9310"
+        },
+        {
+          "index": 69,
+          "id": "8b6c0fb8"
+        },
+        {
+          "index": 72,
+          "id": "dcd97f85"
+        },
+        {
+          "index": 73,
+          "id": "39b184af"
+        },
+        {
+          "index": 75,
+          "id": "40086200"
+        },
+        {
+          "index": 77,
+          "id": "556c5f78"
+        },
+        {
+          "index": 79,
+          "id": "a00cd90e"
+        },
+        {
+          "index": 80,
+          "id": "1f45f851"
+        },
+        {
+          "index": 81,
+          "id": "20332d78"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 2,
+          "id": "94f4d545"
+        },
+        {
+          "index": 3,
+          "id": "c6931a53"
+        },
+        {
+          "index": 4,
+          "id": "952dc17c"
+        },
+        {
+          "index": 6,
+          "id": "df9cad67"
+        },
+        {
+          "index": 8,
+          "id": "00db6b54"
+        },
+        {
+          "index": 10,
+          "id": "8f5c0ece"
+        },
+        {
+          "index": 12,
+          "id": "2bfe72d7"
+        },
+        {
+          "index": 14,
+          "id": "2825cd96"
+        },
+        {
+          "index": 15,
+          "id": "03aff9b8"
+        },
+        {
+          "index": 16,
+          "id": "7567c727"
+        },
+        {
+          "index": 19,
+          "id": "3c08b586"
+        },
+        {
+          "index": 20,
+          "id": "6d28eaee"
+        },
+        {
+          "index": 22,
+          "id": "8c35d773"
+        },
+        {
+          "index": 25,
+          "id": "f0730acf"
+        },
+        {
+          "index": 27,
+          "id": "bff31b83"
+        },
+        {
+          "index": 29,
+          "id": "5d7572db"
+        },
+        {
+          "index": 30,
+          "id": "78952c68"
+        },
+        {
+          "index": 31,
+          "id": "cda783ac"
+        },
+        {
+          "index": 34,
+          "id": "8b7577cf"
+        },
+        {
+          "index": 36,
+          "id": "a234bc7e"
+        },
+        {
+          "index": 38,
+          "id": "108c9211"
+        },
+        {
+          "index": 39,
+          "id": "6293ac16"
+        },
+        {
+          "index": 41,
+          "id": "8cc9a93d"
+        },
+        {
+          "index": 43,
+          "id": "d836d346"
+        },
+        {
+          "index": 44,
+          "id": "d080818f"
+        },
+        {
+          "index": 45,
+          "id": "a7dda68d"
+        },
+        {
+          "index": 47,
+          "id": "ebbf9b23"
+        },
+        {
+          "index": 50,
+          "id": "6d366631"
+        },
+        {
+          "index": 51,
+          "id": "4c6534f4"
+        },
+        {
+          "index": 53,
+          "id": "be067223"
+        },
+        {
+          "index": 57,
+          "id": "26c7e520"
+        },
+        {
+          "index": 59,
+          "id": "0a989e27"
+        },
+        {
+          "index": 61,
+          "id": "476d2a04"
+        },
+        {
+          "index": 63,
+          "id": "7b2b80fe"
+        },
+        {
+          "index": 64,
+          "id": "4daf59a6"
+        },
+        {
+          "index": 65,
+          "id": "5e9fdab1"
+        },
+        {
+          "index": 68,
+          "id": "f9921071"
+        },
+        {
+          "index": 70,
+          "id": "8dfd26a1"
+        },
+        {
+          "index": 71,
+          "id": "d5b43a0c"
+        },
+        {
+          "index": 74,
+          "id": "20d2691e"
+        },
+        {
+          "index": 76,
+          "id": "e8495003"
+        },
+        {
+          "index": 78,
+          "id": "9ab9b7fe"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/04_maximum_favorable_adverse_excursion.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "0dea192a6ee65d0b56c314d8ad153f74c10971e9e4bcb50ca61317f311705c33",
+      "english_sha256": "384ab4b949c97e84cf79a7c325440585c1ac861ee7c42b1a4cfd8848f841cf5f",
+      "cell_count": 51,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "77ddd681"
+        },
+        {
+          "index": 4,
+          "id": "98a2950e"
+        },
+        {
+          "index": 6,
+          "id": "6bd0c7d8"
+        },
+        {
+          "index": 9,
+          "id": "15fc8b59"
+        },
+        {
+          "index": 10,
+          "id": "f7e10543"
+        },
+        {
+          "index": 12,
+          "id": "cf0d9a72"
+        },
+        {
+          "index": 14,
+          "id": "71baf331"
+        },
+        {
+          "index": 16,
+          "id": "868bac9c"
+        },
+        {
+          "index": 17,
+          "id": "95891b5e"
+        },
+        {
+          "index": 19,
+          "id": "b5efd331"
+        },
+        {
+          "index": 20,
+          "id": "ace8f061"
+        },
+        {
+          "index": 22,
+          "id": "31e2ed38"
+        },
+        {
+          "index": 24,
+          "id": "2fd4231a"
+        },
+        {
+          "index": 26,
+          "id": "84a57ae2"
+        },
+        {
+          "index": 27,
+          "id": "1507e130"
+        },
+        {
+          "index": 29,
+          "id": "a3dd3d15"
+        },
+        {
+          "index": 32,
+          "id": "843f0b41"
+        },
+        {
+          "index": 33,
+          "id": "fed8411c"
+        },
+        {
+          "index": 35,
+          "id": "03b92e33"
+        },
+        {
+          "index": 36,
+          "id": "8d0e0868"
+        },
+        {
+          "index": 38,
+          "id": "f0a84cd6"
+        },
+        {
+          "index": 40,
+          "id": "ab4ad0c7"
+        },
+        {
+          "index": 41,
+          "id": "208bcfd2"
+        },
+        {
+          "index": 42,
+          "id": "522991a8"
+        },
+        {
+          "index": 46,
+          "id": "d440284b"
+        },
+        {
+          "index": 48,
+          "id": "8fd79a43"
+        },
+        {
+          "index": 50,
+          "id": "2dc4c7b8"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "7df92a98"
+        },
+        {
+          "index": 2,
+          "id": "7406b3bc"
+        },
+        {
+          "index": 3,
+          "id": "4299e922"
+        },
+        {
+          "index": 5,
+          "id": "c3b4d00a"
+        },
+        {
+          "index": 7,
+          "id": "ebe8f839"
+        },
+        {
+          "index": 8,
+          "id": "7f6cefe4"
+        },
+        {
+          "index": 11,
+          "id": "70cb8700"
+        },
+        {
+          "index": 13,
+          "id": "b11f77a6"
+        },
+        {
+          "index": 15,
+          "id": "744e8374"
+        },
+        {
+          "index": 18,
+          "id": "a3e506ef"
+        },
+        {
+          "index": 21,
+          "id": "1bebc221"
+        },
+        {
+          "index": 23,
+          "id": "05e7220b"
+        },
+        {
+          "index": 25,
+          "id": "717d1c27"
+        },
+        {
+          "index": 28,
+          "id": "4ffd3549"
+        },
+        {
+          "index": 30,
+          "id": "af09371c"
+        },
+        {
+          "index": 31,
+          "id": "fad991a5"
+        },
+        {
+          "index": 34,
+          "id": "fdb2ae2b"
+        },
+        {
+          "index": 37,
+          "id": "5b23d0e7"
+        },
+        {
+          "index": 39,
+          "id": "23e35d01"
+        },
+        {
+          "index": 43,
+          "id": "4314d3c1"
+        },
+        {
+          "index": 44,
+          "id": "fea14356"
+        },
+        {
+          "index": 45,
+          "id": "8488aca1"
+        },
+        {
+          "index": 47,
+          "id": "230ead3b"
+        },
+        {
+          "index": 49,
+          "id": "1e2a66f7"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/05_signal_evaluation.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "6a9c9caf9ef17ae478d4d3de8066a25ab980dc22f2737f4565acb5f736c9a2de",
+      "english_sha256": "38a3b8fe32ed348c69b3b3ac687e8a317badbf82daedd36ec9b2c57f18e11d3b",
+      "cell_count": 84,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "92617ccd"
+        },
+        {
+          "index": 4,
+          "id": "bb42e3e2"
+        },
+        {
+          "index": 6,
+          "id": "55d569ad"
+        },
+        {
+          "index": 7,
+          "id": "7dd60808"
+        },
+        {
+          "index": 10,
+          "id": "465b32c2"
+        },
+        {
+          "index": 11,
+          "id": "2c1c892d"
+        },
+        {
+          "index": 13,
+          "id": "cbce8b27"
+        },
+        {
+          "index": 15,
+          "id": "814329e3"
+        },
+        {
+          "index": 18,
+          "id": "ab0f405c"
+        },
+        {
+          "index": 20,
+          "id": "ee35b2cd"
+        },
+        {
+          "index": 22,
+          "id": "4fb5e9e6"
+        },
+        {
+          "index": 24,
+          "id": "4ee13654"
+        },
+        {
+          "index": 26,
+          "id": "b2c24a49"
+        },
+        {
+          "index": 27,
+          "id": "e994c770"
+        },
+        {
+          "index": 29,
+          "id": "cce937a2"
+        },
+        {
+          "index": 32,
+          "id": "fdaedb09"
+        },
+        {
+          "index": 34,
+          "id": "338fc14c"
+        },
+        {
+          "index": 36,
+          "id": "ddbe9aa2"
+        },
+        {
+          "index": 38,
+          "id": "e92c9efd"
+        },
+        {
+          "index": 39,
+          "id": "78aa4161"
+        },
+        {
+          "index": 40,
+          "id": "d3fcaa88"
+        },
+        {
+          "index": 43,
+          "id": "658b3831"
+        },
+        {
+          "index": 44,
+          "id": "4217667e"
+        },
+        {
+          "index": 46,
+          "id": "402e59d6"
+        },
+        {
+          "index": 47,
+          "id": "106fc814"
+        },
+        {
+          "index": 50,
+          "id": "0d2c9570"
+        },
+        {
+          "index": 51,
+          "id": "089d57cd"
+        },
+        {
+          "index": 52,
+          "id": "c864d42e"
+        },
+        {
+          "index": 55,
+          "id": "15176c9a"
+        },
+        {
+          "index": 60,
+          "id": "0566b0e7"
+        },
+        {
+          "index": 62,
+          "id": "65a3e029"
+        },
+        {
+          "index": 66,
+          "id": "9eba56f1"
+        },
+        {
+          "index": 68,
+          "id": "6e196a3f"
+        },
+        {
+          "index": 69,
+          "id": "9a35880c"
+        },
+        {
+          "index": 71,
+          "id": "537714fd"
+        },
+        {
+          "index": 73,
+          "id": "164ff963"
+        },
+        {
+          "index": 77,
+          "id": "718156ca"
+        },
+        {
+          "index": 80,
+          "id": "f44603d7"
+        },
+        {
+          "index": 81,
+          "id": "1c60fcc7"
+        },
+        {
+          "index": 83,
+          "id": "6051e5a1"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "d8f7f655"
+        },
+        {
+          "index": 2,
+          "id": "f7a2eac2"
+        },
+        {
+          "index": 3,
+          "id": "026722bf"
+        },
+        {
+          "index": 5,
+          "id": "f7152701"
+        },
+        {
+          "index": 8,
+          "id": "781bc889"
+        },
+        {
+          "index": 9,
+          "id": "de3e86cd"
+        },
+        {
+          "index": 12,
+          "id": "a4e8802f"
+        },
+        {
+          "index": 14,
+          "id": "3e144216"
+        },
+        {
+          "index": 16,
+          "id": "56b9dbca"
+        },
+        {
+          "index": 17,
+          "id": "4f1b3183"
+        },
+        {
+          "index": 19,
+          "id": "1f675c85"
+        },
+        {
+          "index": 21,
+          "id": "fc17a045"
+        },
+        {
+          "index": 23,
+          "id": "1f11af6e"
+        },
+        {
+          "index": 25,
+          "id": "19e397d4"
+        },
+        {
+          "index": 28,
+          "id": "87e5e544"
+        },
+        {
+          "index": 30,
+          "id": "baeb0c59"
+        },
+        {
+          "index": 31,
+          "id": "f5982b27"
+        },
+        {
+          "index": 33,
+          "id": "16a77a6a"
+        },
+        {
+          "index": 35,
+          "id": "07d19163"
+        },
+        {
+          "index": 37,
+          "id": "d7f63a0f"
+        },
+        {
+          "index": 41,
+          "id": "f3f97641"
+        },
+        {
+          "index": 42,
+          "id": "f0f267d1"
+        },
+        {
+          "index": 45,
+          "id": "a5240e1e"
+        },
+        {
+          "index": 48,
+          "id": "5f3bc04c"
+        },
+        {
+          "index": 49,
+          "id": "f510f3c3"
+        },
+        {
+          "index": 53,
+          "id": "eea86b6a"
+        },
+        {
+          "index": 54,
+          "id": "87255279"
+        },
+        {
+          "index": 56,
+          "id": "970de2d6"
+        },
+        {
+          "index": 57,
+          "id": "4a47a737"
+        },
+        {
+          "index": 58,
+          "id": "84754ad2"
+        },
+        {
+          "index": 59,
+          "id": "20db1e2f"
+        },
+        {
+          "index": 61,
+          "id": "3568cb8c"
+        },
+        {
+          "index": 63,
+          "id": "9ca5bc0c"
+        },
+        {
+          "index": 64,
+          "id": "a1758279"
+        },
+        {
+          "index": 65,
+          "id": "590cc868"
+        },
+        {
+          "index": 67,
+          "id": "204d6520"
+        },
+        {
+          "index": 70,
+          "id": "aacc6cf2"
+        },
+        {
+          "index": 72,
+          "id": "e58f78c2"
+        },
+        {
+          "index": 74,
+          "id": "26326888"
+        },
+        {
+          "index": 75,
+          "id": "c419a541"
+        },
+        {
+          "index": 76,
+          "id": "5cb84768"
+        },
+        {
+          "index": 78,
+          "id": "46b8d0fa"
+        },
+        {
+          "index": 79,
+          "id": "c963c30a"
+        },
+        {
+          "index": 82,
+          "id": "ec22f9b3"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/06_ic_inference.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "8ff64fbbe32b8799780a357cb589ba7770cbd9c1efdb2eafcccd9f2b2a38a185",
+      "english_sha256": "766f543cbc521edac3d053501ea8226c20631a2c65fae7cc5790172a84a1ba70",
+      "cell_count": 33,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "e3332634"
+        },
+        {
+          "index": 4,
+          "id": "439fa841"
+        },
+        {
+          "index": 6,
+          "id": "f6e22fce"
+        },
+        {
+          "index": 8,
+          "id": "06b16ee6"
+        },
+        {
+          "index": 9,
+          "id": "f3a1c46d"
+        },
+        {
+          "index": 11,
+          "id": "3b39af7f"
+        },
+        {
+          "index": 12,
+          "id": "d3704203"
+        },
+        {
+          "index": 14,
+          "id": "45736947"
+        },
+        {
+          "index": 16,
+          "id": "43c00d3a"
+        },
+        {
+          "index": 19,
+          "id": "8b18dd2b"
+        },
+        {
+          "index": 22,
+          "id": "1c53d4d9"
+        },
+        {
+          "index": 23,
+          "id": "fe6e68ee"
+        },
+        {
+          "index": 26,
+          "id": "bc177d95"
+        },
+        {
+          "index": 29,
+          "id": "5c7909be"
+        },
+        {
+          "index": 30,
+          "id": "797b0119"
+        },
+        {
+          "index": 32,
+          "id": "283bf104"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "63343f53"
+        },
+        {
+          "index": 2,
+          "id": "cf61a243"
+        },
+        {
+          "index": 3,
+          "id": "bd361ef1"
+        },
+        {
+          "index": 5,
+          "id": "4740a5e0"
+        },
+        {
+          "index": 7,
+          "id": "1fbccf8f"
+        },
+        {
+          "index": 10,
+          "id": "8fdba482"
+        },
+        {
+          "index": 13,
+          "id": "3634cf39"
+        },
+        {
+          "index": 15,
+          "id": "1c3aa1ef"
+        },
+        {
+          "index": 17,
+          "id": "eb47dfa7"
+        },
+        {
+          "index": 18,
+          "id": "e2518be2"
+        },
+        {
+          "index": 20,
+          "id": "d90d8f21"
+        },
+        {
+          "index": 21,
+          "id": "01916d3d"
+        },
+        {
+          "index": 24,
+          "id": "81395468"
+        },
+        {
+          "index": 25,
+          "id": "3fa0b34b"
+        },
+        {
+          "index": 27,
+          "id": "a75a31fa"
+        },
+        {
+          "index": 28,
+          "id": "b0ca0891"
+        },
+        {
+          "index": 31,
+          "id": "9f2bfcd4"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/07_multiple_testing.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "7db77a3710ba3dd7b83057e3c2305252dd2ea4b61103fb830b9d6b4a6f375a45",
+      "english_sha256": "cfb97c1d764fa594ee278b86e3bbd56b47855ba5cd13ed4d824124cf83a56caf",
+      "cell_count": 61,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "96906cd4"
+        },
+        {
+          "index": 4,
+          "id": "dfc300a0"
+        },
+        {
+          "index": 8,
+          "id": "935e7c8b"
+        },
+        {
+          "index": 9,
+          "id": "e7aefa38"
+        },
+        {
+          "index": 11,
+          "id": "88b786c2"
+        },
+        {
+          "index": 12,
+          "id": "06638c57"
+        },
+        {
+          "index": 15,
+          "id": "4bf3384a"
+        },
+        {
+          "index": 17,
+          "id": "6fedd10e"
+        },
+        {
+          "index": 18,
+          "id": "a1287f14"
+        },
+        {
+          "index": 20,
+          "id": "661d4cc6"
+        },
+        {
+          "index": 21,
+          "id": "3ac3ee26"
+        },
+        {
+          "index": 23,
+          "id": "41cb5ca6"
+        },
+        {
+          "index": 24,
+          "id": "fbbf6641"
+        },
+        {
+          "index": 30,
+          "id": "e7c73d02"
+        },
+        {
+          "index": 32,
+          "id": "7e935e63"
+        },
+        {
+          "index": 35,
+          "id": "8a124241"
+        },
+        {
+          "index": 36,
+          "id": "8425f5d8"
+        },
+        {
+          "index": 42,
+          "id": "3550d01b"
+        },
+        {
+          "index": 43,
+          "id": "2673dcb5"
+        },
+        {
+          "index": 44,
+          "id": "776082d4"
+        },
+        {
+          "index": 48,
+          "id": "815642b8"
+        },
+        {
+          "index": 50,
+          "id": "429bf004"
+        },
+        {
+          "index": 51,
+          "id": "b22277dd"
+        },
+        {
+          "index": 53,
+          "id": "678ee955"
+        },
+        {
+          "index": 54,
+          "id": "696f57a8"
+        },
+        {
+          "index": 55,
+          "id": "9f91e082"
+        },
+        {
+          "index": 57,
+          "id": "b465c46f"
+        },
+        {
+          "index": 58,
+          "id": "a9cfe537"
+        },
+        {
+          "index": 60,
+          "id": "4add3bfd"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "6001a880"
+        },
+        {
+          "index": 2,
+          "id": "82629df5"
+        },
+        {
+          "index": 3,
+          "id": "68eaec24"
+        },
+        {
+          "index": 5,
+          "id": "173848be"
+        },
+        {
+          "index": 6,
+          "id": "b985cffd"
+        },
+        {
+          "index": 7,
+          "id": "b9e32936"
+        },
+        {
+          "index": 10,
+          "id": "d69676e9"
+        },
+        {
+          "index": 13,
+          "id": "6eca2eeb"
+        },
+        {
+          "index": 14,
+          "id": "5679793a"
+        },
+        {
+          "index": 16,
+          "id": "fd383f4c"
+        },
+        {
+          "index": 19,
+          "id": "3be2ac66"
+        },
+        {
+          "index": 22,
+          "id": "a6ca12ae"
+        },
+        {
+          "index": 25,
+          "id": "d0bb40e5"
+        },
+        {
+          "index": 26,
+          "id": "1e1cfb73"
+        },
+        {
+          "index": 27,
+          "id": "d74b6039"
+        },
+        {
+          "index": 28,
+          "id": "009398c2"
+        },
+        {
+          "index": 29,
+          "id": "694029e3"
+        },
+        {
+          "index": 31,
+          "id": "0bb9e0df"
+        },
+        {
+          "index": 33,
+          "id": "6769a91c"
+        },
+        {
+          "index": 34,
+          "id": "9aadbb2f"
+        },
+        {
+          "index": 37,
+          "id": "1a4f0fbf"
+        },
+        {
+          "index": 38,
+          "id": "d3b6ac63"
+        },
+        {
+          "index": 39,
+          "id": "4ed1bf1b"
+        },
+        {
+          "index": 40,
+          "id": "30b324cd"
+        },
+        {
+          "index": 41,
+          "id": "92107ac2"
+        },
+        {
+          "index": 45,
+          "id": "be98c477"
+        },
+        {
+          "index": 46,
+          "id": "5c2f5920"
+        },
+        {
+          "index": 47,
+          "id": "ff56f2c7"
+        },
+        {
+          "index": 49,
+          "id": "d18ffebb"
+        },
+        {
+          "index": 52,
+          "id": "90779dd2"
+        },
+        {
+          "index": 56,
+          "id": "894fcd94"
+        },
+        {
+          "index": 59,
+          "id": "01217da7"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/08_causal_sanity_checks.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "0dec3b714a19d1b95b05ea9597fa0a036e67f69bcbcf38d8547af22a6a999c9f",
+      "english_sha256": "55500914ffc09b868aa489a3449a09d2e3d9a9b9467a0f5299231e2f84f29c33",
+      "cell_count": 66,
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "f742c8d2"
+        },
+        {
+          "index": 4,
+          "id": "1037ac9d"
+        },
+        {
+          "index": 5,
+          "id": "95840511"
+        },
+        {
+          "index": 9,
+          "id": "57197111"
+        },
+        {
+          "index": 13,
+          "id": "17dde608"
+        },
+        {
+          "index": 14,
+          "id": "3e3e0a03"
+        },
+        {
+          "index": 16,
+          "id": "bdd1da4e"
+        },
+        {
+          "index": 19,
+          "id": "a2345fe4"
+        },
+        {
+          "index": 23,
+          "id": "1c57f1c3"
+        },
+        {
+          "index": 24,
+          "id": "1cbd5c13"
+        },
+        {
+          "index": 26,
+          "id": "8fecd7d2"
+        },
+        {
+          "index": 27,
+          "id": "d2c68e22"
+        },
+        {
+          "index": 29,
+          "id": "95806502"
+        },
+        {
+          "index": 30,
+          "id": "8cb324bc"
+        },
+        {
+          "index": 31,
+          "id": "7d6552c7"
+        },
+        {
+          "index": 33,
+          "id": "d672c80c"
+        },
+        {
+          "index": 34,
+          "id": "20d76cc7"
+        },
+        {
+          "index": 36,
+          "id": "27962b31"
+        },
+        {
+          "index": 38,
+          "id": "ac947953"
+        },
+        {
+          "index": 39,
+          "id": "204b916b"
+        },
+        {
+          "index": 41,
+          "id": "3c399055"
+        },
+        {
+          "index": 42,
+          "id": "1e87ff07"
+        },
+        {
+          "index": 45,
+          "id": "2d775b00"
+        },
+        {
+          "index": 46,
+          "id": "af2eed17"
+        },
+        {
+          "index": 48,
+          "id": "4631e50e"
+        },
+        {
+          "index": 49,
+          "id": "1e157600"
+        },
+        {
+          "index": 50,
+          "id": "b3720c1b"
+        },
+        {
+          "index": 53,
+          "id": "fd53d036"
+        },
+        {
+          "index": 54,
+          "id": "e6b38e1d"
+        },
+        {
+          "index": 56,
+          "id": "15529b56"
+        },
+        {
+          "index": 57,
+          "id": "b1a8da15"
+        },
+        {
+          "index": 59,
+          "id": "0a15353b"
+        },
+        {
+          "index": 60,
+          "id": "7079380d"
+        },
+        {
+          "index": 63,
+          "id": "af088e50"
+        },
+        {
+          "index": 64,
+          "id": "b53728e8"
+        },
+        {
+          "index": 65,
+          "id": "3466d650"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "fa0fd29b"
+        },
+        {
+          "index": 2,
+          "id": "ab7ee84f"
+        },
+        {
+          "index": 3,
+          "id": "40f76ba7"
+        },
+        {
+          "index": 6,
+          "id": "5052493e"
+        },
+        {
+          "index": 7,
+          "id": "ced8397f"
+        },
+        {
+          "index": 8,
+          "id": "5a06a328"
+        },
+        {
+          "index": 10,
+          "id": "01f63a33"
+        },
+        {
+          "index": 11,
+          "id": "f8365144"
+        },
+        {
+          "index": 12,
+          "id": "0cbaaea9"
+        },
+        {
+          "index": 15,
+          "id": "2f018c80"
+        },
+        {
+          "index": 17,
+          "id": "314d2afb"
+        },
+        {
+          "index": 18,
+          "id": "3a422fca"
+        },
+        {
+          "index": 20,
+          "id": "754c4cc9"
+        },
+        {
+          "index": 21,
+          "id": "29e26413"
+        },
+        {
+          "index": 22,
+          "id": "6d132c13"
+        },
+        {
+          "index": 25,
+          "id": "097b6df7"
+        },
+        {
+          "index": 28,
+          "id": "d770d92c"
+        },
+        {
+          "index": 32,
+          "id": "33e9f5d5"
+        },
+        {
+          "index": 35,
+          "id": "a8f3bb45"
+        },
+        {
+          "index": 37,
+          "id": "2dae7cd5"
+        },
+        {
+          "index": 40,
+          "id": "19a33e07"
+        },
+        {
+          "index": 43,
+          "id": "09237999"
+        },
+        {
+          "index": 44,
+          "id": "640258d0"
+        },
+        {
+          "index": 47,
+          "id": "1ce3e3fc"
+        },
+        {
+          "index": 51,
+          "id": "ac8ca3d9"
+        },
+        {
+          "index": 52,
+          "id": "c2cebb87"
+        },
+        {
+          "index": 55,
+          "id": "dcdbc7ae"
+        },
+        {
+          "index": 58,
+          "id": "a8a89f5c"
+        },
+        {
+          "index": 61,
+          "id": "817d37fd"
+        },
+        {
+          "index": 62,
+          "id": "0c5ee0b0"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    },
+    {
+      "source": "07_defining_the_learning_task/10_ml4t_library_ecosystem.ipynb",
+      "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+      "read_commit": "c842543381feadec9455550168eb8c296756848c",
+      "current_sha256": "a1248fa7151d631e85fb5490bd8930e90a417c38c044b20a74df4d5548503dbe",
+      "english_sha256": "d54a54f668d064c98e4e6396e58db164e89faa0ed2b05dde95b84a704c646bc6",
+      "cell_count": 35,
+      "markdown_cells": [
+        {
+          "index": 1,
+          "id": "d9cc7e7a"
+        },
+        {
+          "index": 4,
+          "id": "3e98dce3"
+        },
+        {
+          "index": 7,
+          "id": "73a29557"
+        },
+        {
+          "index": 9,
+          "id": "253151dc"
+        },
+        {
+          "index": 11,
+          "id": "693ddbeb"
+        },
+        {
+          "index": 12,
+          "id": "0766191d"
+        },
+        {
+          "index": 14,
+          "id": "2e6d4500"
+        },
+        {
+          "index": 15,
+          "id": "1915f1f7"
+        },
+        {
+          "index": 18,
+          "id": "d446af29"
+        },
+        {
+          "index": 19,
+          "id": "6c8c5315"
+        },
+        {
+          "index": 21,
+          "id": "853dee5c"
+        },
+        {
+          "index": 22,
+          "id": "39070fbe"
+        },
+        {
+          "index": 24,
+          "id": "fca5e5f3"
+        },
+        {
+          "index": 25,
+          "id": "bb3b866c"
+        },
+        {
+          "index": 26,
+          "id": "01d27cd8"
+        },
+        {
+          "index": 28,
+          "id": "022bcae5"
+        },
+        {
+          "index": 29,
+          "id": "fe4c81dd"
+        },
+        {
+          "index": 31,
+          "id": "deca80db"
+        },
+        {
+          "index": 32,
+          "id": "028fb5bf"
+        },
+        {
+          "index": 34,
+          "id": "b8c5ac7b"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 0,
+          "id": "67d8dd0b"
+        },
+        {
+          "index": 2,
+          "id": "fd0fd234"
+        },
+        {
+          "index": 3,
+          "id": "129608bc"
+        },
+        {
+          "index": 5,
+          "id": "52c0aaf0"
+        },
+        {
+          "index": 6,
+          "id": "8f899a0a"
+        },
+        {
+          "index": 8,
+          "id": "8bdda5f8"
+        },
+        {
+          "index": 10,
+          "id": "9c07f2ac"
+        },
+        {
+          "index": 13,
+          "id": "20127a09"
+        },
+        {
+          "index": 16,
+          "id": "dadc18bf"
+        },
+        {
+          "index": 17,
+          "id": "573743b1"
+        },
+        {
+          "index": 20,
+          "id": "09af025c"
+        },
+        {
+          "index": 23,
+          "id": "e476caa3"
+        },
+        {
+          "index": 27,
+          "id": "d034bf8e"
+        },
+        {
+          "index": 30,
+          "id": "6ff4106c"
+        },
+        {
+          "index": 33,
+          "id": "720fac03"
+        }
+      ],
+      "saved_outputs_equal_to_english": true
+    }
+  ],
+  "static_validation": {
+    "original_notebooks_and_existing_notes": "除章节学习目录更新外，本轮开始前64个文件逐字节保持",
+    "translated_markdown_cells": 208,
+    "code_navigation_cells": 204,
+    "original_pngs": 35,
+    "checks": [
+      "每本四份文档齐全",
+      "md和code稳定cell id覆盖",
+      "原始display公式保留",
+      "本地链接存在",
+      "Markdown及公式围栏成对",
+      "全部PNG与源保存输出字节一致"
+    ],
+    "new_experiments_executed": false
+  },
+  "artifacts": [
+    {
+      "notebook": "07_defining_the_learning_task/03_label_methods.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/03_label_methods/01-完整中文翻译.md",
+          "sha256": "2590de0fb827cf5053edee5def4862b3d0df0f7b431d0bcd4bfa74eca0ac4f44"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/03_label_methods/02-理论与金融思想深度讲解.md",
+          "sha256": "b48a6a7839d18bcbfa4e5839e42869455921c94624efd78cb6d055311510fa76"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/03_label_methods/03-代码逐段讲解.md",
+          "sha256": "e47230173c4a1625b181bb10d4934f422e171d4e80afe8bb8ba904ab0fcd68e2"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/03_label_methods/04-实验设计与结果解读.md",
+          "sha256": "b849cb57d23fda33539ed3f058a6d78c5e634aaa6c212ceb5ce358c3b407de5b"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/04_maximum_favorable_adverse_excursion.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/04_maximum_favorable_adverse_excursion/01-完整中文翻译.md",
+          "sha256": "766e2d053871ece7e769f15cdc511994558c1bec1f3957e29033adc3021b6908"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/04_maximum_favorable_adverse_excursion/02-理论与金融思想深度讲解.md",
+          "sha256": "6387d4e0ddf6562d0dc650208a5f4d9e9cfea6d69d7efff1f19f8ddff0bc0353"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/04_maximum_favorable_adverse_excursion/03-代码逐段讲解.md",
+          "sha256": "03d64e0f08894e601ea9292225f2e7833c4a70e8148b03f0020ca94c803d1057"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/04_maximum_favorable_adverse_excursion/04-实验设计与结果解读.md",
+          "sha256": "f3084a0702d82747f062cf2401d45679c83f2ddc2573e5f9db862c3221a20856"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/05_signal_evaluation.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/05_signal_evaluation/01-完整中文翻译.md",
+          "sha256": "b3aaa934bc41993b169c4b1bf8c3ffd6f9982f445261a020fa83f37b5eafb9b7"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/05_signal_evaluation/02-理论与金融思想深度讲解.md",
+          "sha256": "d04a470bd24fa71c48b8b0bcd940923faa5e750af9b30317750895dfa166c998"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/05_signal_evaluation/03-代码逐段讲解.md",
+          "sha256": "5c651f109e53458c93862a168de9fe0ada825deb96145963219bc80355bd5c49"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/05_signal_evaluation/04-实验设计与结果解读.md",
+          "sha256": "d0159b14af8aef30b5ede68f62c13a1da9046cb3f2e0f582710420130b80f4c6"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/06_ic_inference.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/06_ic_inference/01-完整中文翻译.md",
+          "sha256": "476c18dfe2274d3d4511cf08feee07794465aa6c0554900cd1a6bc2bcfc4eeb7"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/06_ic_inference/02-理论与金融思想深度讲解.md",
+          "sha256": "271ff48fa76632bebb17145af946798e33fd86c276e4704428d0bb0405129279"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/06_ic_inference/03-代码逐段讲解.md",
+          "sha256": "e55a6a5b2c21e5c80c51c2a8974d3a77ad5f5370d32c59033edf84a7f0c214b1"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/06_ic_inference/04-实验设计与结果解读.md",
+          "sha256": "78b85d5aca770ab616f695ae78b59cc609c1f59b498c7282897d698785b8942d"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/07_multiple_testing.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/07_multiple_testing/01-完整中文翻译.md",
+          "sha256": "2b9ad9e59d340f8b7c44de27ccd9860b921e877acd6aadb309875efbe565dcbe"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/07_multiple_testing/02-理论与金融思想深度讲解.md",
+          "sha256": "3ad76b2bc3db49639c6faa2f21a06b1e652389ea5929dafd52e0738c3a706dc0"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/07_multiple_testing/03-代码逐段讲解.md",
+          "sha256": "e92f50a4fe62bbe1c24c54b8bd82e29746d407dbf282b0e7f3e63518ce1f79d1"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/07_multiple_testing/04-实验设计与结果解读.md",
+          "sha256": "862e51959f7838a76486f5a2e1a65faf11754fb71eff6cc2a3dffe98161b9420"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/08_causal_sanity_checks.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/01-完整中文翻译.md",
+          "sha256": "5f87e8d5a3b09f472ad40dcfe6be94e0946c57f456247b907686991748445fb2"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/02-理论与金融思想深度讲解.md",
+          "sha256": "d73a6f4cf4537c18f9b08a9197b3f048c27b7a14d1502b1a7a3f38ed26bc5f23"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/03-代码逐段讲解.md",
+          "sha256": "871b2b579b759830a1eb1efa33bda2967719ce802957bcf1fc10108583293991"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/08_causal_sanity_checks/04-实验设计与结果解读.md",
+          "sha256": "9efa5f7a45a1e55f8562c5750b3db5f52affa2b2d329ea94d22fd98018486bb3"
+        }
+      ]
+    },
+    {
+      "notebook": "07_defining_the_learning_task/10_ml4t_library_ecosystem.ipynb",
+      "documents": [
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/10_ml4t_library_ecosystem/01-完整中文翻译.md",
+          "sha256": "cc303729af4044477da8db4826206ee030f3f5e1af90842b3c9ee1a07348cbd1"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/10_ml4t_library_ecosystem/02-理论与金融思想深度讲解.md",
+          "sha256": "a5834fb876b4f2e57fd26bd70b411c3a6aebde01228f9b099b65d42287aaace0"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/10_ml4t_library_ecosystem/03-代码逐段讲解.md",
+          "sha256": "59af7f6990a8694076cfa9a90311379bc5a99c448b37ffbd7da7381630830575"
+        },
+        {
+          "path": "study-notes-zh/07_defining_the_learning_task/10_ml4t_library_ecosystem/04-实验设计与结果解读.md",
+          "sha256": "7fc0d4a2bd713ccbce9405eba671c36450832843e03ab28a64bc34effdb39831"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "mode": "static documentation audit only",
+  "totals": {
+    "notebooks": 9,
+    "markdown_cells": 210,
+    "code_cells": 248,
+    "saved_png": 41,
+    "notes": 36
+  },
+  "initial_regular_files_verified_unchanged": 404,
+  "notebooks": [
+    {
+      "notebook": "01_pca_equity_sectors",
+      "markdown": 28,
+      "code": 23,
+      "png": 5
+    },
+    {
+      "notebook": "02_eigenportfolios",
+      "markdown": 37,
+      "code": 31,
+      "png": 9
+    },
+    {
+      "notebook": "03_yield_curve_decomposition",
+      "markdown": 24,
+      "code": 30,
+      "png": 6
+    },
+    {
+      "notebook": "04_ipca",
+      "markdown": 15,
+      "code": 25,
+      "png": 4
+    },
+    {
+      "notebook": "05_rp_pca",
+      "markdown": 12,
+      "code": 21,
+      "png": 3
+    },
+    {
+      "notebook": "06_conditional_autoencoder",
+      "markdown": 28,
+      "code": 34,
+      "png": 3
+    },
+    {
+      "notebook": "07_stochastic_discount_factor",
+      "markdown": 29,
+      "code": 36,
+      "png": 3
+    },
+    {
+      "notebook": "08_supervised_autoencoder",
+      "markdown": 18,
+      "code": 26,
+      "png": 3
+    },
+    {
+      "notebook": "09_case_study_insights",
+      "markdown": 19,
+      "code": 22,
+      "png": 5
+    }
+  ],
+  "errors": [],
+  "source_execution": "none; no dataset/loader/model/backtest execution",
+  "png_verification": "saved output image/png bytes match extracted assets; visual review by assigned readers",
+  "math_verification": "all display formula bodies preserved ignoring whitespace in complete translation; independent derivations reviewed separately"
+}

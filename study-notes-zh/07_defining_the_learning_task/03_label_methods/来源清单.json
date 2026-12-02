@@ -1,0 +1,517 @@
+{
+  "notebook": "07_defining_the_learning_task/03_label_methods.ipynb",
+  "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "reviewed_commit": "c842543381feadec9455550168eb8c296756848c",
+  "review_date": "2026-12-01",
+  "mode": "static-only; no notebook execution, training, install or dataset download",
+  "saved_outputs_identical_between_commits": true,
+  "cells": [
+    {
+      "index": 0,
+      "id": "fdbfc55c",
+      "type": "markdown"
+    },
+    {
+      "index": 1,
+      "id": "82ce2f2a",
+      "type": "markdown"
+    },
+    {
+      "index": 2,
+      "id": "94f4d545",
+      "type": "code"
+    },
+    {
+      "index": 3,
+      "id": "c6931a53",
+      "type": "code"
+    },
+    {
+      "index": 4,
+      "id": "952dc17c",
+      "type": "code"
+    },
+    {
+      "index": 5,
+      "id": "0ca7eeba",
+      "type": "markdown"
+    },
+    {
+      "index": 6,
+      "id": "df9cad67",
+      "type": "code"
+    },
+    {
+      "index": 7,
+      "id": "c7b1910c",
+      "type": "markdown"
+    },
+    {
+      "index": 8,
+      "id": "00db6b54",
+      "type": "code"
+    },
+    {
+      "index": 9,
+      "id": "bd464d6b",
+      "type": "markdown"
+    },
+    {
+      "index": 10,
+      "id": "8f5c0ece",
+      "type": "code"
+    },
+    {
+      "index": 11,
+      "id": "b74e845b",
+      "type": "markdown"
+    },
+    {
+      "index": 12,
+      "id": "2bfe72d7",
+      "type": "code"
+    },
+    {
+      "index": 13,
+      "id": "15da7cef",
+      "type": "markdown"
+    },
+    {
+      "index": 14,
+      "id": "2825cd96",
+      "type": "code"
+    },
+    {
+      "index": 15,
+      "id": "03aff9b8",
+      "type": "code"
+    },
+    {
+      "index": 16,
+      "id": "7567c727",
+      "type": "code"
+    },
+    {
+      "index": 17,
+      "id": "06b655a2",
+      "type": "markdown"
+    },
+    {
+      "index": 18,
+      "id": "f195fbdf",
+      "type": "markdown"
+    },
+    {
+      "index": 19,
+      "id": "3c08b586",
+      "type": "code"
+    },
+    {
+      "index": 20,
+      "id": "6d28eaee",
+      "type": "code"
+    },
+    {
+      "index": 21,
+      "id": "cf996596",
+      "type": "markdown"
+    },
+    {
+      "index": 22,
+      "id": "8c35d773",
+      "type": "code"
+    },
+    {
+      "index": 23,
+      "id": "998cfcae",
+      "type": "markdown"
+    },
+    {
+      "index": 24,
+      "id": "9405c9ca",
+      "type": "markdown"
+    },
+    {
+      "index": 25,
+      "id": "f0730acf",
+      "type": "code"
+    },
+    {
+      "index": 26,
+      "id": "82ac9fdd",
+      "type": "markdown"
+    },
+    {
+      "index": 27,
+      "id": "bff31b83",
+      "type": "code"
+    },
+    {
+      "index": 28,
+      "id": "8d15cf90",
+      "type": "markdown"
+    },
+    {
+      "index": 29,
+      "id": "5d7572db",
+      "type": "code"
+    },
+    {
+      "index": 30,
+      "id": "78952c68",
+      "type": "code"
+    },
+    {
+      "index": 31,
+      "id": "cda783ac",
+      "type": "code"
+    },
+    {
+      "index": 32,
+      "id": "c176beb4",
+      "type": "markdown"
+    },
+    {
+      "index": 33,
+      "id": "1ba11673",
+      "type": "markdown"
+    },
+    {
+      "index": 34,
+      "id": "8b7577cf",
+      "type": "code"
+    },
+    {
+      "index": 35,
+      "id": "d93cee39",
+      "type": "markdown"
+    },
+    {
+      "index": 36,
+      "id": "a234bc7e",
+      "type": "code"
+    },
+    {
+      "index": 37,
+      "id": "f17fbba6",
+      "type": "markdown"
+    },
+    {
+      "index": 38,
+      "id": "108c9211",
+      "type": "code"
+    },
+    {
+      "index": 39,
+      "id": "6293ac16",
+      "type": "code"
+    },
+    {
+      "index": 40,
+      "id": "9233d6bd",
+      "type": "markdown"
+    },
+    {
+      "index": 41,
+      "id": "8cc9a93d",
+      "type": "code"
+    },
+    {
+      "index": 42,
+      "id": "7fb2ddc3",
+      "type": "markdown"
+    },
+    {
+      "index": 43,
+      "id": "d836d346",
+      "type": "code"
+    },
+    {
+      "index": 44,
+      "id": "d080818f",
+      "type": "code"
+    },
+    {
+      "index": 45,
+      "id": "a7dda68d",
+      "type": "code"
+    },
+    {
+      "index": 46,
+      "id": "34f729d5",
+      "type": "markdown"
+    },
+    {
+      "index": 47,
+      "id": "ebbf9b23",
+      "type": "code"
+    },
+    {
+      "index": 48,
+      "id": "ad60e356",
+      "type": "markdown"
+    },
+    {
+      "index": 49,
+      "id": "c700869a",
+      "type": "markdown"
+    },
+    {
+      "index": 50,
+      "id": "6d366631",
+      "type": "code"
+    },
+    {
+      "index": 51,
+      "id": "4c6534f4",
+      "type": "code"
+    },
+    {
+      "index": 52,
+      "id": "d6288077",
+      "type": "markdown"
+    },
+    {
+      "index": 53,
+      "id": "be067223",
+      "type": "code"
+    },
+    {
+      "index": 54,
+      "id": "c5f4d14d",
+      "type": "markdown"
+    },
+    {
+      "index": 55,
+      "id": "4aa70e09",
+      "type": "markdown"
+    },
+    {
+      "index": 56,
+      "id": "5deddc3b",
+      "type": "markdown"
+    },
+    {
+      "index": 57,
+      "id": "26c7e520",
+      "type": "code"
+    },
+    {
+      "index": 58,
+      "id": "a45c4048",
+      "type": "markdown"
+    },
+    {
+      "index": 59,
+      "id": "0a989e27",
+      "type": "code"
+    },
+    {
+      "index": 60,
+      "id": "31c0a6b8",
+      "type": "markdown"
+    },
+    {
+      "index": 61,
+      "id": "476d2a04",
+      "type": "code"
+    },
+    {
+      "index": 62,
+      "id": "4eb2ba26",
+      "type": "markdown"
+    },
+    {
+      "index": 63,
+      "id": "7b2b80fe",
+      "type": "code"
+    },
+    {
+      "index": 64,
+      "id": "4daf59a6",
+      "type": "code"
+    },
+    {
+      "index": 65,
+      "id": "5e9fdab1",
+      "type": "code"
+    },
+    {
+      "index": 66,
+      "id": "23d02877",
+      "type": "markdown"
+    },
+    {
+      "index": 67,
+      "id": "519d9310",
+      "type": "markdown"
+    },
+    {
+      "index": 68,
+      "id": "f9921071",
+      "type": "code"
+    },
+    {
+      "index": 69,
+      "id": "8b6c0fb8",
+      "type": "markdown"
+    },
+    {
+      "index": 70,
+      "id": "8dfd26a1",
+      "type": "code"
+    },
+    {
+      "index": 71,
+      "id": "d5b43a0c",
+      "type": "code"
+    },
+    {
+      "index": 72,
+      "id": "dcd97f85",
+      "type": "markdown"
+    },
+    {
+      "index": 73,
+      "id": "39b184af",
+      "type": "markdown"
+    },
+    {
+      "index": 74,
+      "id": "20d2691e",
+      "type": "code"
+    },
+    {
+      "index": 75,
+      "id": "40086200",
+      "type": "markdown"
+    },
+    {
+      "index": 76,
+      "id": "e8495003",
+      "type": "code"
+    },
+    {
+      "index": 77,
+      "id": "556c5f78",
+      "type": "markdown"
+    },
+    {
+      "index": 78,
+      "id": "9ab9b7fe",
+      "type": "code"
+    },
+    {
+      "index": 79,
+      "id": "a00cd90e",
+      "type": "markdown"
+    },
+    {
+      "index": 80,
+      "id": "1f45f851",
+      "type": "markdown"
+    },
+    {
+      "index": 81,
+      "id": "20332d78",
+      "type": "markdown"
+    }
+  ],
+  "external_sources": [
+    {
+      "title": "Wiley作者著作目录",
+      "url": "https://qa.store.wiley.com/en-ca/shop/general-finance-investments/advances-in-financial-machine-learning-p-9781119482086",
+      "accessed": "2026-12-01",
+      "boundary": "确认第3/4章出处；非公式证明"
+    },
+    {
+      "title": "CME订单类型",
+      "url": "https://www.cmegroup.com/education/courses/things-to-know-before-trading-cme-futures/futures-order-types",
+      "accessed": "2026-12-01",
+      "boundary": "止损触发与成交订单的机制边界"
+    },
+    {
+      "title": "scikit-learn概率校准",
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "accessed": "2026-12-01",
+      "boundary": "概率校准与可靠性概念；未证明本例已训练"
+    },
+    {
+      "title": "statsmodels平稳性",
+      "url": "https://www.statsmodels.org/stable/examples/notebooks/generated/stationarity_detrending_adf_kpss.html",
+      "accessed": "2026-12-01",
+      "boundary": "水平、趋势与平稳性的检验边界"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/cell-15-output-0.png",
+      "sha256": "697adea67fa166a1bb1c12d100410c9ba213632df07ced1c90c7bbf411a0ba21"
+    },
+    {
+      "path": "assets/cell-20-output-0.png",
+      "sha256": "736ca817b8597d93cd89b1eb1e8bc17e1d31c2a0ad6c1a675c5a9f65b4128135"
+    },
+    {
+      "path": "assets/cell-30-output-0.png",
+      "sha256": "79d4fc6b316fe1f30bc5089a42053b2ad58e5d7c956443c58ba663ba861b9cb9"
+    },
+    {
+      "path": "assets/cell-31-output-0.png",
+      "sha256": "aff878d137165a4ab6733969586b0b2b350323ac945863999e13e35f57cd1f49"
+    },
+    {
+      "path": "assets/cell-36-output-0.png",
+      "sha256": "a22dc7d5c37a4405d8f93800b1faccb7f3778503aa52eab76b5564e007f555a0"
+    },
+    {
+      "path": "assets/cell-36-output-1.png",
+      "sha256": "f26f8df044050b431855f6282796bd5aa6c3169a9ea94a1a509f5b1682026283"
+    },
+    {
+      "path": "assets/cell-36-output-2.png",
+      "sha256": "6792e18d3f8cf626140468b868f01466f46e13a39dc9b3b9e70b66c0a9b52a40"
+    },
+    {
+      "path": "assets/cell-41-output-2.png",
+      "sha256": "6e7b9841faff5c1c34f4bb82f69ed8c5ada85ef82070cd6d49d65b359922ca6f"
+    },
+    {
+      "path": "assets/cell-45-output-0.png",
+      "sha256": "2e114fba350438c2f77374c5e6ef0f983193061725dec7e7e4aa3afc53ceb2f5"
+    },
+    {
+      "path": "assets/cell-53-output-0.png",
+      "sha256": "f49594ef612b5149512ca60e6af8ce6517ff1186af046d999227e3abe428cf7f"
+    },
+    {
+      "path": "assets/cell-64-output-0.png",
+      "sha256": "5735e1c9ddca9fd4c1c943a3850632ecdf3504be8bad39f54ac376fd29555088"
+    },
+    {
+      "path": "assets/cell-70-output-0.png",
+      "sha256": "535d570815f99a257ddc79b48d696673f9507cfc657217fa4ff31e641214aabb"
+    },
+    {
+      "path": "assets/cell-74-output-2.png",
+      "sha256": "7dbcf3d0d6720ac7b4d83f6a283240b8b23b0008b7158a8ded64001661da9f9e"
+    },
+    {
+      "path": "assets/cell-74-output-3.png",
+      "sha256": "f98aab6e9d7d8c4a35b93384a6e1e704270f60b6ffbadf0aae709f8b62b79045"
+    },
+    {
+      "path": "assets/cell-76-output-0.png",
+      "sha256": "36cf3667ffcafe0111327436fdb28c47bf5b6c0cd8b1ca57322c19922f272ddc"
+    },
+    {
+      "path": "assets/cell-78-output-0.png",
+      "sha256": "9e50041ab490e1fe37cc8e197a2a3b73a3c29fc7b8142d9511d1099ab46ca08c"
+    },
+    {
+      "path": "assets/保存文本输出.md",
+      "sha256": "4aa618075fc980de3c85c2d95dc7855b5b35a887a8df2547746cf73f62446d17"
+    }
+  ],
+  "static_code_comparison": "All code-cell ASTs equal between commits after stripping standalone string expressions/docstrings; no code was executed."
+}

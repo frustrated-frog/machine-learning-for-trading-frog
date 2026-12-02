@@ -1,0 +1,304 @@
+{
+  "source": "08_financial_features/04_fundamentals_macro_calendar.ipynb",
+  "english_baseline_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "reviewed_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "source_sha256": "48b493302aa3c2383ef5071b98d2266615aeb19f570479131b0875ec715a7d60",
+  "verification": "Static only. No notebook execution, data loading, training, dataset download, or source modification. PNG decoded byte-for-byte from saved outputs and individually viewed.",
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "b6674613"
+    },
+    {
+      "index": 3,
+      "id": "b0b81794"
+    },
+    {
+      "index": 4,
+      "id": "d0fdadb6"
+    },
+    {
+      "index": 6,
+      "id": "6d3f5655"
+    },
+    {
+      "index": 8,
+      "id": "3d06ac45"
+    },
+    {
+      "index": 10,
+      "id": "0c131d38"
+    },
+    {
+      "index": 11,
+      "id": "ae692b32"
+    },
+    {
+      "index": 13,
+      "id": "ddd572d8"
+    },
+    {
+      "index": 15,
+      "id": "e164db56"
+    },
+    {
+      "index": 16,
+      "id": "6866ac0d"
+    },
+    {
+      "index": 18,
+      "id": "13ad41ff"
+    },
+    {
+      "index": 20,
+      "id": "434a514c"
+    },
+    {
+      "index": 21,
+      "id": "996b9fe5"
+    },
+    {
+      "index": 23,
+      "id": "0023dc6a"
+    },
+    {
+      "index": 25,
+      "id": "2bc74c44"
+    },
+    {
+      "index": 26,
+      "id": "1c0fec1e"
+    },
+    {
+      "index": 28,
+      "id": "68f920f3"
+    },
+    {
+      "index": 30,
+      "id": "83601931"
+    },
+    {
+      "index": 32,
+      "id": "4d2c56b9"
+    },
+    {
+      "index": 34,
+      "id": "0a1d5ea6"
+    },
+    {
+      "index": 35,
+      "id": "e9d478f6"
+    },
+    {
+      "index": 37,
+      "id": "5872cb3d"
+    },
+    {
+      "index": 38,
+      "id": "dab2832f"
+    },
+    {
+      "index": 40,
+      "id": "2011c947"
+    },
+    {
+      "index": 42,
+      "id": "6ca80b03"
+    },
+    {
+      "index": 43,
+      "id": "644906ed"
+    },
+    {
+      "index": 44,
+      "id": "24310783"
+    },
+    {
+      "index": 48,
+      "id": "b808c826"
+    },
+    {
+      "index": 50,
+      "id": "e6074926"
+    },
+    {
+      "index": 51,
+      "id": "5fba2797"
+    }
+  ],
+  "code_cells": [
+    {
+      "index": 1,
+      "id": "e08099b2",
+      "saved_output_count": 0
+    },
+    {
+      "index": 2,
+      "id": "c731dead",
+      "saved_output_count": 0
+    },
+    {
+      "index": 5,
+      "id": "d4b783bf",
+      "saved_output_count": 0
+    },
+    {
+      "index": 7,
+      "id": "ae2e0a85",
+      "saved_output_count": 2
+    },
+    {
+      "index": 9,
+      "id": "d482c825",
+      "saved_output_count": 1
+    },
+    {
+      "index": 12,
+      "id": "d852c966",
+      "saved_output_count": 2
+    },
+    {
+      "index": 14,
+      "id": "b64c99af",
+      "saved_output_count": 1
+    },
+    {
+      "index": 17,
+      "id": "3c3d4331",
+      "saved_output_count": 1
+    },
+    {
+      "index": 19,
+      "id": "1f579dff",
+      "saved_output_count": 1
+    },
+    {
+      "index": 22,
+      "id": "62f297ff",
+      "saved_output_count": 1
+    },
+    {
+      "index": 24,
+      "id": "41d292b0",
+      "saved_output_count": 1
+    },
+    {
+      "index": 27,
+      "id": "5d685ee7",
+      "saved_output_count": 0
+    },
+    {
+      "index": 29,
+      "id": "6d4871aa",
+      "saved_output_count": 0
+    },
+    {
+      "index": 31,
+      "id": "82ca4550",
+      "saved_output_count": 1
+    },
+    {
+      "index": 33,
+      "id": "adcb9195",
+      "saved_output_count": 2
+    },
+    {
+      "index": 36,
+      "id": "32d0ffc7",
+      "saved_output_count": 2
+    },
+    {
+      "index": 39,
+      "id": "fd68f08e",
+      "saved_output_count": 1
+    },
+    {
+      "index": 41,
+      "id": "e18cb3ef",
+      "saved_output_count": 1
+    },
+    {
+      "index": 45,
+      "id": "b3f5b909",
+      "saved_output_count": 0
+    },
+    {
+      "index": 46,
+      "id": "46075f0a",
+      "saved_output_count": 0
+    },
+    {
+      "index": 47,
+      "id": "6aa8ece3",
+      "saved_output_count": 1
+    },
+    {
+      "index": 49,
+      "id": "d2acfa76",
+      "saved_output_count": 1
+    }
+  ],
+  "images": [
+    {
+      "file": "cell-17-output-0.png",
+      "sha256": "8003e89e26dbbae2e126d4fe1226db100dd067fc56e02c769f63c7cb4e0b06f4"
+    },
+    {
+      "file": "cell-33-output-1.png",
+      "sha256": "8e28d5f87e290d0168e7334b293c1591809c10c7b346068907e92e05f50c9ac8"
+    },
+    {
+      "file": "cell-41-output-0.png",
+      "sha256": "80362955bd5a296875d284a57b8c2f9c5fb46cf07c7c8874c74db5bb440e7ad5"
+    },
+    {
+      "file": "cell-49-output-0.png",
+      "sha256": "88540c70e25a8054e38363d7cbf1e30385e1c71055b1d69f1155a5bc337ac28d"
+    }
+  ],
+  "static_dependencies": [
+    "data/macro/loader.py",
+    "data/equities/loader.py",
+    "data/equities/fundamentals/xbrl_download.py",
+    "utils/style.py"
+  ],
+  "external_sources": [
+    {
+      "title": "SEC EDGAR APIs",
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "accessed": "2026-12-01",
+      "scope": "Company Facts/Frames接口结构；本地PIT仍受版本保存方式限制。"
+    },
+    {
+      "title": "FRED实时区间",
+      "url": "https://fred.stlouisfed.org/docs/api/fred/realtime_period.html",
+      "accessed": "2026-12-01",
+      "scope": "历史时点已知信息查询。"
+    },
+    {
+      "title": "ALFRED下载帮助",
+      "url": "https://alfred.stlouisfed.org/help/downloaddata",
+      "accessed": "2026-12-01",
+      "scope": "vintage与实时有效区间语义。"
+    },
+    {
+      "title": "BLS家庭调查季调方法",
+      "url": "https://www.bls.gov/cps/seasonal-adjustment-methodology.htm",
+      "accessed": "2026-12-01",
+      "scope": "年度季节因子重估与历史修订；不泛化为所有宏观数据的相同修订机制。"
+    },
+    {
+      "title": "Ken French作者数据库",
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/Ken.French/data_library.html",
+      "accessed": "2026-12-01",
+      "scope": "价值/盈利排序定义入口；本Notebook简易会计比率不等于标准组合。"
+    },
+    {
+      "title": "Penman估值模型作者文稿",
+      "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/6208/Valuation%20Models%20Routledge.pdf",
+      "accessed": "2026-12-01",
+      "scope": "clean surplus与剩余收益估值；本篇用固定贴现率作独立推导。"
+    }
+  ]
+}

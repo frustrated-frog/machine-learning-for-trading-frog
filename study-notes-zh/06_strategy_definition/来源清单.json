@@ -1,0 +1,335 @@
+{
+  "chapter": 6,
+  "source_directory": "06_strategy_definition",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "english_baseline_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "date": "2026-12-01",
+  "mode": "仅静态读取源码、保存输出和相关配置；未运行Notebook、加载器或训练；未安装依赖或下载数据集",
+  "preservation": "所有原始Notebook/Python及第7章已有资料保持本轮开始时原样",
+  "sources": [
+    {
+      "path": "06_strategy_definition/01_where_ideas_come_from.ipynb",
+      "sha256": "8dc7931f9fe54bd71ae50b06ff17ee208da6fbe27180daca289fc6dff700cce3",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/01_where_ideas_come_from.py",
+      "sha256": "e6dcdbf2d68dcf20509dfb91b1bbeb1cd609299b442703860d00fd7383ef38ce",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/02_cv_foundations.ipynb",
+      "sha256": "e6b60bfcc90e0d4d61a44f2c9a4c15ba1d0a3b09009785692ba431a9c7a97a4c",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/02_cv_foundations.py",
+      "sha256": "6db87b626fb57803a739442b4ad542258af9849805406fc3fe85d1b60a0f3f79",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/03_case_study_overview.ipynb",
+      "sha256": "0d095fdf2e7a2eeacd58ae2e3a599a8a45111c1c1051b89864a1841223131e10",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/03_case_study_overview.py",
+      "sha256": "981360cd2743fc5be4b33a29149bc482c710707bbaebceae03ea45626473d6eb",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/README.md",
+      "sha256": "7679f3de33eb690067ad16e6a1e837b74d7e5f6f5fe4972d04ce4f3c5e23823f",
+      "identical_to_english_baseline": true
+    },
+    {
+      "path": "06_strategy_definition/exploration.md",
+      "sha256": "5afb6b3f13f2e9d9730cee27517d1a34e873a67bf35c32a7ad426c294c257d50",
+      "identical_to_english_baseline": true
+    }
+  ],
+  "notebooks": [
+    {
+      "path": "06_strategy_definition/01_where_ideas_come_from.ipynb",
+      "study_directory": "study-notes-zh/06_strategy_definition/01_where_ideas_come_from",
+      "markdown_cells": 12,
+      "code_cells": 10,
+      "saved_output_cells": [
+        {
+          "index_zero_based": 4,
+          "id": "90f480a4",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 9,
+          "id": "5ee0c424",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 11,
+          "id": "ace3c00c",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 12,
+          "id": "81947101",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 15,
+          "id": "61bb13b7",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 16,
+          "id": "9bd8393c",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 20,
+          "id": "f3f0885b",
+          "output_types": [
+            "stream"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "06_strategy_definition/02_cv_foundations.ipynb",
+      "study_directory": "study-notes-zh/06_strategy_definition/02_cv_foundations",
+      "markdown_cells": 38,
+      "code_cells": 24,
+      "saved_output_cells": [
+        {
+          "index_zero_based": 7,
+          "id": "89aa13f6",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 12,
+          "id": "8868a97c",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 15,
+          "id": "19269cc5",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 19,
+          "id": "4f5234da",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 22,
+          "id": "0c0ae025",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 26,
+          "id": "1cd94564",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 28,
+          "id": "a171e2c0",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 30,
+          "id": "d42669de",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 31,
+          "id": "0663c07e",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 34,
+          "id": "b1d23786",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 38,
+          "id": "0c3cf5bd",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 41,
+          "id": "508f7db2",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 44,
+          "id": "896b6a67",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 46,
+          "id": "18f68811",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 49,
+          "id": "ee48e6af",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 51,
+          "id": "802ab03e",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 53,
+          "id": "0e17be37",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 57,
+          "id": "df77f75e",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 59,
+          "id": "21f39092",
+          "output_types": [
+            "stream"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "06_strategy_definition/03_case_study_overview.ipynb",
+      "study_directory": "study-notes-zh/06_strategy_definition/03_case_study_overview",
+      "markdown_cells": 24,
+      "code_cells": 21,
+      "saved_output_cells": [
+        {
+          "index_zero_based": 11,
+          "id": "143be145",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 15,
+          "id": "4b7b717f",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 18,
+          "id": "3efdd953",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 21,
+          "id": "290c27cc",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 24,
+          "id": "18e51c61",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 26,
+          "id": "840b3fb1",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 34,
+          "id": "9eb2914e",
+          "output_types": [
+            "display_data"
+          ]
+        },
+        {
+          "index_zero_based": 36,
+          "id": "a296cb74",
+          "output_types": [
+            "stream"
+          ]
+        },
+        {
+          "index_zero_based": 39,
+          "id": "c72e6843",
+          "output_types": [
+            "execute_result"
+          ]
+        },
+        {
+          "index_zero_based": 43,
+          "id": "0d99a2aa",
+          "output_types": [
+            "execute_result"
+          ]
+        }
+      ]
+    }
+  ],
+  "formal_references": "原始README文献保留于README-完整中文翻译.md；具体正式论文和官方文档及其适用边界见各Notebook的02、04文档。",
+  "catalogue_reference": {
+    "url": "https://robjhyndman.com/publications/cv-time-series/",
+    "accessed": "2026-12-01",
+    "scope": "作者摘要对纯自回归任务下标准K折有效条件的说明，非金融实盘协议的普适结论"
+  }
+}

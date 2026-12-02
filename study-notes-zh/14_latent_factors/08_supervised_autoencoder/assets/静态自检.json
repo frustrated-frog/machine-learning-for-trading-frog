@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "mode": "static only; no Notebook/training/data execution",
+  "head": "c842543381feadec9455550168eb8c296756848c",
+  "source_sha256": "8d6312786dd740ab495db025f42093a7e59d847ee85db94d2a112b0beaf3702c",
+  "markdown_cells": 18,
+  "code_cells": 26,
+  "translated_markdown_cells": 18,
+  "formula_exact": true,
+  "formula_count": 1,
+  "all_code_ids_covered": true,
+  "file_chars": {
+    "03-代码逐段讲解.md": 13640,
+    "01-完整中文翻译.md": 3346,
+    "04-实验设计与结果解读.md": 6299,
+    "02-理论与金融思想深度讲解.md": 10770
+  },
+  "missing_links": [],
+  "invalid_headers": [],
+  "unknown_cell_ids": [],
+  "image_hashes_valid": true,
+  "image_count": 3,
+  "all_images_visually_read": true,
+  "images_referenced_in_04": true,
+  "text_output_blocks": 14,
+  "original_still_identical": true,
+  "paired_py_byte_identical": true,
+  "paired_code_ast_identical": true
+}

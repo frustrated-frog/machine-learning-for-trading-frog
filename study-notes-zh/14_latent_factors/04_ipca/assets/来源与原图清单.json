@@ -1,0 +1,115 @@
+{
+  "source": "/Users/machengqian/code/machine-learning-for-trading-frog/14_latent_factors/04_ipca.ipynb",
+  "date": "2026-12-01",
+  "sha256": "89b897dff55d293c9b7b6c1c9ee2f0d355db7bdc51f0ee61021d0095ce85e048",
+  "commits": {
+    "c842543381feadec9455550168eb8c296756848c": {
+      "sha256": "89b897dff55d293c9b7b6c1c9ee2f0d355db7bdc51f0ee61021d0095ce85e048",
+      "identical": true
+    },
+    "fe70d7e1357061d5192389e20cb095ed89dc75e0": {
+      "sha256": "89b897dff55d293c9b7b6c1c9ee2f0d355db7bdc51f0ee61021d0095ce85e048",
+      "identical": true
+    }
+  },
+  "cell_count": 40,
+  "markdown_cells": [
+    {
+      "index": 0,
+      "id": "d43a9712"
+    },
+    {
+      "index": 1,
+      "id": "480e418d"
+    },
+    {
+      "index": 4,
+      "id": "9e95d802"
+    },
+    {
+      "index": 6,
+      "id": "ac84975e"
+    },
+    {
+      "index": 8,
+      "id": "6375de3b"
+    },
+    {
+      "index": 10,
+      "id": "5af35a0b"
+    },
+    {
+      "index": 12,
+      "id": "3eb8a1d5"
+    },
+    {
+      "index": 14,
+      "id": "9b882ca7"
+    },
+    {
+      "index": 17,
+      "id": "e2e00616"
+    },
+    {
+      "index": 20,
+      "id": "bb40bd20"
+    },
+    {
+      "index": 22,
+      "id": "5e68897f"
+    },
+    {
+      "index": 28,
+      "id": "159f39a5"
+    },
+    {
+      "index": 33,
+      "id": "ec705714"
+    },
+    {
+      "index": 35,
+      "id": "310bb21d"
+    },
+    {
+      "index": 39,
+      "id": "e54f62c1"
+    }
+  ],
+  "pngs": [
+    {
+      "cell_index": 5,
+      "cell_id": "377bef6e",
+      "output_index": 0,
+      "file": "cell-05-377bef6e-0.png",
+      "sha256": "02f0266f09591420b51246c2f05ff000a2687516a575627a76c3f46ef99f66e5"
+    },
+    {
+      "cell_index": 21,
+      "cell_id": "e8c9e7b6",
+      "output_index": 0,
+      "file": "cell-21-e8c9e7b6-0.png",
+      "sha256": "06c6c90edeb5dabb17a3cdc63454547dd32ea9ccc4dc31b76c47ebe74788e7d5"
+    },
+    {
+      "cell_index": 34,
+      "cell_id": "651c4c5a",
+      "output_index": 0,
+      "file": "cell-34-651c4c5a-0.png",
+      "sha256": "b976473efd60dd97597f46f25233b280856a2267d06b55e81f62109927cae177"
+    },
+    {
+      "cell_index": 38,
+      "cell_id": "8d302683",
+      "output_index": 0,
+      "file": "cell-38-8d302683-0.png",
+      "sha256": "6ce48e64e78fe20fb4d2f561065551c095b8ce0ccbed6077bef547a403d16123"
+    }
+  ],
+  "read_only_helper_sha256": {
+    "utils/style.py": "065b320d2a7a223214ea9f35c3b0e6b01ef4d4bc9cded4031de8cf8028f50653",
+    "utils/reproducibility.py": "827b90194325eaa1876d6ea6e032cd4cd8c45a997feaec65803d127ad2775148"
+  },
+  "python_sidecar_sha256": "594d33b421b36fff0841880589e7b977b42714ea53f2bab611c73535cda934a1",
+  "png_visual_inspection": "所有PNG逐张通过view_image查看；原样保存，未裁改。",
+  "scope": "仅静态解析与阅读；未加载数据集、未导入目标模块、未运行Notebook或训练回测。"
+}

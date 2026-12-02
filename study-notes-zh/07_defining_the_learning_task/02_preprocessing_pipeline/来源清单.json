@@ -1,0 +1,51 @@
+{
+  "chapter": 7,
+  "notebook": "07_defining_the_learning_task/02_preprocessing_pipeline.ipynb",
+  "english_source_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "date": "2026-12-01",
+  "scope": "只新增第二个Notebook学习资料和更新章节目录；所有原始Notebook/Python只读",
+  "execution": "未执行Notebook、模型训练或原始加载器；未安装依赖或下载数据集",
+  "sources": [
+    {
+      "path": "07_defining_the_learning_task/README.md",
+      "sha256": "d9050b9cddfdbe37a093c218adbc866c049bb1ae37d99447b4955daaeb8db074"
+    },
+    {
+      "path": "07_defining_the_learning_task/02_preprocessing_pipeline.ipynb",
+      "sha256": "a3884aee62b7ff802997a86794f7f899292a27aa1f761ade4c973c79b780c37a"
+    },
+    {
+      "path": "07_defining_the_learning_task/02_preprocessing_pipeline.py",
+      "sha256": "7dc895b1e58a9156e941130e3555dfa5265a7eafcb4870175b36791926523ed6"
+    }
+  ],
+  "english_notebook_sha256": "1ef67a476f2fa52e37d525387bb19396a809ba2e52d407b542a050c02b9ebbf9",
+  "outputs_equal_between_commits": true,
+  "notebook_cells": {
+    "markdown": 40,
+    "code": 36
+  },
+  "evidence_read": [
+    "英文与现有中文Markdown/code source",
+    "仓库保存stream/text/plain及表格HTML",
+    "已保存PNG两张与执行元数据；未重绘、未复现"
+  ],
+  "figures": [
+    {
+      "source_cell_zero_based": 30,
+      "cell_id": "b0658057",
+      "path": "assets/cell-31-b0658057.png",
+      "sha256": "9a0e61a002b72fbe6e466c33c0e9975f2891f301d79442eb1bf978b20cd6fe2b",
+      "origin": "保存输出原PNG直接提取，未重绘"
+    },
+    {
+      "source_cell_zero_based": 62,
+      "cell_id": "85d952fb",
+      "path": "assets/cell-63-85d952fb.png",
+      "sha256": "6e80a291a666cd9874af8bf90707d9b5b4d09c3029c075c3c2ff674a55a91f5b",
+      "origin": "保存输出原PNG直接提取，未重绘"
+    }
+  ],
+  "references": "正式来源、查阅日期与用途见02-理论与金融思想深度讲解.md末尾"
+}

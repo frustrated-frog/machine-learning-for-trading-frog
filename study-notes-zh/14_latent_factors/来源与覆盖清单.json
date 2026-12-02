@@ -1,0 +1,390 @@
+{
+  "chapter": "14_latent_factors",
+  "date": "2026-12-01",
+  "mode": "static-only; no dataset loading or notebook/model execution",
+  "workspace_commit": "c842543381feadec9455550168eb8c296756848c",
+  "english_baseline": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "sources": [
+    {
+      "path": "14_latent_factors/README.md",
+      "sha256": "2360dbbf8c5af78fef1db5b30c9b879234f12cbaebcdf36cc02f901e12612bf2",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/01_pca_equity_sectors.ipynb",
+      "sha256": "3d4ebd46f1c796f046c3946db450a3a3682f6bf55ddef898f1bbb320d5ab29f2",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 28,
+        "code": 23
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "14_latent_factors/02_eigenportfolios.ipynb",
+      "sha256": "c1f5b8bb883ffef13509e6eb367d025cb2afad0a2474d0429ebf161bb8992ed3",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 37,
+        "code": 31
+      },
+      "png_outputs": 9
+    },
+    {
+      "path": "14_latent_factors/03_yield_curve_decomposition.ipynb",
+      "sha256": "f72c0a2323d608a248f5cde0a4efa7231a64c8bba0a90397cfdd1a715cec4014",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 24,
+        "code": 30
+      },
+      "png_outputs": 6
+    },
+    {
+      "path": "14_latent_factors/04_ipca.ipynb",
+      "sha256": "89b897dff55d293c9b7b6c1c9ee2f0d355db7bdc51f0ee61021d0095ce85e048",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 15,
+        "code": 25
+      },
+      "png_outputs": 4
+    },
+    {
+      "path": "14_latent_factors/05_rp_pca.ipynb",
+      "sha256": "b426d68f84b847f663bbb6dc16cdc24957b81685f05cb6d19a822f65074388b4",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 12,
+        "code": 21
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "14_latent_factors/06_conditional_autoencoder.ipynb",
+      "sha256": "98c7f450a31d21a6005e94d1513561d8d72e12564d57b45466baa1666f2e074b",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 28,
+        "code": 34
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "14_latent_factors/07_stochastic_discount_factor.ipynb",
+      "sha256": "3b546dad5021df5167c0512223c6d1deffbe7d6c0f1bc4f290ddb5cab664f81e",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 29,
+        "code": 36
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "14_latent_factors/08_supervised_autoencoder.ipynb",
+      "sha256": "8d6312786dd740ab495db025f42093a7e59d847ee85db94d2a112b0beaf3702c",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 18,
+        "code": 26
+      },
+      "png_outputs": 3
+    },
+    {
+      "path": "14_latent_factors/09_case_study_insights.ipynb",
+      "sha256": "a1b9f827aa0952eb0a3964d7d60f3d67c3ce7894bb04b979d1e0e0faa038eadb",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      },
+      "cells": {
+        "markdown": 19,
+        "code": 22
+      },
+      "png_outputs": 5
+    },
+    {
+      "path": "14_latent_factors/01_pca_equity_sectors.py",
+      "sha256": "27a73f1dfa0a1a043f1ced3b910f2d69d97ef5c7983417d69607ff2bf39ca4ba",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/02_eigenportfolios.py",
+      "sha256": "d712d74990d029d8561a1b24b00dc5253c7052f7cb72d6a67c872a5d820e857a",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/03_yield_curve_decomposition.py",
+      "sha256": "051a54d0c1574f31b222efc52434f8e7fb168a1feb233394998e8a3c455b5fc6",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/04_ipca.py",
+      "sha256": "594d33b421b36fff0841880589e7b977b42714ea53f2bab611c73535cda934a1",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/05_rp_pca.py",
+      "sha256": "005a4f19c754151ae66936d53a10e3ee5a189d1d64b2f643e8806496d66f365d",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/06_conditional_autoencoder.py",
+      "sha256": "dd7dcc858eb7eec22eab0faf427865d3c185ebad8219a67070c06156fe3b2591",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/07_stochastic_discount_factor.py",
+      "sha256": "e4e62f02a0f789e47ef3bc0ac13022bf04f8f65bf0e9674ba586f5b4e4bea412",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/08_supervised_autoencoder.py",
+      "sha256": "5606173e5caeff01a311098e3d9fb7ac23ca1280361b2c5ab1427089b3efa925",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "14_latent_factors/09_case_study_insights.py",
+      "sha256": "8173c283efc439bb0576552d60fa6407fb58af8ac33bde4ae5a4137f80f21651",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "data/macro/loader.py",
+      "sha256": "ce65acbc273712f3fcb028aa0732612959d4fa8dfa8106c36b5bef8356515651",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    },
+    {
+      "path": "data/macro/download.py",
+      "sha256": "da6606fdc25cb4e197e5f0e4ce806550fe7a7011df091eeb92e9456eb4cf9a6c",
+      "versions": {
+        "workspace_commit": {
+          "commit": "c842543381feadec9455550168eb8c296756848c",
+          "exists": true,
+          "matches_worktree": true
+        },
+        "english_baseline": {
+          "commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+          "exists": true,
+          "matches_worktree": true
+        }
+      }
+    }
+  ]
+}

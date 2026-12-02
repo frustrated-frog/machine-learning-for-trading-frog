@@ -1,0 +1,1828 @@
+{
+  "date": "2026-12-01",
+  "read_commit": "c842543381feadec9455550168eb8c296756848c",
+  "english_commit": "fe70d7e1357061d5192389e20cb095ed89dc75e0",
+  "mode": "仅静态阅读；不运行Notebook/加载器/训练/安装/下载数据集",
+  "notebooks": [
+    {
+      "path": "08_financial_features/01_price_volume_features.ipynb",
+      "sha256": "bc7c88b8a292683f97616d8cf87d4f85286140cc3427b6690e3bc79a5eda40c9",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/01_price_volume_features",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "0aa84e84"
+        },
+        {
+          "index": 3,
+          "id": "782e07dc"
+        },
+        {
+          "index": 5,
+          "id": "d70c9fb3"
+        },
+        {
+          "index": 7,
+          "id": "4cb5f685"
+        },
+        {
+          "index": 9,
+          "id": "4518f899"
+        },
+        {
+          "index": 10,
+          "id": "b29f5585"
+        },
+        {
+          "index": 12,
+          "id": "5f940f55"
+        },
+        {
+          "index": 13,
+          "id": "68104630"
+        },
+        {
+          "index": 15,
+          "id": "30a1252f"
+        },
+        {
+          "index": 17,
+          "id": "58ef75c4"
+        },
+        {
+          "index": 18,
+          "id": "b1450cba"
+        },
+        {
+          "index": 20,
+          "id": "805df098"
+        },
+        {
+          "index": 21,
+          "id": "0c2bd4a7"
+        },
+        {
+          "index": 25,
+          "id": "14b1d856"
+        },
+        {
+          "index": 26,
+          "id": "e1f6bcaa"
+        },
+        {
+          "index": 28,
+          "id": "d915ddc7"
+        },
+        {
+          "index": 30,
+          "id": "21a25abe"
+        },
+        {
+          "index": 32,
+          "id": "68bfe8b8"
+        },
+        {
+          "index": 33,
+          "id": "88e835db"
+        },
+        {
+          "index": 34,
+          "id": "acaf2369"
+        },
+        {
+          "index": 36,
+          "id": "b38d589e"
+        },
+        {
+          "index": 37,
+          "id": "e9dd3c6e"
+        },
+        {
+          "index": 42,
+          "id": "d942eb4d"
+        },
+        {
+          "index": 44,
+          "id": "6a6fc425"
+        },
+        {
+          "index": 46,
+          "id": "54a5ccbf"
+        },
+        {
+          "index": 48,
+          "id": "81bdb24a"
+        },
+        {
+          "index": 50,
+          "id": "365bc004"
+        },
+        {
+          "index": 51,
+          "id": "6a19c425"
+        },
+        {
+          "index": 53,
+          "id": "ab9c37b1"
+        },
+        {
+          "index": 55,
+          "id": "dc16ca4b"
+        },
+        {
+          "index": 57,
+          "id": "6b2a184e"
+        },
+        {
+          "index": 58,
+          "id": "8923f277"
+        },
+        {
+          "index": 59,
+          "id": "a94851fa"
+        },
+        {
+          "index": 61,
+          "id": "a8145414"
+        },
+        {
+          "index": 64,
+          "id": "643dd2aa"
+        },
+        {
+          "index": 66,
+          "id": "177afdb7"
+        },
+        {
+          "index": 67,
+          "id": "dcfc8750"
+        },
+        {
+          "index": 69,
+          "id": "5f1bbde0"
+        },
+        {
+          "index": 70,
+          "id": "2db47ee1"
+        },
+        {
+          "index": 71,
+          "id": "dbdc8a3d"
+        },
+        {
+          "index": 73,
+          "id": "d52b9265"
+        },
+        {
+          "index": 75,
+          "id": "85f948fa"
+        },
+        {
+          "index": 76,
+          "id": "89ed5956"
+        },
+        {
+          "index": 78,
+          "id": "aa404db1"
+        },
+        {
+          "index": 79,
+          "id": "35248d70"
+        },
+        {
+          "index": 81,
+          "id": "ef1eab95"
+        },
+        {
+          "index": 82,
+          "id": "419696f9"
+        },
+        {
+          "index": 84,
+          "id": "e339f2e6"
+        },
+        {
+          "index": 85,
+          "id": "1cc092db"
+        },
+        {
+          "index": 86,
+          "id": "7b6225ac"
+        },
+        {
+          "index": 87,
+          "id": "b8e03b27"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "8dc5a63b"
+        },
+        {
+          "index": 2,
+          "id": "25872d64"
+        },
+        {
+          "index": 4,
+          "id": "79dd331a"
+        },
+        {
+          "index": 6,
+          "id": "10814429"
+        },
+        {
+          "index": 8,
+          "id": "416cd934"
+        },
+        {
+          "index": 11,
+          "id": "f02a26e8"
+        },
+        {
+          "index": 14,
+          "id": "7147082a"
+        },
+        {
+          "index": 16,
+          "id": "91a96b0b"
+        },
+        {
+          "index": 19,
+          "id": "cf783d88"
+        },
+        {
+          "index": 22,
+          "id": "95d33279"
+        },
+        {
+          "index": 23,
+          "id": "e78eb5d6"
+        },
+        {
+          "index": 24,
+          "id": "5ba58038"
+        },
+        {
+          "index": 27,
+          "id": "305fdd54"
+        },
+        {
+          "index": 29,
+          "id": "424fe9f2"
+        },
+        {
+          "index": 31,
+          "id": "bc7ecf87"
+        },
+        {
+          "index": 35,
+          "id": "1864862b"
+        },
+        {
+          "index": 38,
+          "id": "682bf9ea"
+        },
+        {
+          "index": 39,
+          "id": "c0d7314a"
+        },
+        {
+          "index": 40,
+          "id": "6891a009"
+        },
+        {
+          "index": 41,
+          "id": "9867676f"
+        },
+        {
+          "index": 43,
+          "id": "962b43d7"
+        },
+        {
+          "index": 45,
+          "id": "65d704aa"
+        },
+        {
+          "index": 47,
+          "id": "ef00b0e3"
+        },
+        {
+          "index": 49,
+          "id": "3b0748d7"
+        },
+        {
+          "index": 52,
+          "id": "ff474211"
+        },
+        {
+          "index": 54,
+          "id": "0e06ca4b"
+        },
+        {
+          "index": 56,
+          "id": "fff89cfc"
+        },
+        {
+          "index": 60,
+          "id": "9b1180d5"
+        },
+        {
+          "index": 62,
+          "id": "0e6f66b3"
+        },
+        {
+          "index": 63,
+          "id": "23932f53"
+        },
+        {
+          "index": 65,
+          "id": "fb66fd44"
+        },
+        {
+          "index": 68,
+          "id": "372ef4f1"
+        },
+        {
+          "index": 72,
+          "id": "3923efc7"
+        },
+        {
+          "index": 74,
+          "id": "1e43dc66"
+        },
+        {
+          "index": 77,
+          "id": "02f26dca"
+        },
+        {
+          "index": 80,
+          "id": "dc57adc7"
+        },
+        {
+          "index": 83,
+          "id": "44868863"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/02_microstructure_features.ipynb",
+      "sha256": "bd9737e6e8723551ca9a8c7c2655bb1eeaa5a81ce22e84cb5371bf75db0c82f5",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/02_microstructure_features",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "a378ebd3"
+        },
+        {
+          "index": 4,
+          "id": "9c3d81ce"
+        },
+        {
+          "index": 5,
+          "id": "7471a708"
+        },
+        {
+          "index": 8,
+          "id": "a11bc54c"
+        },
+        {
+          "index": 9,
+          "id": "a02b5c62"
+        },
+        {
+          "index": 11,
+          "id": "85f262ff"
+        },
+        {
+          "index": 13,
+          "id": "45002fde"
+        },
+        {
+          "index": 14,
+          "id": "95e31268"
+        },
+        {
+          "index": 16,
+          "id": "743b5370"
+        },
+        {
+          "index": 18,
+          "id": "1c884813"
+        },
+        {
+          "index": 20,
+          "id": "7c270e11"
+        },
+        {
+          "index": 21,
+          "id": "8ce4b755"
+        },
+        {
+          "index": 23,
+          "id": "bfb5e6cb"
+        },
+        {
+          "index": 25,
+          "id": "31a565a4"
+        },
+        {
+          "index": 26,
+          "id": "541e3bb7"
+        },
+        {
+          "index": 28,
+          "id": "d14fcaa1"
+        },
+        {
+          "index": 31,
+          "id": "32b8f5f3"
+        },
+        {
+          "index": 32,
+          "id": "19360998"
+        },
+        {
+          "index": 34,
+          "id": "b66d2b12"
+        },
+        {
+          "index": 35,
+          "id": "8be869c6"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "2e9c69d3"
+        },
+        {
+          "index": 2,
+          "id": "a9045a96"
+        },
+        {
+          "index": 3,
+          "id": "83243b8c"
+        },
+        {
+          "index": 6,
+          "id": "9228ce0b"
+        },
+        {
+          "index": 7,
+          "id": "a2b0c9ce"
+        },
+        {
+          "index": 10,
+          "id": "441e0eb1"
+        },
+        {
+          "index": 12,
+          "id": "d6c9708f"
+        },
+        {
+          "index": 15,
+          "id": "efab4b68"
+        },
+        {
+          "index": 17,
+          "id": "c8ae4188"
+        },
+        {
+          "index": 19,
+          "id": "001c09d0"
+        },
+        {
+          "index": 22,
+          "id": "4d160460"
+        },
+        {
+          "index": 24,
+          "id": "b2e84794"
+        },
+        {
+          "index": 27,
+          "id": "b92f8005"
+        },
+        {
+          "index": 29,
+          "id": "7c842170"
+        },
+        {
+          "index": 30,
+          "id": "a81439b3"
+        },
+        {
+          "index": 33,
+          "id": "e01ad811"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/03_structural_cross_instrument_features.ipynb",
+      "sha256": "34b1c3411cbf447c282ed4113324983e01d495594fbbfe4e543496fc86b03829",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/03_structural_cross_instrument_features",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "c4299359"
+        },
+        {
+          "index": 4,
+          "id": "db4c43b3"
+        },
+        {
+          "index": 5,
+          "id": "87e74b8c"
+        },
+        {
+          "index": 7,
+          "id": "e6b89c11"
+        },
+        {
+          "index": 9,
+          "id": "2451f6bd"
+        },
+        {
+          "index": 11,
+          "id": "14b1c11c"
+        },
+        {
+          "index": 13,
+          "id": "265a0dd0"
+        },
+        {
+          "index": 15,
+          "id": "e7e77070"
+        },
+        {
+          "index": 16,
+          "id": "f62aaa5f"
+        },
+        {
+          "index": 19,
+          "id": "dfaec83e"
+        },
+        {
+          "index": 22,
+          "id": "de95b71a"
+        },
+        {
+          "index": 23,
+          "id": "54d57e70"
+        },
+        {
+          "index": 25,
+          "id": "135fb5d8"
+        },
+        {
+          "index": 27,
+          "id": "c4ccf070"
+        },
+        {
+          "index": 29,
+          "id": "7c29a231"
+        },
+        {
+          "index": 30,
+          "id": "a69f13ab"
+        },
+        {
+          "index": 31,
+          "id": "c011bdcf"
+        },
+        {
+          "index": 33,
+          "id": "6ad881b6"
+        },
+        {
+          "index": 34,
+          "id": "4eed76f5"
+        },
+        {
+          "index": 36,
+          "id": "4e6aa51d"
+        },
+        {
+          "index": 37,
+          "id": "78bd7c39"
+        },
+        {
+          "index": 38,
+          "id": "a793821a"
+        },
+        {
+          "index": 39,
+          "id": "c5b94a6e"
+        },
+        {
+          "index": 41,
+          "id": "36cb6f0c"
+        },
+        {
+          "index": 43,
+          "id": "6db6620a"
+        },
+        {
+          "index": 45,
+          "id": "4dee1a80"
+        },
+        {
+          "index": 47,
+          "id": "2e3acdb2"
+        },
+        {
+          "index": 49,
+          "id": "f5ef7010"
+        },
+        {
+          "index": 52,
+          "id": "e4a80f14"
+        },
+        {
+          "index": 53,
+          "id": "bcb75b4e"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "7ae0490f"
+        },
+        {
+          "index": 2,
+          "id": "69a6bd97"
+        },
+        {
+          "index": 3,
+          "id": "7be35f40"
+        },
+        {
+          "index": 6,
+          "id": "b86de881"
+        },
+        {
+          "index": 8,
+          "id": "e09b7efe"
+        },
+        {
+          "index": 10,
+          "id": "6e63da2b"
+        },
+        {
+          "index": 12,
+          "id": "07579ec9"
+        },
+        {
+          "index": 14,
+          "id": "ee045b9e"
+        },
+        {
+          "index": 17,
+          "id": "f3b45755"
+        },
+        {
+          "index": 18,
+          "id": "9c73d758"
+        },
+        {
+          "index": 20,
+          "id": "3fa2268c"
+        },
+        {
+          "index": 21,
+          "id": "1f5a2233"
+        },
+        {
+          "index": 24,
+          "id": "0d04d366"
+        },
+        {
+          "index": 26,
+          "id": "6dd5e6cc"
+        },
+        {
+          "index": 28,
+          "id": "2846d0e4"
+        },
+        {
+          "index": 32,
+          "id": "0aea7d7a"
+        },
+        {
+          "index": 35,
+          "id": "e74d18e9"
+        },
+        {
+          "index": 40,
+          "id": "5dc92b56"
+        },
+        {
+          "index": 42,
+          "id": "f1805025"
+        },
+        {
+          "index": 44,
+          "id": "9fdaf02b"
+        },
+        {
+          "index": 46,
+          "id": "d1559d43"
+        },
+        {
+          "index": 48,
+          "id": "bca64ee6"
+        },
+        {
+          "index": 50,
+          "id": "3217d3b0"
+        },
+        {
+          "index": 51,
+          "id": "89b7a5a7"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/04_fundamentals_macro_calendar.ipynb",
+      "sha256": "48b493302aa3c2383ef5071b98d2266615aeb19f570479131b0875ec715a7d60",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/04_fundamentals_macro_calendar",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "b6674613"
+        },
+        {
+          "index": 3,
+          "id": "b0b81794"
+        },
+        {
+          "index": 4,
+          "id": "d0fdadb6"
+        },
+        {
+          "index": 6,
+          "id": "6d3f5655"
+        },
+        {
+          "index": 8,
+          "id": "3d06ac45"
+        },
+        {
+          "index": 10,
+          "id": "0c131d38"
+        },
+        {
+          "index": 11,
+          "id": "ae692b32"
+        },
+        {
+          "index": 13,
+          "id": "ddd572d8"
+        },
+        {
+          "index": 15,
+          "id": "e164db56"
+        },
+        {
+          "index": 16,
+          "id": "6866ac0d"
+        },
+        {
+          "index": 18,
+          "id": "13ad41ff"
+        },
+        {
+          "index": 20,
+          "id": "434a514c"
+        },
+        {
+          "index": 21,
+          "id": "996b9fe5"
+        },
+        {
+          "index": 23,
+          "id": "0023dc6a"
+        },
+        {
+          "index": 25,
+          "id": "2bc74c44"
+        },
+        {
+          "index": 26,
+          "id": "1c0fec1e"
+        },
+        {
+          "index": 28,
+          "id": "68f920f3"
+        },
+        {
+          "index": 30,
+          "id": "83601931"
+        },
+        {
+          "index": 32,
+          "id": "4d2c56b9"
+        },
+        {
+          "index": 34,
+          "id": "0a1d5ea6"
+        },
+        {
+          "index": 35,
+          "id": "e9d478f6"
+        },
+        {
+          "index": 37,
+          "id": "5872cb3d"
+        },
+        {
+          "index": 38,
+          "id": "dab2832f"
+        },
+        {
+          "index": 40,
+          "id": "2011c947"
+        },
+        {
+          "index": 42,
+          "id": "6ca80b03"
+        },
+        {
+          "index": 43,
+          "id": "644906ed"
+        },
+        {
+          "index": 44,
+          "id": "24310783"
+        },
+        {
+          "index": 48,
+          "id": "b808c826"
+        },
+        {
+          "index": 50,
+          "id": "e6074926"
+        },
+        {
+          "index": 51,
+          "id": "5fba2797"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "e08099b2"
+        },
+        {
+          "index": 2,
+          "id": "c731dead"
+        },
+        {
+          "index": 5,
+          "id": "d4b783bf"
+        },
+        {
+          "index": 7,
+          "id": "ae2e0a85"
+        },
+        {
+          "index": 9,
+          "id": "d482c825"
+        },
+        {
+          "index": 12,
+          "id": "d852c966"
+        },
+        {
+          "index": 14,
+          "id": "b64c99af"
+        },
+        {
+          "index": 17,
+          "id": "3c3d4331"
+        },
+        {
+          "index": 19,
+          "id": "1f579dff"
+        },
+        {
+          "index": 22,
+          "id": "62f297ff"
+        },
+        {
+          "index": 24,
+          "id": "41d292b0"
+        },
+        {
+          "index": 27,
+          "id": "5d685ee7"
+        },
+        {
+          "index": 29,
+          "id": "6d4871aa"
+        },
+        {
+          "index": 31,
+          "id": "82ca4550"
+        },
+        {
+          "index": 33,
+          "id": "adcb9195"
+        },
+        {
+          "index": 36,
+          "id": "32d0ffc7"
+        },
+        {
+          "index": 39,
+          "id": "fd68f08e"
+        },
+        {
+          "index": 41,
+          "id": "e18cb3ef"
+        },
+        {
+          "index": 45,
+          "id": "b3f5b909"
+        },
+        {
+          "index": 46,
+          "id": "46075f0a"
+        },
+        {
+          "index": 47,
+          "id": "6aa8ece3"
+        },
+        {
+          "index": 49,
+          "id": "d2acfa76"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/05_feature_selection.ipynb",
+      "sha256": "dba0ca379a8106ef0f3ecfd21d0905d696f6a2e03a2871b29cad24c95d1fe2b9",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/05_feature_selection",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "5108f1b0"
+        },
+        {
+          "index": 1,
+          "id": "32689adc"
+        },
+        {
+          "index": 5,
+          "id": "16a85ac0"
+        },
+        {
+          "index": 7,
+          "id": "4cc52355"
+        },
+        {
+          "index": 10,
+          "id": "8c1ffe5b"
+        },
+        {
+          "index": 12,
+          "id": "b4f0c5f6"
+        },
+        {
+          "index": 14,
+          "id": "c0d3c295"
+        },
+        {
+          "index": 16,
+          "id": "d00f7212"
+        },
+        {
+          "index": 19,
+          "id": "3bf4d632"
+        },
+        {
+          "index": 21,
+          "id": "a7a70a0c"
+        },
+        {
+          "index": 24,
+          "id": "c2b7ceb6"
+        },
+        {
+          "index": 25,
+          "id": "f93ae9a7"
+        },
+        {
+          "index": 28,
+          "id": "266833a0"
+        },
+        {
+          "index": 30,
+          "id": "0261f971"
+        },
+        {
+          "index": 32,
+          "id": "48f1c42b"
+        },
+        {
+          "index": 35,
+          "id": "2565c12c"
+        },
+        {
+          "index": 39,
+          "id": "992fbfd4"
+        },
+        {
+          "index": 41,
+          "id": "e786df1c"
+        },
+        {
+          "index": 42,
+          "id": "2fcf6e5d"
+        },
+        {
+          "index": 43,
+          "id": "522d0461"
+        },
+        {
+          "index": 45,
+          "id": "1d4b5467"
+        },
+        {
+          "index": 48,
+          "id": "3b23551a"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 2,
+          "id": "5140734d"
+        },
+        {
+          "index": 3,
+          "id": "0fc7bcd6"
+        },
+        {
+          "index": 4,
+          "id": "afe00578"
+        },
+        {
+          "index": 6,
+          "id": "babfea01"
+        },
+        {
+          "index": 8,
+          "id": "d79cee7c"
+        },
+        {
+          "index": 9,
+          "id": "dc5c3b69"
+        },
+        {
+          "index": 11,
+          "id": "9f37ca7d"
+        },
+        {
+          "index": 13,
+          "id": "c326dab9"
+        },
+        {
+          "index": 15,
+          "id": "5f303e65"
+        },
+        {
+          "index": 17,
+          "id": "d8216382"
+        },
+        {
+          "index": 18,
+          "id": "a42958ea"
+        },
+        {
+          "index": 20,
+          "id": "e5131453"
+        },
+        {
+          "index": 22,
+          "id": "d136c4e8"
+        },
+        {
+          "index": 23,
+          "id": "61a6ee16"
+        },
+        {
+          "index": 26,
+          "id": "47bfbf81"
+        },
+        {
+          "index": 27,
+          "id": "cf6073b7"
+        },
+        {
+          "index": 29,
+          "id": "b46c12a9"
+        },
+        {
+          "index": 31,
+          "id": "e1e4f3fa"
+        },
+        {
+          "index": 33,
+          "id": "0f621882"
+        },
+        {
+          "index": 34,
+          "id": "2afe4b00"
+        },
+        {
+          "index": 36,
+          "id": "a98c876a"
+        },
+        {
+          "index": 37,
+          "id": "ff158f75"
+        },
+        {
+          "index": 38,
+          "id": "b0779ba2"
+        },
+        {
+          "index": 40,
+          "id": "f590b49a"
+        },
+        {
+          "index": 44,
+          "id": "4d2d571e"
+        },
+        {
+          "index": 46,
+          "id": "4cd69966"
+        },
+        {
+          "index": 47,
+          "id": "cc7f4779"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/06_robustness_sensitivity.ipynb",
+      "sha256": "fd8740ded4dd9c1c1570f65763ab5ae3291cd3e3c87a915f357add66e37d6463",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/06_robustness_sensitivity",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "a5619198"
+        },
+        {
+          "index": 4,
+          "id": "8f23afca"
+        },
+        {
+          "index": 6,
+          "id": "85432e9d"
+        },
+        {
+          "index": 9,
+          "id": "b6a96981"
+        },
+        {
+          "index": 11,
+          "id": "0bea5209"
+        },
+        {
+          "index": 13,
+          "id": "cfb168a9"
+        },
+        {
+          "index": 16,
+          "id": "b0c9ba41"
+        },
+        {
+          "index": 21,
+          "id": "97219af9"
+        },
+        {
+          "index": 22,
+          "id": "7afbef31"
+        },
+        {
+          "index": 24,
+          "id": "c5b0bcf6"
+        },
+        {
+          "index": 26,
+          "id": "4f952c99"
+        },
+        {
+          "index": 29,
+          "id": "83fd612b"
+        },
+        {
+          "index": 31,
+          "id": "f0693fd8"
+        },
+        {
+          "index": 32,
+          "id": "58614f6c"
+        },
+        {
+          "index": 34,
+          "id": "036f4147"
+        },
+        {
+          "index": 36,
+          "id": "aafee2c1"
+        },
+        {
+          "index": 37,
+          "id": "511fb3c6"
+        },
+        {
+          "index": 42,
+          "id": "7f5646af"
+        },
+        {
+          "index": 44,
+          "id": "99165f86"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "919b6ff8"
+        },
+        {
+          "index": 2,
+          "id": "a679837c"
+        },
+        {
+          "index": 3,
+          "id": "4a9b5f08"
+        },
+        {
+          "index": 5,
+          "id": "0405f309"
+        },
+        {
+          "index": 7,
+          "id": "5ff9eb0a"
+        },
+        {
+          "index": 8,
+          "id": "15527937"
+        },
+        {
+          "index": 10,
+          "id": "2f286f68"
+        },
+        {
+          "index": 12,
+          "id": "e671ecf3"
+        },
+        {
+          "index": 14,
+          "id": "58f88677"
+        },
+        {
+          "index": 15,
+          "id": "ac5d9ecd"
+        },
+        {
+          "index": 17,
+          "id": "52b5fe89"
+        },
+        {
+          "index": 18,
+          "id": "a59b8a1b"
+        },
+        {
+          "index": 19,
+          "id": "bfd646d4"
+        },
+        {
+          "index": 20,
+          "id": "971b1172"
+        },
+        {
+          "index": 23,
+          "id": "3d459994"
+        },
+        {
+          "index": 25,
+          "id": "c6eba581"
+        },
+        {
+          "index": 27,
+          "id": "de33efc2"
+        },
+        {
+          "index": 28,
+          "id": "d3aa225b"
+        },
+        {
+          "index": 30,
+          "id": "8c0af3e6"
+        },
+        {
+          "index": 33,
+          "id": "b8fcccc6"
+        },
+        {
+          "index": 35,
+          "id": "1ba1bf12"
+        },
+        {
+          "index": 38,
+          "id": "64e2f1c5"
+        },
+        {
+          "index": 39,
+          "id": "c431dcba"
+        },
+        {
+          "index": 40,
+          "id": "1e979d3b"
+        },
+        {
+          "index": 41,
+          "id": "b152c7d9"
+        },
+        {
+          "index": 43,
+          "id": "1ec9052c"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/07_event_studies.ipynb",
+      "sha256": "241c7b296733336179ea40715c6b8484df8c7eb0c94885e67ade56016f9c665d",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/07_event_studies",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "4a183a16"
+        },
+        {
+          "index": 3,
+          "id": "536224bf"
+        },
+        {
+          "index": 5,
+          "id": "66177000"
+        },
+        {
+          "index": 8,
+          "id": "7da2a6dd"
+        },
+        {
+          "index": 11,
+          "id": "13f433e4"
+        },
+        {
+          "index": 12,
+          "id": "5141b2bb"
+        },
+        {
+          "index": 14,
+          "id": "2d1ffd37"
+        },
+        {
+          "index": 16,
+          "id": "29502f39"
+        },
+        {
+          "index": 18,
+          "id": "7003c5ba"
+        },
+        {
+          "index": 21,
+          "id": "0e874d15"
+        },
+        {
+          "index": 23,
+          "id": "44344da6"
+        },
+        {
+          "index": 25,
+          "id": "06c2d258"
+        },
+        {
+          "index": 28,
+          "id": "ee54fd49"
+        },
+        {
+          "index": 29,
+          "id": "1c41c49f"
+        },
+        {
+          "index": 31,
+          "id": "c155171d"
+        },
+        {
+          "index": 32,
+          "id": "43a118d1"
+        },
+        {
+          "index": 34,
+          "id": "32af637f"
+        },
+        {
+          "index": 35,
+          "id": "7ab98f76"
+        },
+        {
+          "index": 37,
+          "id": "cd77b4b8"
+        },
+        {
+          "index": 40,
+          "id": "3ccec1b7"
+        },
+        {
+          "index": 41,
+          "id": "4485ee32"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "24a8389e"
+        },
+        {
+          "index": 2,
+          "id": "6ca8337c"
+        },
+        {
+          "index": 4,
+          "id": "ac7a3245"
+        },
+        {
+          "index": 6,
+          "id": "69121f5f"
+        },
+        {
+          "index": 7,
+          "id": "fa7609b8"
+        },
+        {
+          "index": 9,
+          "id": "419d1825"
+        },
+        {
+          "index": 10,
+          "id": "0e6aabff"
+        },
+        {
+          "index": 13,
+          "id": "f65e0ba7"
+        },
+        {
+          "index": 15,
+          "id": "86f0fa23"
+        },
+        {
+          "index": 17,
+          "id": "f4135092"
+        },
+        {
+          "index": 19,
+          "id": "55928b0f"
+        },
+        {
+          "index": 20,
+          "id": "7065446f"
+        },
+        {
+          "index": 22,
+          "id": "b455411b"
+        },
+        {
+          "index": 24,
+          "id": "4d5a4534"
+        },
+        {
+          "index": 26,
+          "id": "b1c525b2"
+        },
+        {
+          "index": 27,
+          "id": "27c0bfaa"
+        },
+        {
+          "index": 30,
+          "id": "8d06c1d9"
+        },
+        {
+          "index": 33,
+          "id": "ffa1dd2c"
+        },
+        {
+          "index": 36,
+          "id": "ad3c6689"
+        },
+        {
+          "index": 38,
+          "id": "dc019845"
+        },
+        {
+          "index": 39,
+          "id": "645b66b7"
+        }
+      ]
+    },
+    {
+      "path": "08_financial_features/case_study_feature_summary.ipynb",
+      "sha256": "547cc382803891118644a1f88a1b65b63b08961fe9eace6eb15820d501c94e80",
+      "identical_to_english_baseline": true,
+      "study_directory": "study-notes-zh/08_financial_features/case_study_feature_summary",
+      "markdown_cells": [
+        {
+          "index": 0,
+          "id": "44d6d8b6"
+        },
+        {
+          "index": 3,
+          "id": "c1312ce3"
+        },
+        {
+          "index": 6,
+          "id": "12f5f5ce"
+        },
+        {
+          "index": 8,
+          "id": "2af77dff"
+        },
+        {
+          "index": 10,
+          "id": "d529375c"
+        },
+        {
+          "index": 12,
+          "id": "350adf9b"
+        },
+        {
+          "index": 14,
+          "id": "46403dec"
+        },
+        {
+          "index": 18,
+          "id": "279ebf59"
+        },
+        {
+          "index": 19,
+          "id": "a180a55a"
+        }
+      ],
+      "code_cells": [
+        {
+          "index": 1,
+          "id": "f3c54cd3"
+        },
+        {
+          "index": 2,
+          "id": "47b59ea2"
+        },
+        {
+          "index": 4,
+          "id": "7af8dbfc"
+        },
+        {
+          "index": 5,
+          "id": "dc4680f4"
+        },
+        {
+          "index": 7,
+          "id": "c80e5278"
+        },
+        {
+          "index": 9,
+          "id": "b930b2f9"
+        },
+        {
+          "index": 11,
+          "id": "0c62fb63"
+        },
+        {
+          "index": 13,
+          "id": "c6d0f030"
+        },
+        {
+          "index": 15,
+          "id": "91bfe0de"
+        },
+        {
+          "index": 16,
+          "id": "353ebd86"
+        },
+        {
+          "index": 17,
+          "id": "76cb70a2"
+        }
+      ]
+    }
+  ],
+  "static_validation": {
+    "preexisting_files_preserved": 138,
+    "notebooks": 8,
+    "documents": 32,
+    "markdown_cells_covered": 202,
+    "code_cells_navigated": 184,
+    "pngs_byte_identical_to_saved_outputs": 30,
+    "checks": [
+      "原源与旧笔记哈希不变",
+      "每本四份文档及完整源路径/双commit",
+      "所有Markdown及code稳定cell id覆盖",
+      "原文display公式保留",
+      "本地链接与图片路径存在",
+      "围栏配对和无控制字符",
+      "原保存PNG字节匹配"
+    ],
+    "new_experiments_executed": false
+  },
+  "artifacts": [
+    {
+      "notebook": "08_financial_features/01_price_volume_features.ipynb",
+      "paired_source_sha256": "4bbc78aab6a03a43eeecd79429aabd43f7df9990e8f53ea22d992b9d50e15a33",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/01_price_volume_features/01-完整中文翻译.md",
+          "sha256": "639c7cbc621c8058d67dda7571ded9686d0975557b0a42d4b881cbcb120b3bb2"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/01_price_volume_features/02-理论与金融思想深度讲解.md",
+          "sha256": "c89468119090d7db176c6db755656bfec151a779bcca41f303caa583f2f16331"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/01_price_volume_features/03-代码逐段讲解.md",
+          "sha256": "8bbc67d4cc8d7220292a79228d762e75de621020d1fcadc7aa78909663b30c8c"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/01_price_volume_features/04-实验设计与结果解读.md",
+          "sha256": "161a13cc1e1a443916334d4b81039bcbba63779e74d064fa590241a270e2b32e"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/02_microstructure_features.ipynb",
+      "paired_source_sha256": "a54c7729ba78cd32e457543d45eb3c8c4feb7808c4cc9846b041efbd0722266f",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/02_microstructure_features/01-完整中文翻译.md",
+          "sha256": "d35470c77a5f9a9aba5b50cc455ce3c73fc24fc052e8ea51f6d20cae2f1c6925"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/02_microstructure_features/02-理论与金融思想深度讲解.md",
+          "sha256": "2e6e1b61f5eb3ae17f295a5a5d74f618ecd18d82701db10b254f6ddcf9e605df"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/02_microstructure_features/03-代码逐段讲解.md",
+          "sha256": "a87534fb2e3291945d11801641e31305500ef7e3a95891e585735e1a75fafef6"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/02_microstructure_features/04-实验设计与结果解读.md",
+          "sha256": "f59fbd435e24f90912085f4bc2119a1db4c4429d1b8624307fadbaf98745bb85"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/03_structural_cross_instrument_features.ipynb",
+      "paired_source_sha256": "6a2582eded233d0b00fb84d09b8ac5aa17e9a08410fdfcc38bd350d1e4801157",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/03_structural_cross_instrument_features/01-完整中文翻译.md",
+          "sha256": "7ca0aa6754efb601a9db9731a51a235589d057531c2ddd7c816dae4e70a7829c"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/03_structural_cross_instrument_features/02-理论与金融思想深度讲解.md",
+          "sha256": "f705747a9e2f48354e41fd37ff0de6d11db0c7149131bcfdba1490eb84979e96"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/03_structural_cross_instrument_features/03-代码逐段讲解.md",
+          "sha256": "cdcafb590ba64bc51e255d4eeb5f8df09f920849f83306d3dd2d54443e9b2970"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/03_structural_cross_instrument_features/04-实验设计与结果解读.md",
+          "sha256": "a9273f8b1f3c99f15c746b452137381281d91be9e5337d3a3b25fb498bb7ca24"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/04_fundamentals_macro_calendar.ipynb",
+      "paired_source_sha256": "dd0fc236abafe10b315fdb604fe576321dd602048e087f2fb8db0442639f5154",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/04_fundamentals_macro_calendar/01-完整中文翻译.md",
+          "sha256": "42f54a100fa2def00a22ca10a4865b05847e32047d61a7c815ffa02456e3d14d"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/04_fundamentals_macro_calendar/02-理论与金融思想深度讲解.md",
+          "sha256": "be7a5d9d37cf31fd771ecef1e260843ae160c0a744792592b68106f9a7eeebd8"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/04_fundamentals_macro_calendar/03-代码逐段讲解.md",
+          "sha256": "0c6ed08c5e1d16bee61dd27026e06380e368f5f76a3320605106209e8fc76ac7"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/04_fundamentals_macro_calendar/04-实验设计与结果解读.md",
+          "sha256": "29747cfdc2ee65bb09057ce8765d1f70bf1d13793b6dad6c7310d6c2a4b13eb1"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/05_feature_selection.ipynb",
+      "paired_source_sha256": "ef8619defe02d22ae1706e1fb45ed327edc0850516e2c050b053b653901cb169",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/05_feature_selection/01-完整中文翻译.md",
+          "sha256": "36e60762849f912c48ae7f59777e1a8999810e9868c14514dabf67ded1a8897f"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/05_feature_selection/02-理论与金融思想深度讲解.md",
+          "sha256": "498f8adff819156f83cfc98467ed4ff08ceab1640c42b5d1a38e3cd4324a857b"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/05_feature_selection/03-代码逐段讲解.md",
+          "sha256": "1bb808939fbbc257c060f2cb39173b4fe899c88a9c7c3621472d478b1b12fe4d"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/05_feature_selection/04-实验设计与结果解读.md",
+          "sha256": "ef0e1732164ef49020d374e35d879985eeb3e6990a4286221fc047415bdcec00"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/06_robustness_sensitivity.ipynb",
+      "paired_source_sha256": "a8d7dcafa404ecf73738b7711bba3b3faaf5b2cf16c27a7f7b3091f36cc38d1a",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/06_robustness_sensitivity/01-完整中文翻译.md",
+          "sha256": "c4b06f8f99e969e78589e0224bcae529c688f919ad32770aff30eac8108b8624"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/06_robustness_sensitivity/02-理论与金融思想深度讲解.md",
+          "sha256": "c989f5e2f81f373fc619322eaa8d7180f4a891a6ee8175d7c475a449a5816e22"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/06_robustness_sensitivity/03-代码逐段讲解.md",
+          "sha256": "0d74080cc4f86be226268ea902133f321d59375d09f35e525f426e362c2e160a"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/06_robustness_sensitivity/04-实验设计与结果解读.md",
+          "sha256": "8d58dd8a8c177042066c2bc6058a97ffb19459089b343c63174a7b1871174aa5"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/07_event_studies.ipynb",
+      "paired_source_sha256": "cb8663c85676b4483bd4aa950061a64f04c01c634e59a72384d20a3ed7345d01",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/07_event_studies/01-完整中文翻译.md",
+          "sha256": "9fdadeaea5798f86faa907c99c8c765651d32cd7b0af37f38e4d13d0b560ff99"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/07_event_studies/02-理论与金融思想深度讲解.md",
+          "sha256": "cbcc9cfb072f5ee4bd3bbdbded15d6247de29eee3dceaea7192646954e486a50"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/07_event_studies/03-代码逐段讲解.md",
+          "sha256": "8b421c43fc6c9a0479ab1ea569189a6c7d721413f3934f0178c33af48cc5cc35"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/07_event_studies/04-实验设计与结果解读.md",
+          "sha256": "0d4f12e047dd9105cd6be5bf0687c96b4f7a5e12438ba8fd18a993384a7360b4"
+        }
+      ]
+    },
+    {
+      "notebook": "08_financial_features/case_study_feature_summary.ipynb",
+      "paired_source_sha256": "07fe56b66b257c7cb7ecef0d16e9bb238820bd0490a300db20ee641955f32d60",
+      "documents": [
+        {
+          "path": "study-notes-zh/08_financial_features/case_study_feature_summary/01-完整中文翻译.md",
+          "sha256": "79f416648ecbd2651c87a94de02a38064564b7d2470b9e5b757068cd5479d2ae"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/case_study_feature_summary/02-理论与金融思想深度讲解.md",
+          "sha256": "e8b5be2a1acbb4b0750725db2bfbbf9e4477aeb045b0dcfdbe031c748fe2aceb"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/case_study_feature_summary/03-代码逐段讲解.md",
+          "sha256": "eb58e73deb8a4d0f253047966b446f0c2e0529de141fc46738590450efdc0c39"
+        },
+        {
+          "path": "study-notes-zh/08_financial_features/case_study_feature_summary/04-实验设计与结果解读.md",
+          "sha256": "ad4b61c9981ebbc2655976d8235d720c8c71b98a3ec093cf5fbac57b171d31cf"
+        }
+      ]
+    }
+  ]
+}
